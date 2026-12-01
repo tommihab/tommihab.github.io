@@ -60,9 +60,6 @@ author:
   avatar : "/assets/images/Foto_Tommi_Haberstock.jpg"
   bio    : "Copernicus Master in Digital Earth student with interests in geovisualization, remote sensing, and hydrological modelling"
   links:
-    - label: "Website"
-      icon: "fas fa-fw fa-link"
-      url: "https://"
     - label: "haberstocktommi@gmail.com"
       icon: "fas fa-fw fa-envelope"
       url: "mailto:haberstocktommi@gmail.com"
@@ -71,7 +68,7 @@ author:
       url: "https://www.linkedin.com/in/tommi-haberstock"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/"
+      url: "https://github.com/tommihab"
 
 
 footer:
@@ -81,7 +78,7 @@ footer:
       url: "https://www.linkedin.com/in/tommi-haberstock"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/"
+      url: "https://github.com/tommihab"
 
 defaults:
   # _posts
