@@ -16,6 +16,7 @@
     .sidebar:has(.author__avatar) ~ :is(.page, .archive) {
       box-sizing: border-box;
       padding-inline-start: var(--portfolio-content-gap);
+      padding-inline-end: 0;
     }
   }
 
@@ -81,9 +82,6 @@
   .project-card-title { display: block; padding: 0.9rem; font-size: 0.8em; font-weight: 600; line-height: 1.35; }
   .page:has(.project-grid) > .page__inner-wrap > header { display: none; }
   .project-thesis { margin-bottom: 2rem; }
-  @media (min-width: 1024px) {
-    .page:has(.project-grid) { padding-inline-end: 0; }
-  }
   @media (max-width: 800px) { .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 500px) { .project-grid { grid-template-columns: 1fr; } }
 </style>
