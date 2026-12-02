@@ -1,12 +1,24 @@
 ---
 layout: single
-title: "Machine-learning-based river discharge forecasting of the Ems River: A Model Comparison"
+title: "Machine-Learning-Based Discharge Forecasting of the Ems River: A Model Comparison"
 permalink: /projects/ems/
 locale: en
 portfolio_route: projects
 author_profile: true
 ---
 
-My thesis compares a long short-term memory model (LSTM) and a random forest for forecasting discharge at the Einen gauge on the Ems River in Germany.
+## Overview
+
+My bachelor's thesis compares Long Short-Term Memory (LSTM) and Random Forest (RF) models for discharge forecasting at the Einen gauging station on the Ems River in North Rhine-Westphalia, Germany.
+
+## Data and methods
+
+The models use hourly discharge and precipitation data from seven stations, together with seasonal information. They use the previous 96 hours to forecast discharge at lead times of 3, 6, 12, 24 and 72 hours. Missing precipitation values were estimated using inverse distance weighting. Performance was assessed using NSE, KGE, RMSE and MAE.
+
+## Results
+
+The LSTM outperformed the RF overall. Across the forecast horizons, NSE ranged from 0.996 to 0.589 for the LSTM and from 0.977 to 0.571 for the RF. Forecast accuracy decreased as lead time increased. At 72 hours, the RF achieved a higher KGE, while the LSTM retained a higher NSE.
+
+High flows were particularly difficult to predict. The LSTM captured the highest event more closely than the RF in the illustrated 12-hour forecast, while the RF substantially underestimated its peak. Strong short-term persistence also highlights the importance of comparing forecasts with a persistence baseline.
 
 [← Back to projects]({{ '/projects/' | relative_url }})
