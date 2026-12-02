@@ -27,8 +27,14 @@ The three climate scenarios project warming in every season in the Northeastern 
   <figcaption>Projected mean seasonal temperature change in the Northeastern Alps for 2070–2099 relative to 1981–2010. Own figure based on Kotlarski et al. (2022).</figcaption>
 </figure>
 
-## Permafrost thaw and slope stability
+## Findings on permafrost and rock slope stability
 
-Ice in rock fractures can help hold rock masses together. As the seasonally thawed active layer deepens, ice in fractures can melt and the shear strength of rock joints can decrease. Water pressure in fractures can further destabilise slopes. The paper discusses borehole measurements, remote sensing and electrical resistivity tomography (ERT) as ways to monitor these changes.
+- **Seasonal thaw extends deeper into the ground.** Swiss monitoring sites recorded a thickening of the active layer (the ground that thaws each summer) from around 2000, with thickness roughly doubling at some sites (Nötzli et al., 2019).
+- **Warming weakens ice-filled fractures.** As rock temperatures approach 0 °C, the ice that binds rock surfaces together loses shear strength. Meltwater can further destabilise a slope when it accumulates and raises pressure inside fractures (Gruber & Haeberli, 2007).
+- **Large failures can occur outside the summer peak.** The rockfall inventory reviewed in the paper records more events from June to September, while failures larger than 1 million m³ are more spread across the year. The case studies include the 2017 Piz Cengalo rock avalanche in Switzerland (around 3 million m³) and the 2023 Fluchthorn collapse in Tyrol (around 1 million m³). The literature discusses permafrost thaw as a contributing factor at both sites.
+
+In several documented cases, instruments detected slope movement before failure. The paper discusses how borehole measurements, remote sensing and electrical resistivity tomography (ERT) can help track changes in rock temperature, slope movement and subsurface conditions.
+
+*Source: 2024 natural hazards seminar paper, Sections 2–5.*
 
 [← Back to projects]({{ '/projects/' | relative_url }})
