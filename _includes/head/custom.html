@@ -4,9 +4,24 @@
   }
 
   @media (min-width: 1024px) {
+    body {
+      --portfolio-content-gap: clamp(1rem, 3vw, 3rem);
+      --portfolio-sidebar-width: 200px;
+    }
+
+    body:has(.sidebar .author__avatar) .masthead__menu {
+      padding-inline-start: calc(var(--portfolio-sidebar-width) + var(--portfolio-content-gap));
+    }
+
     .sidebar:has(.author__avatar) ~ :is(.page, .archive) {
       box-sizing: border-box;
-      padding-inline-start: clamp(1rem, 3vw, 3rem);
+      padding-inline-start: var(--portfolio-content-gap);
+    }
+  }
+
+  @media (min-width: 1280px) {
+    body {
+      --portfolio-sidebar-width: 300px;
     }
   }
 
