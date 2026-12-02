@@ -59,10 +59,11 @@
     text-decoration: underline;
   }
 
-  @media (max-width: 420px) {
-    .greedy-nav .site-title {
-      min-width: 0;
-      white-space: normal;
-    }
+  #site-nav .visible-links {
+    justify-content: flex-start;
+  }
+
+  #site-nav .visible-links li:first-child a {
+    margin-inline-start: 0;
   }
 </style>
