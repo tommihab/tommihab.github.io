@@ -1,11 +1,11 @@
 ---
 layout: single
 title: "Welcome to my E-Portfolio"
+permalink: /
+locale: en
+portfolio_route: home
 author_profile: true
 ---
 
-<p>
-  I’m Tommi Haberstock, Erasmus Mundus student in the Copernicus Master in Digital Earth.
-  This portfolio showcases my work in geovisualisuation, remote sensing,
-  and hydrological modelling and other fields
-</p>
+{% assign copy = site.data.portfolio[page.locale] %}
+{% include portfolio/home.html %}

@@ -1,0 +1,61 @@
+{% assign locale = include.locale | default: site.locale %}
+{% assign copy = site.data.portfolio[locale] | default: site.data.portfolio.en %}
+{% assign prefix = '/' %}
+{% case locale %}
+  {% when 'de' %}{% assign prefix = '/de/' %}
+  {% when 'zh-CN' %}{% assign prefix = '/zh/' %}
+{% endcase %}
+{% assign current_route = page.portfolio_route | default: 'home' %}
+{% capture logo_path %}{{ site.logo }}{% endcapture %}
+
+<div class="masthead">
+  <div class="masthead__inner-wrap">
+    <div class="masthead__menu">
+      <nav id="site-nav" class="greedy-nav" aria-label="{{ copy.navigation }}">
+        {% unless logo_path == empty %}
+          <a class="site-logo" href="{{ prefix | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.masthead_title | default: site.title }}"></a>
+        {% endunless %}
+        <a class="site-title" href="{{ prefix | relative_url }}">
+          {{ site.masthead_title | default: site.title | escape_once | strip }}
+          {% if site.subtitle %}<span class="site-subtitle">{{ site.subtitle | escape_once | strip }}</span>{% endif %}
+        </a>
+        <ul class="visible-links">
+          {%- for link in site.data.navigation.main -%}
+            {% assign nav_url = link.url %}
+            {% assign nav_title = link.title %}
+            {% if link.key %}
+              {% assign nav_url = link.url | remove_first: '/' | prepend: prefix %}
+              {% assign nav_title = copy[link.key] %}
+            {% endif %}
+            <li class="masthead__menu-item">
+              <a
+                href="{{ nav_url | relative_url }}"
+                {% if link.description %} title="{{ link.description }}"{% endif %}
+                {% if link.target %} target="{{ link.target }}"{% endif %}
+              >{{ nav_title }}</a>
+            </li>
+          {%- endfor -%}
+        </ul>
+
+        <button class="greedy-nav__toggle hidden" type="button">
+          <span class="visually-hidden">{{ site.data.ui-text[locale].menu_label | default: "Toggle menu" }}</span>
+          <div class="navicon"></div>
+        </button>
+        <ul class="hidden-links hidden"></ul>
+        <div class="portfolio-languages" role="group" aria-label="{{ copy.language }}">
+          {% assign suffix = '' %}
+          {% unless current_route == 'home' %}
+            {% assign suffix = current_route | append: '/' %}
+          {% endunless %}
+          {% assign language_codes = 'en,de,zh-CN' | split: ',' %}
+          {% assign language_labels = 'English,Deutsch,简体中文' | split: ',' %}
+          {% assign language_roots = '/,/de/,/zh/' | split: ',' %}
+          {% for code in language_codes %}
+            {% assign language_url = language_roots[forloop.index0] | append: suffix %}
+            <a href="{{ language_url | relative_url }}" lang="{{ code }}" hreflang="{{ code }}"{% if locale == code %} aria-current="true"{% endif %}>{{ language_labels[forloop.index0] }}</a>
+          {% endfor %}
+        </div>
+      </nav>
+    </div>
+  </div>
+</div>

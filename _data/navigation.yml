@@ -1,15 +1,11 @@
 main:
-  - title: "Home"
+  - key: home
     url: /
-  - title: "CV"
+  - title: CV
     url: /assets/images/CV_Tommi_Haberstock.pdf
-  - title: "Projects"
+  - key: projects
     url: /projects/
-  - title: "Thesis"
-    url: /thesis/
-  - title: "Contact"
+  - key: contact
     url: /contact/
-  - title: "Tags"
-    url: /tags/
-  - title: "About"
+  - key: about
     url: /about/

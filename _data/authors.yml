@@ -1,0 +1,31 @@
+de:
+  name   : "Tommi Haberstock"
+  avatar : "/assets/images/Foto_Tommi_Haberstock.jpg"
+  bio: "Student im Copernicus Master in Digital Earth mit Interesse an Geovisualisierung, Fernerkundung und hydrologischer Modellierung"
+  home: "/de/"
+  links:
+    - label: "haberstocktommi@gmail.com"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:haberstocktommi@gmail.com"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/tommi-haberstock"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/tommihab"
+
+zh-CN:
+  name   : "Tommi Haberstock"
+  avatar : "/assets/images/Foto_Tommi_Haberstock.jpg"
+  bio: "Copernicus Master in Digital Earth 硕士生，关注地理可视化、遥感和水文建模"
+  home: "/zh/"
+  links:
+    - label: "haberstocktommi@gmail.com"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:haberstocktommi@gmail.com"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/tommi-haberstock"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/tommihab"

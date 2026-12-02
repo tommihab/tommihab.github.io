@@ -3,6 +3,7 @@ layout: single
 title: "Thesis"
 permalink: /thesis/
 author_profile: true
+portfolio_route: projects
 ---
 
-Details about my thesis will be added here.
+You can find my [thesis under Projects]({{ '/projects/#thesis' | relative_url }}).

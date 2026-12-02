@@ -2,4 +2,38 @@
   .sidebar:has(.author__avatar) {
     opacity: 1;
   }
+
+  .portfolio-languages {
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    gap: 0.6em;
+    margin-inline-start: 0.65em;
+    font-size: 0.7em;
+    white-space: nowrap;
+  }
+
+  .greedy-nav .portfolio-languages a {
+    display: inline-block;
+    margin: 0;
+    padding: 0.35em 0;
+  }
+
+  .portfolio-languages a[aria-current="true"] {
+    font-weight: bold;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  @media (max-width: 420px) {
+    .portfolio-languages {
+      gap: 0.4em;
+      margin-inline-start: 0.45em;
+    }
+
+    .greedy-nav .site-title {
+      min-width: 0;
+      white-space: normal;
+    }
+  }
 </style>

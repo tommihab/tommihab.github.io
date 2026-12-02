@@ -1,0 +1,12 @@
+---
+layout: single
+title: "欢迎访问我的电子作品集"
+permalink: /zh/
+locale: zh-CN
+portfolio_route: home
+author_profile: true
+author: zh-CN
+---
+
+{% assign copy = site.data.portfolio[page.locale] %}
+{% include portfolio/home.html %}

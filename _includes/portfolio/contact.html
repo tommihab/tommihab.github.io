@@ -1,0 +1,14 @@
+<p>{{ copy.contactText }} <a href="mailto:{{ site.email }}">{{ site.email }}</a>{% unless page.locale == 'zh-CN' %}.{% endunless %}</p>
+
+<form action="https://formspree.io/f/xaeoroln" method="post">
+  <label for="contact-name">{{ copy.name }}</label>
+  <input id="contact-name" type="text" name="name" autocomplete="name">
+  <label for="contact-email">{{ copy.email }}</label>
+  <input id="contact-email" type="email" name="email" autocomplete="email" required>
+  <label for="contact-subject">{{ copy.subject }}</label>
+  <input id="contact-subject" type="text" name="subject">
+  <label for="contact-message">{{ copy.message }}</label>
+  <textarea id="contact-message" name="message" rows="6" required></textarea>
+  <p><small>{{ copy.notice }}</small></p>
+  <button type="submit" class="btn btn--primary">{{ copy.send }}</button>
+</form>
