@@ -4,6 +4,8 @@
 {% case locale %}
   {% when 'de' %}{% assign prefix = '/de/' %}
   {% when 'zh-CN' %}{% assign prefix = '/zh/' %}
+  {% when 'it' %}{% assign prefix = '/it/' %}
+  {% when 'cs' %}{% assign prefix = '/cs/' %}
 {% endcase %}
 {% assign current_route = page.portfolio_route | default: 'home' %}
 {% capture logo_path %}{{ site.logo }}{% endcapture %}
@@ -49,9 +51,9 @@
           {% unless current_route == 'home' %}
             {% assign suffix = current_route | append: '/' %}
           {% endunless %}
-          {% assign language_codes = 'en,de,zh-CN' | split: ',' %}
-          {% assign language_labels = 'English,Deutsch,简体中文' | split: ',' %}
-          {% assign language_roots = '/,/de/,/zh/' | split: ',' %}
+          {% assign language_codes = 'en,de,zh-CN,it,cs' | split: ',' %}
+          {% assign language_labels = 'English,Deutsch,简体中文,Italiano,Čeština' | split: ',' %}
+          {% assign language_roots = '/,/de/,/zh/,/it/,/cs/' | split: ',' %}
           {% for code in language_codes %}
             {% assign language_url = language_roots[forloop.index0] | append: suffix %}
             <a href="{{ language_url | relative_url }}" lang="{{ code }}" hreflang="{{ code }}"{% if locale == code %} aria-current="true"{% endif %}>{{ language_labels[forloop.index0] }}</a>

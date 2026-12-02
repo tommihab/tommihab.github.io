@@ -5,7 +5,7 @@ main:
     url: /assets/images/CV_Tommi_Haberstock.pdf
   - key: projects
     url: /projects/
-  - key: contact
-    url: /contact/
   - key: about
     url: /about/
+  - key: contact
+    url: /contact/

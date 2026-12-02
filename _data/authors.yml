@@ -29,3 +29,35 @@ zh-CN:
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
       url: "https://github.com/tommihab"
+
+it:
+  name   : "Tommi Haberstock"
+  avatar : "/assets/images/Foto_Tommi_Haberstock.jpg"
+  bio: "Studente del Copernicus Master in Digital Earth, interessato alla geovisualizzazione, al telerilevamento e alla modellazione idrologica"
+  home: "/it/"
+  links:
+    - label: "haberstocktommi@gmail.com"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:haberstocktommi@gmail.com"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/tommi-haberstock"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/tommihab"
+
+cs:
+  name   : "Tommi Haberstock"
+  avatar : "/assets/images/Foto_Tommi_Haberstock.jpg"
+  bio: "Student programu Copernicus Master in Digital Earth se zájmem o geovizualizaci, dálkový průzkum Země a hydrologické modelování"
+  home: "/cs/"
+  links:
+    - label: "haberstocktommi@gmail.com"
+      icon: "fas fa-fw fa-envelope"
+      url: "mailto:haberstocktommi@gmail.com"
+    - label: "LinkedIn"
+      icon: "fab fa-fw fa-linkedin"
+      url: "https://www.linkedin.com/in/tommi-haberstock"
+    - label: "GitHub"
+      icon: "fab fa-fw fa-github"
+      url: "https://github.com/tommihab"

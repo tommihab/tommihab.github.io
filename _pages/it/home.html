@@ -1,0 +1,12 @@
+---
+layout: single
+title: "Benvenuti nel mio portfolio digitale"
+permalink: /it/
+locale: it
+portfolio_route: home
+author_profile: true
+author: it
+---
+
+{% assign copy = site.data.portfolio[page.locale] %}
+{% include portfolio/home.html %}
