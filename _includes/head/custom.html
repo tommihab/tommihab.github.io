@@ -3,34 +3,48 @@
     opacity: 1;
   }
 
+  @media (min-width: 1024px) {
+    .sidebar:has(.author__avatar) ~ :is(.page, .archive) {
+      box-sizing: border-box;
+      padding-inline-start: clamp(1rem, 3vw, 3rem);
+    }
+  }
+
   .portfolio-languages {
-    display: flex;
+    position: relative;
     flex-shrink: 0;
-    align-items: center;
-    gap: 0.6em;
     margin-inline-start: 0.65em;
-    font-size: 0.7em;
+    font-size: 0.8em;
+  }
+
+  .portfolio-languages summary {
+    cursor: pointer;
+    padding: 0.5em 0;
     white-space: nowrap;
   }
 
-  .greedy-nav .portfolio-languages a {
-    display: inline-block;
-    margin: 0;
-    padding: 0.35em 0;
+  .portfolio-language-options {
+    position: absolute;
+    z-index: 20;
+    inset-inline-end: 0;
+    min-width: max-content;
+    border: 1px solid #d5d9dc;
+    background: #fff;
+    box-shadow: 0 0.2em 0.45em rgb(0 0 0 / 12%);
   }
 
-  .portfolio-languages a[aria-current="true"] {
+  .greedy-nav .portfolio-language-options a {
+    display: block;
+    margin: 0;
+    padding: 0.5em 0.8em;
+  }
+
+  .portfolio-language-options a[aria-current="true"] {
     font-weight: bold;
     text-decoration: underline;
-    text-underline-offset: 0.2em;
   }
 
   @media (max-width: 420px) {
-    .portfolio-languages {
-      gap: 0.4em;
-      margin-inline-start: 0.45em;
-    }
-
     .greedy-nav .site-title {
       min-width: 0;
       white-space: normal;

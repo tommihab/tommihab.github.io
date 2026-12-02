@@ -42,7 +42,9 @@
           <div class="navicon"></div>
         </button>
         <ul class="hidden-links hidden"></ul>
-        <div class="portfolio-languages" role="group" aria-label="{{ copy.language }}">
+        <details class="portfolio-languages">
+          <summary>{{ copy.language }}</summary>
+          <div class="portfolio-language-options">
           {% assign suffix = '' %}
           {% unless current_route == 'home' %}
             {% assign suffix = current_route | append: '/' %}
@@ -54,7 +56,8 @@
             {% assign language_url = language_roots[forloop.index0] | append: suffix %}
             <a href="{{ language_url | relative_url }}" lang="{{ code }}" hreflang="{{ code }}"{% if locale == code %} aria-current="true"{% endif %}>{{ language_labels[forloop.index0] }}</a>
           {% endfor %}
-        </div>
+          </div>
+        </details>
       </nav>
     </div>
   </div>

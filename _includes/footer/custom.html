@@ -15,8 +15,9 @@
 
 <style>
   .portfolio-footer-logos {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
     align-items: center;
     gap: 1rem;
     margin-bottom: 1rem;
@@ -24,9 +25,11 @@
 
   .portfolio-footer-logos img {
     display: block;
-    width: 100%;
-    height: 3.5rem;
+    width: 6.5rem;
+    max-width: 100%;
+    height: 3rem;
     object-fit: contain;
+    object-position: left center;
   }
 
   .page__footer {
