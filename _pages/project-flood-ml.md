@@ -50,6 +50,4 @@ In ArcGIS Pro, the workflow uses a digital elevation model (DEM) from OpenGeodat
   <figcaption>Ems catchment upstream of the Einen gauge and the precipitation measuring station at Versmold.</figcaption>
 </figure>
 
-*Source: 2025 Spatial Analysis seminar paper, Sections 3–5.*
-
 [← Back to projects]({{ '/projects/' | relative_url }})

@@ -55,6 +55,4 @@ In the 12-hour forecast shown below, the LSTM followed the rise to around 150 m�
   <figcaption>Observed and predicted discharge under low (A), medium (B) and high (C) flow conditions at the 12-hour forecast horizon.</figcaption>
 </figure>
 
-*Source: 2026 bachelor’s thesis, Sections 3.1–3.4 and Tables 5–7.*
-
 [← Back to projects]({{ '/projects/' | relative_url }})

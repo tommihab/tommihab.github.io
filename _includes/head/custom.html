@@ -87,6 +87,22 @@
   .project-card-title { display: block; padding: 0.9rem; font-size: 0.8em; font-weight: 600; line-height: 1.35; }
   .page:has(.project-grid) > .page__inner-wrap > header { display: none; }
   .project-thesis { margin-bottom: 2rem; }
+
+  .hebron-project .initial-content {
+    container-type: inline-size;
+  }
+
+  .hebron-interactive-map {
+    display: block;
+    box-sizing: border-box;
+    width: 100%;
+    /* Extend into the right gutter beyond the theme's centred 1280px main. */
+    width: calc(100% + max(0px, 50cqw - 640px));
+    max-width: none;
+    height: clamp(26rem, 72vh, 46rem);
+    border: 1px solid #dfe4e5;
+    border-radius: 0.4rem;
+  }
   @media (max-width: 800px) { .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 500px) { .project-grid { grid-template-columns: 1fr; } }
 </style>

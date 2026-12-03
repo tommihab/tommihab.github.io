@@ -5,24 +5,23 @@ permalink: /projects/hebron/
 locale: en
 portfolio_route: projects
 author_profile: true
+classes: hebron-project
 ---
 
 This GeoHumanitarian Action project uses satellite imagery and aerial orthophotos to study vegetation and built-up change in Hebron Governorate, West Bank. The regional analysis covers the Hebron study area at 10 m resolution. A separate case study examines individual buildings in Khirbet al-Fakheit, Masafer Yatta.
-
-**Project team:** Ashley Zhang, Rocío López, Axcel Ishimwe and Tommi Haberstock.
 
 ## Interactive land-cover change map
 
 Explore the regional analysis in ArcGIS Experience Builder.
 
 <iframe
+  class="hebron-interactive-map"
   src="https://experience.arcgis.com/experience/b3d5ab018e5e46ba85facca4bc0b9f58"
   title="Interactive ArcGIS map of land-cover change in Hebron"
   width="960"
   height="640"
   loading="lazy"
-  allowfullscreen
-  style="display: block; width: 100%; height: clamp(26rem, 72vh, 46rem); border: 1px solid #dfe4e5; border-radius: 0.4rem;">
+  allowfullscreen>
 </iframe>
 
 [Open the map in ArcGIS](https://experience.arcgis.com/experience/b3d5ab018e5e46ba85facca4bc0b9f58) · [View the static regional map](https://github.com/tommihab/Hebron-Analysis-Earth-Observation/blob/cddb439bc68c6d3392ce99f4d3e9834a57976661/results/hebron_landcover_change/maps/Hebron_LandCover_Change_2026.png)
@@ -37,13 +36,25 @@ The analysis compares June–September 2026 with a baseline built from the same 
 | Potential built-up expansion | 418.91 ha | 2.71% of baseline built-up area |
 | Potential built-up reduction | 7.47 ha | 0.05% of baseline built-up area |
 
-The vegetation loss and built-up expansion layers overlap across 11.89 ha, or 2.60% of the mapped vegetation loss. The overlap identifies places for follow-up with higher-resolution imagery. The two regional layers flag candidates for review. Moisture stress, mixed pixels and misclassification can affect the mapped changes.
+### Interpreting the regional map
+
+Potential vegetation loss appears in scattered patches across the study area. The vegetation index measures changes in the dry-season signal, which can reflect shifts in vegetation cover, differences in rainfall or crop management. The comparison with a three-year baseline shows where conditions in 2026 differed from the baseline average. Pinpointing when those changes began would require observations from the intervening years.
+
+Potential built-up expansion appears in clusters, including in the northern and central parts of the study area, and covers about 56 times as much area as potential reduction. These areas reflect shifts in Dynamic World's estimated built-up probability. Bright bare ground and 10 m pixels that combine roofs, roads and soil can affect the result, especially around the edges of developed areas.
+
+The two layers overlap across 11.89 ha, equivalent to 2.60% of the mapped vegetation loss and 2.84% of the mapped built-up expansion. Most of the mapped vegetation decline falls outside the expansion layer. The overlapping patches are useful places to check imagery from matching dates before drawing conclusions about land conversion.
 
 ## Building change in Khirbet al-Fakheit, 2021–2023
 
 The local case study used GeoMOLG orthophotos from 2021, 2022 and 2023 for a 1 × 1 km area. The imagery was resampled to 30 cm, and the pretrained HOTOSM DINOv3 Buildings Small model produced annual building masks. Comparing the masks pixel by pixel identified stable building coverage and potential gains and losses.
 
-Between 2021 and 2023, the model detected **1,083.4 m² of potential gain** and **1,330.3 m² of potential loss**, giving a **net decrease of 246.9 m²** in predicted building coverage. Differences in image alignment, shadows and segmentation can contribute to those totals. The results have yet to be verified against independent building footprints.
+### Interpreting the building changes
+
+The area classified as buildings increased from **3,268.8 m² in 2021** to **3,542.5 m² in 2022**, then fell to **3,021.9 m² in 2023**. Comparing the 2021 and 2023 images directly, the model detected **1,083.4 m² of potential gain** and **1,330.3 m² of potential loss**. The resulting **net decrease of 246.9 m²** is about 7.6% of the 2021 estimate. About 1,938.5 m² was classified as building area in both images.
+
+The modest net decrease combines over 2,400 m² of pixels that changed classification in one direction or the other. The close-up helps interpret those pixels. For example, red and green strips on opposite edges of the same roof can result from small shifts in image alignment or in the outline drawn by the model. A change covering an entire roof is a clearer candidate for visual review. Shadows and roof materials can also affect segmentation, and the estimates have yet to be checked against independent building footprints.
+
+The regional and local results describe different places, periods and types of change. The regional map identifies shifts in the vegetation signal and built-up probability between a multi-year baseline and 2026. The orthophoto comparison looks at individual buildings in one small area between 2021 and 2023.
 
 <figure style="max-width: 46rem;">
   <a href="https://raw.githubusercontent.com/tommihab/Hebron-Analysis-Earth-Observation/cddb439bc68c6d3392ce99f4d3e9834a57976661/results/khirbet_orthophoto/Graphics/Full_tile_Building_change_detection_21_23.png"><img src="https://raw.githubusercontent.com/tommihab/Hebron-Analysis-Earth-Observation/cddb439bc68c6d3392ce99f4d3e9834a57976661/results/khirbet_orthophoto/Graphics/Full_tile_Building_change_detection_21_23.png" alt="2023 orthophoto of the full Khirbet al-Fakheit study tile with stable building coverage in blue, potential gains in green and potential losses in red." loading="lazy" decoding="async" style="width: 100%; height: auto;"></a>

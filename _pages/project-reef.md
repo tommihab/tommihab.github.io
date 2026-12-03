@@ -33,6 +33,4 @@ The findings support matching fertiliser amounts to crop needs and avoiding appl
 
 Reducing nutrient inputs can improve coral resilience to heat stress. The review also found uncertainty in the size of nutrient loads and disagreement over chlorophyll thresholds used to assess eutrophication. These differences matter when comparing studies and setting management targets.
 
-*Source: my 2024 seminar paper, “Auswirkungen des Zuckerrohranbaus auf den Nährstoffeintrag in das Great Barrier Reef und seine Folgen für das Ökosystem”, particularly Sections 3.1–3.4 and the conclusion. Figures and findings are from the literature reviewed in that paper; the catchment land-use map is my own work.*
-
 [← Back to projects]({{ '/projects/' | relative_url }})

@@ -35,6 +35,4 @@ The three climate scenarios project warming in every season in the Northeastern 
 
 In several documented cases, instruments detected slope movement before failure. The paper discusses how borehole measurements, remote sensing and electrical resistivity tomography (ERT) can help track changes in rock temperature, slope movement and subsurface conditions.
 
-*Source: 2024 natural hazards seminar paper, Sections 2–5.*
-
 [← Back to projects]({{ '/projects/' | relative_url }})

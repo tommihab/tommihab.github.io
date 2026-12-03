@@ -49,6 +49,4 @@ At the 5-day lead time, the forecasts generally followed the timing and shape of
 
 The study selected the model configuration based on its performance at the 5-day lead time. Soil moisture reduced performance in the tested setup, so the final model used precipitation, actual evapotranspiration and antecedent discharge.
 
-*Source: Haberstock & Western, Darling River manuscript, Sections 4–6.*
-
 [← Back to projects]({{ '/projects/' | relative_url }})
