@@ -4,41 +4,41 @@
       "id": "allgaeu",
       "lat": 47.62,
       "lng": 10.35,
-      "zoom": 5
+      "zoom": 14
     },
     {
       "id": "cologne",
       "lat": 50.94,
       "lng": 6.96,
-      "zoom": 5.5
+      "zoom": 16
     },
     {
       "id": "melbourne",
       "lat": -37.81,
       "lng": 144.96,
-      "zoom": 5
+      "zoom": 10
     },
     {
       "id": "salzburg",
       "lat": 47.8,
       "lng": 13.05,
-      "zoom": 5.5
+      "zoom": 16
     },
     {
       "id": "olomouc",
       "lat": 49.59,
       "lng": 17.25,
-      "zoom": 5.5
+      "zoom": 16
     }
   ],
   "locales": {
     "en": {
       "intro": "I’m a geographer from the Allgäu studying for the Copernicus Master in Digital Earth. I use satellite images to trace where floodwater went and river gauge records to forecast how much water will flow downstream.",
       "title": "My academic stations",
-      "hint": "Choose a place on the map or follow the stops in order.",
+      "hint": "Choose a place to fly there, or drag to turn the globe.",
       "previous": "Previous",
       "next": "Next",
-      "overview": "Show all places",
+      "overview": "Globe view",
       "zoomIn": "Zoom in",
       "zoomOut": "Zoom out",
       "away": "Away from desk",
@@ -75,10 +75,10 @@
     "de": {
       "intro": "Ich komme aus dem Allgäu, habe Geographie studiert und mache gerade den Copernicus Master in Digital Earth. Mit Satellitenbildern untersuche ich, welche Flächen bei einem Hochwasser überflutet waren. Mit Pegeldaten versuche ich vorherzusagen, wie viel Wasser flussabwärts ankommt.",
       "title": "Meine akademischen Stationen",
-      "hint": "Wähle einen Ort auf der Karte oder erkunde die Stationen der Reihe nach.",
+      "hint": "Wähle einen Ort für den Flug dorthin oder ziehe am Globus, um ihn zu drehen.",
       "previous": "Zurück",
       "next": "Weiter",
-      "overview": "Alle Orte zeigen",
+      "overview": "Globusansicht",
       "zoomIn": "Vergrößern",
       "zoomOut": "Verkleinern",
       "away": "Abseits vom Schreibtisch",
@@ -115,10 +115,10 @@
     "it": {
       "intro": "Sono un geografo dell’Allgäu e frequento il Copernicus Master in Digital Earth. Uso le immagini satellitari per ricostruire le aree inondate e i dati idrometrici per prevedere la portata dei fiumi a valle.",
       "title": "Le tappe del mio percorso accademico",
-      "hint": "Scegli un luogo sulla mappa o segui le tappe in ordine.",
+      "hint": "Scegli una tappa per raggiungerla sul globo, oppure trascina per ruotarlo.",
       "previous": "Indietro",
       "next": "Avanti",
-      "overview": "Mostra tutti i luoghi",
+      "overview": "Vista del globo",
       "zoomIn": "Ingrandisci",
       "zoomOut": "Riduci",
       "away": "Lontano dalla scrivania",
@@ -155,10 +155,10 @@
     "cs": {
       "intro": "Jsem geograf z bavorského Allgäu a studuji program Copernicus Master in Digital Earth. Ze satelitních snímků zjišťuji, která místa při povodních zaplavila voda, a z dat vodoměrných stanic předpovídám průtok řek.",
       "title": "Moje studijní cesta",
-      "hint": "Vyber místo na mapě nebo postupně projdi všechny zastávky.",
+      "hint": "Vyber místo a přileť k němu, nebo tažením otoč glóbus.",
       "previous": "Zpět",
       "next": "Dále",
-      "overview": "Zobrazit všechna místa",
+      "overview": "Celý glóbus",
       "zoomIn": "Přiblížit",
       "zoomOut": "Oddálit",
       "away": "Mimo pracovnu",
@@ -195,10 +195,10 @@
     "zh-CN": {
       "intro": "我来自德国阿尔高，学习地理学，目前在哥白尼数字地球硕士项目就读。我用卫星影像追踪洪水淹没了哪些地方，也用水文站的观测数据预测下游的流量。",
       "title": "我的求学足迹",
-      "hint": "可以在地图上选择一个地点，也可以按顺序浏览。",
+      "hint": "选择一个地点，地球仪会旋转并放大到那里。也可以拖动地球仪自由旋转。",
       "previous": "上一站",
       "next": "下一站",
-      "overview": "显示所有地点",
+      "overview": "全球视图",
       "zoomIn": "放大",
       "zoomOut": "缩小",
       "away": "书桌之外",

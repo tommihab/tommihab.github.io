@@ -1,141 +1,255 @@
 (async function () {
   const section = document.querySelector(".academic-story");
-  if (!section || !window.L) return;
-
+  if (!section || !window.d3) return;
   const atlas = section.querySelector(".academic-atlas");
-  const container = section.querySelector(".academic-map");
+  const globe = atlas.querySelector(".academic-map");
+  const canvas = globe.querySelector("canvas");
+  const ctx = canvas.getContext("2d");
+  if (!ctx) return;
+
   const places = section.querySelector(".academic-places");
   const controls = section.querySelector(".academic-controls");
-  const previous = section.querySelector(".academic-previous");
-  const next = section.querySelector(".academic-next");
+  const prev = controls.querySelector(".academic-previous");
+  const next = controls.querySelector(".academic-next");
+  const plus = atlas.querySelector(".academic-zoom-in");
+  const minus = atlas.querySelector(".academic-zoom-out");
   const hint = section.querySelector(".academic-hint");
+  const reducedMotion = matchMedia("(prefers-reduced-motion: reduce)");
   const stations = Array.from(section.querySelectorAll(".academic-chapters li"), chapter => ({
     chapter,
     name: chapter.querySelector("h3").textContent,
-    position: [Number(chapter.dataset.lat), Number(chapter.dataset.lng)],
-    zoom: Number(chapter.dataset.zoom)
+    position: [+chapter.dataset.lng, +chapter.dataset.lat],
+    zoom: +chapter.dataset.zoom
   }));
-  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  let map;
-  let activeIndex = 0;
 
   try {
-    const response = await fetch(container.dataset.geography);
+    const response = await fetch(globe.dataset.geography);
     if (!response.ok) return;
-    const geography = await response.json();
+    const world = await response.json();
+    // The midpoint of the two most distant stops shows both Europe and Australia.
+    const first = stations[0].position;
+    const farthest = d3.greatest(stations, s => d3.geoDistance(first, s.position));
+    const overview = d3.geoInterpolate(first, farthest.position)(0.5);
+    const projection = d3.geoOrthographic().precision(.6);
+    const path = d3.geoPath(projection, ctx);
+    const grid = d3.geoGraticule().step([15, 15])();
+    const names = typeof Intl.DisplayNames === "function"
+      ? new Intl.DisplayNames([document.documentElement.lang || "en"], { type: "region" }) : null;
+    const labels = world.features.map(({ properties: p }) => ({
+      name: names && /^[A-Z]{2}$/.test(p.country) ? names.of(p.country) : p.name,
+      point: [p.label[1], p.label[0]], rank: p.rank
+    })).sort((a, b) => a.rank - b.rank);
+    const maxZoom = 24;
+    let center = overview, zoom = 1, active = 0, flight = 0;
+    let width, height, baseRadius, drag;
+    const clamp = (n, low, high) => Math.max(low, Math.min(high, n));
+    const visible = point => d3.geoDistance(center, point) < Math.PI / 2 - .008;
 
-    atlas.hidden = false;
-    map = L.map(container, {
-      minZoom: 1, maxZoom: 7, zoomSnap: 0.25, scrollWheelZoom: false,
-      zoomControl: false, zoomAnimation: !reducedMotion.matches,
-      fadeAnimation: !reducedMotion.matches, preferCanvas: true,
-      maxBounds: [[-85, -180], [85, 180]], maxBoundsViscosity: 0.9
-    }).setView(stations[0].position, stations[0].zoom);
-
-    L.control.zoom({
-      zoomInTitle: container.dataset.zoomIn,
-      zoomOutTitle: container.dataset.zoomOut
-    }).addTo(map);
-    L.geoJSON(geography, {
-      interactive: false,
-      style: { color: "#acbdb3", weight: 1, fillColor: "#f4f3e8", fillOpacity: 1 },
-      attribution: '<a href="https://www.naturalearthdata.com/">Natural Earth</a>'
-    }).addTo(map);
-
-    const labelLayer = L.layerGroup().addTo(map);
-    const countries = geography.features.map(feature => feature.properties)
-      .sort((a, b) => a.rank - b.rank);
-    const regionNames = typeof Intl.DisplayNames === "function"
-      ? new Intl.DisplayNames([document.documentElement.lang || "en"], { type: "region" })
-      : null;
-
-    function drawCountryLabels() {
-      labelLayer.clearLayers();
-      const bounds = map.getBounds();
-      const zoom = map.getZoom();
-      const used = stations.filter(stop => bounds.contains(stop.position))
-        .map(stop => map.latLngToContainerPoint(stop.position));
-      for (const country of countries) {
-        if (!bounds.contains(country.label) || country.rank > Math.max(1, zoom - 0.5)) continue;
-        const point = map.latLngToContainerPoint(country.label);
-        if (used.some(other => Math.abs(point.x - other.x) < 88 && Math.abs(point.y - other.y) < 28)) continue;
-        const label = document.createElement("span");
-        const validCode = /^[A-Z]{2}$/.test(country.country);
-        label.textContent = regionNames && validCode ? regionNames.of(country.country) : country.name;
-        L.marker(country.label, {
-          icon: L.divIcon({ className: "academic-country", html: label, iconSize: [120, 14] }),
-          pane: "shadowPane", interactive: false, keyboard: false
-        }).addTo(labelLayer);
-        used.push(point);
-      }
+    function drawGeography(shape, fill, stroke, weight) {
+      ctx.beginPath();
+      path(shape);
+      if (fill) { ctx.fillStyle = fill; ctx.fill(); }
+      ctx.strokeStyle = stroke;
+      ctx.lineWidth = weight;
+      ctx.stroke();
     }
 
-    const pin = L.divIcon({ className: "academic-marker", iconSize: [34, 36], iconAnchor: [17, 26] });
-    stations.forEach((station, index) => {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.textContent = station.name;
-      button.setAttribute("aria-controls", station.chapter.id);
-      button.addEventListener("click", () => selectStation(index));
-      places.append(button);
-      station.button = button;
-
-      const marker = L.marker(station.position, { icon: pin, title: station.name });
-      marker.addTo(map);
-      const element = marker.getElement();
-      element.setAttribute("aria-label", station.name);
-      element.addEventListener("keydown", event => {
-        if (event.key === " ") {
-          event.preventDefault();
-          selectStation(index);
+    function drawPins() {
+      const pins = [];
+      for (const station of stations) {
+        const [x, y] = projection(station.position);
+        station.marker.hidden = !visible(station.position) || x < 0 || y < 0 || x > width || y > height;
+        if (!station.marker.hidden) pins.push({ station, x, y, anchorX: x, anchorY: y });
+      }
+      // Keep neighbouring pins selectable when the whole globe is visible.
+      for (let pass = 0; pass < 9; pass++) {
+        for (let i = 0; i < pins.length; i++) {
+          for (let j = i + 1; j < pins.length; j++) {
+            const a = pins[i], b = pins[j];
+            const dx = b.x - a.x || .001, dy = b.y - a.y;
+            const distance = Math.hypot(dx, dy);
+            if (distance >= 34) continue;
+            const shift = (34 - distance) / (2 * distance);
+            a.x -= dx * shift; a.y -= dy * shift;
+            b.x += dx * shift; b.y += dy * shift;
+          }
         }
-      });
-      const tooltip = document.createElement("span");
-      tooltip.textContent = station.name;
-      marker.bindTooltip(tooltip, { direction: "top", offset: [0, -23], opacity: 1 });
-      marker.on("click", () => selectStation(index));
-      station.marker = marker;
-    });
-
-    function selectStation(index) {
-      map.stop();
-      activeIndex = index;
-      stations.forEach((station, i) => {
-        const selected = i === index;
-        station.chapter.hidden = !selected;
-        station.button.setAttribute("aria-pressed", String(selected));
-        station.marker.getElement().classList.toggle("is-active", selected);
-        station.marker.setZIndexOffset(selected ? 1000 : 0);
-        if (!selected) station.marker.closeTooltip();
-      });
-      const station = stations[index];
-      const isNearby = map.distance(map.getCenter(), station.position) < 1200000;
-      if (isNearby && !reducedMotion.matches) {
-        map.flyTo(station.position, station.zoom, { duration: 0.55 });
-      } else {
-        map.setView(station.position, station.zoom, { animate: false });
       }
-      station.marker.openTooltip();
-      previous.disabled = index === 0;
-      next.disabled = index === stations.length - 1;
+      ctx.lineWidth = 1;
+      ctx.strokeStyle = "#294e57";
+      for (const pin of pins) {
+        pin.x = clamp(pin.x, 16, width - 16);
+        pin.y = clamp(pin.y, 16, height - 16);
+        if (Math.hypot(pin.x - pin.anchorX, pin.y - pin.anchorY) > 4) {
+          ctx.beginPath();
+          ctx.moveTo(pin.anchorX, pin.anchorY);
+          ctx.lineTo(pin.x, pin.y);
+          ctx.stroke();
+        }
+        pin.station.marker.style.transform = "translate(" + (pin.x - 16) + "px," + (pin.y - 16) + "px)";
+      }
+      return pins;
     }
 
-    previous.addEventListener("click", () => selectStation(activeIndex - 1));
-    next.addEventListener("click", () => selectStation(activeIndex + 1));
-    section.querySelector(".academic-overview").addEventListener("click", () => {
-      map.stop();
-      map.fitBounds(stations.map(station => station.position), { padding: [30, 45], animate: false });
+    function drawLabels(pins) {
+      if (zoom < 3) return;
+      const used = pins.map(p => [p.x, p.y - 12]);
+      ctx.font = "600 12px system-ui, sans-serif";
+      ctx.textAlign = "center";
+      ctx.fillStyle = "#244b4b";
+      for (const label of labels) {
+        if (label.rank > zoom || !visible(label.point)) continue;
+        const [x, y] = projection(label.point);
+        if (x < 32 || x > width - 32 || y < 22 || y > height - 22) continue;
+        if (used.some(([px, py]) => Math.abs(px - x) < 82 && Math.abs(py - y) < 27)) continue;
+        ctx.fillText(label.name, x, y);
+        used.push([x, y]);
+      }
+    }
+
+    function draw() {
+      const x = width / 2, y = height / 2, r = baseRadius * zoom;
+      projection.translate([x, y]).scale(r).rotate([-center[0], -center[1]])
+        .clipExtent([[0, 0], [width, height]]);
+      ctx.clearRect(0, 0, width, height);
+      ctx.beginPath();
+      ctx.arc(x, y, r, 0, 2 * Math.PI);
+      ctx.fillStyle = "#337888"; ctx.fill();
+      drawGeography(world, "#c2d5be", "#8ba99e", .65);
+      drawGeography(grid, null, "rgba(204,236,230,.23)", .65);
+      const light = ctx.createRadialGradient(x - r * .27, y - r * .32, r * .08, x, y, r);
+      light.addColorStop(0, "rgba(243,252,226,.13)");
+      light.addColorStop(.7, "rgba(16,56,70,.02)");
+      light.addColorStop(1, "rgba(4,32,49,.55)");
+      ctx.beginPath();
+      ctx.arc(x, y, r, 0, 2 * Math.PI);
+      ctx.fillStyle = light; ctx.fill();
+      ctx.strokeStyle = "#99c9cb"; ctx.lineWidth = 1.2; ctx.stroke();
+      drawLabels(drawPins());
+      minus.disabled = zoom <= 1;
+      plus.disabled = zoom >= maxZoom;
+    }
+
+    function resize() {
+      width = globe.clientWidth; height = globe.clientHeight;
+      if (!width || !height) return;
+      const ratio = Math.min(window.devicePixelRatio || 1, 2);
+      canvas.width = Math.round(width * ratio); canvas.height = Math.round(height * ratio);
+      ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
+      baseRadius = Math.min(width * .43, height * .44);
+      draw();
+    }
+
+    function stopFlight() { cancelAnimationFrame(flight); flight = 0; }
+
+    function flyTo(destination, targetZoom) {
+      stopFlight();
+      const startZoom = zoom;
+      const route = d3.geoInterpolate(center, destination);
+      const wideTurn = route.distance > .75;
+      const duration = wideTurn ? 1950 : 850;
+      const depart = wideTurn && startZoom > 1.2 ? .26 : 0;
+      const arrive = wideTurn && targetZoom > 1.2 ? .67 : 1;
+      const overviewZoom = Math.min(startZoom, targetZoom, 1.05);
+      const mixZoom = (from, to, t) => from * (to / from) ** d3.easeCubicInOut(t);
+      const start = performance.now();
+
+      function frame(now) {
+        const t = reducedMotion.matches ? 1 : clamp((now - start) / duration, 0, 1);
+        if (t >= 1) {
+          center = destination; zoom = targetZoom; flight = 0;
+          draw(); return;
+        }
+        if (wideTurn) {
+          const turn = clamp((t - depart * .55) / (arrive - depart * .55), 0, 1);
+          center = route(d3.easeCubicInOut(turn));
+          if (t < depart) zoom = mixZoom(startZoom, overviewZoom, t / depart);
+          else if (t > arrive) zoom = mixZoom(overviewZoom, targetZoom, (t - arrive) / (1 - arrive));
+          else zoom = overviewZoom;
+        } else {
+          center = route(d3.easeCubicInOut(t));
+          zoom = mixZoom(startZoom, targetZoom, t);
+        }
+        draw();
+        flight = requestAnimationFrame(frame);
+      }
+      frame(start);
+    }
+
+    function selectStation(index, travel = true) {
+      active = index;
+      stations.forEach((s, i) => {
+        s.chapter.hidden = i !== index;
+        s.button.setAttribute("aria-pressed", String(i === index));
+        s.marker.setAttribute("aria-pressed", String(i === index));
+      });
+      prev.disabled = index === 0;
+      next.disabled = index === stations.length - 1;
+      if (travel) flyTo(stations[index].position, stations[index].zoom);
+    }
+
+    stations.forEach((s, i) => {
+      const button = document.createElement("button");
+      button.type = "button"; button.textContent = s.name;
+      button.setAttribute("aria-controls", s.chapter.id);
+      s.button = button; places.append(button);
+      const marker = document.createElement("button");
+      marker.type = "button"; marker.className = "academic-marker";
+      marker.setAttribute("aria-controls", s.chapter.id);
+      const label = document.createElement("span");
+      label.textContent = s.name; marker.append(label);
+      s.marker = marker; globe.append(marker);
+      for (const target of [button, marker]) target.addEventListener("click", () => selectStation(i));
     });
-    map.on("moveend", drawCountryLabels);
-    places.hidden = controls.hidden = hint.hidden = false;
+
+    prev.addEventListener("click", () => selectStation(active - 1));
+    next.addEventListener("click", () => selectStation(active + 1));
+    atlas.querySelector(".academic-overview").addEventListener("click", () => flyTo(overview, 1));
+    function stepZoom(factor) {
+      stopFlight(); zoom = clamp(zoom * factor, 1, maxZoom); draw();
+    }
+    plus.addEventListener("click", () => stepZoom(1.6));
+    minus.addEventListener("click", () => stepZoom(1 / 1.6));
+
+    function rotate(dx, dy) {
+      const step = 57.3 / (baseRadius * zoom);
+      center = [((center[0] + dx * step + 540) % 360) - 180, clamp(center[1] + dy * step, -89, 89)];
+      draw();
+    }
+    canvas.addEventListener("pointerdown", event => {
+      if (!event.isPrimary || event.button !== 0) return;
+      stopFlight(); drag = [event.clientX, event.clientY];
+      canvas.setPointerCapture(event.pointerId);
+      globe.classList.add("is-dragging");
+    });
+    canvas.addEventListener("pointermove", event => {
+      if (!drag || !event.isPrimary) return;
+      rotate(drag[0] - event.clientX, event.clientY - drag[1]);
+      drag = [event.clientX, event.clientY];
+    });
+    canvas.addEventListener("lostpointercapture", () => {
+      drag = null; globe.classList.remove("is-dragging");
+    });
+    globe.addEventListener("keydown", event => {
+      if (event.target !== globe) return;
+      const steps = { ArrowLeft: [-30, 0], ArrowRight: [30, 0], ArrowUp: [0, 30], ArrowDown: [0, -30] };
+      if (steps[event.key]) { stopFlight(); rotate(...steps[event.key]); }
+      else if (event.key === "Home") flyTo(overview, 1);
+      else if (event.key === "+" || event.key === "=") stepZoom(1.6);
+      else if (event.key === "-") stepZoom(1 / 1.6);
+      else return;
+      event.preventDefault();
+    });
+
+    atlas.hidden = places.hidden = controls.hidden = hint.hidden = false;
     section.classList.add("is-interactive");
-    selectStation(0);
-    drawCountryLabels();
+    selectStation(0, false);
+    resize();
+    new ResizeObserver(resize).observe(globe);
   } catch (error) {
-    if (map) map.remove();
     atlas.hidden = places.hidden = controls.hidden = hint.hidden = true;
     section.classList.remove("is-interactive");
-    stations.forEach(station => { station.chapter.hidden = false; });
-    console.warn("The academic map could not be displayed.", error);
+    stations.forEach(s => { s.chapter.hidden = false; });
+    console.warn("The academic globe could not be displayed.", error);
   }
 })();

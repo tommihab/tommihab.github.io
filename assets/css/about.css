@@ -16,47 +16,79 @@
   border-radius: .45rem;
 }
 .academic-map {
-  height: clamp(18rem, 42vw, 26rem);
-  background: #d7e8e9;
-  font: inherit;
+  isolation: isolate;
+  position: relative;
+  height: clamp(22rem, 51vw, 29rem);
+  overflow: hidden;
+  background: radial-gradient(ellipse at 42% 34%, #204655, #102b38 64%, #0c202a);
+  cursor: grab;
 }
-.academic-map:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; }
-.academic-map .leaflet-control-zoom a { text-decoration: none; color: var(--ink); }
-.academic-map .leaflet-control-attribution { font-size: 11px; }
-.academic-map .leaflet-control-attribution a { color: #155666; }
+.academic-map.is-dragging { cursor: grabbing; }
+.academic-map canvas { display: block; width: 100%; height: 100%; touch-action: none; }
+.academic-map:focus-visible { outline: 3px solid #ffc37d; outline-offset: -4px; }
 .academic-map .academic-marker {
+  --pin-color: #e9fff7;
+  position: absolute;
+  z-index: 1;
   display: grid;
   place-items: center;
-  background: transparent;
+  inset: 0 auto auto 0;
+  width: 32px;
+  height: 32px;
+  padding: 0;
   border: 0;
+  border-radius: 50%;
+  background: transparent;
+  cursor: pointer;
 }
-.academic-marker::after {
+.academic-marker::before {
   content: "";
-  width: 18px;
-  height: 18px;
-  border: 2px solid #fff;
-  border-radius: 50% 50% 50% 0;
-  background: #275b5f;
-  box-shadow: -1px 2px 3px #153d3f60;
-  transform: translateY(-4px) rotate(-45deg);
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--pin-color);
+  border: 2px solid #16414a;
+  box-shadow: 0 0 0 2px #f4fffeab, 0 2px 6px #071e2b70;
 }
-.academic-marker.is-active::after { background: #a44425; width: 23px; height: 23px; }
-.academic-map .leaflet-tooltip {
-  padding: .2em .5em;
-  border-radius: .2rem;
-  color: var(--ink);
-  line-height: 1.35;
-  font-family: inherit;
-  font-weight: 600;
-  font-size: 14px;
-}
-.academic-country {
+.academic-map .academic-marker[aria-pressed="true"] { --pin-color: #ffaf64; z-index: 3; }
+.academic-marker[aria-pressed="true"]::before { width: 15px; height: 15px; }
+.academic-map .academic-marker:hover, .academic-map .academic-marker:focus-visible { z-index: 4; }
+.academic-marker span {
+  position: absolute;
+  bottom: calc(100% - 2px);
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: .25rem;
+  padding: .2em .55em;
+  color: #fff;
+  background: #102b38f0;
   white-space: nowrap;
-  text-align: center;
-  color: #55706e;
-  font: 600 11px/1.2 system-ui, sans-serif;
-  letter-spacing: .06em;
-  text-shadow: 0 1px 3px #fff;
+  font: 600 14px/1.35 system-ui, sans-serif;
+  pointer-events: none;
+  opacity: 0;
+}
+.academic-marker[aria-pressed="true"] span,
+.academic-marker:hover span, .academic-marker:focus-visible span { opacity: 1; }
+.academic-zoom { position: absolute; top: .65rem; left: .65rem; display: grid; gap: .2rem; }
+.academic-atlas .academic-zoom button,
+.academic-atlas .academic-overview {
+  border: 1px solid #94b5b69c;
+  border-radius: .3rem;
+  color: #fff;
+  background: #13303cf5;
+  cursor: pointer;
+}
+.academic-zoom button { width: 2.2rem; height: 2.2rem; padding: 0; font: 500 1.25rem/1 system-ui,sans-serif; }
+.academic-zoom button:disabled { opacity: .6; cursor: default; }
+.page__content .academic-credit {
+  position: absolute;
+  bottom: .4rem;
+  right: .6rem;
+  padding: 0 .35em;
+  border-radius: .2rem;
+  color: white;
+  background: #163743de;
+  font: 12px/1.65 system-ui,sans-serif;
 }
 .academic-overview,
 .academic-places button,
@@ -71,7 +103,7 @@
   font-size: .86rem;
   cursor: pointer;
 }
-.academic-overview { position: absolute; z-index: 900; top: 10px; right: 10px; box-shadow: 0 1px 3px #173a3e26; }
+.academic-overview { position: absolute; top: .65rem; right: .65rem; box-shadow: 0 1px 3px #173a3e26; }
 .academic-places { display: flex; gap: .35rem; flex-wrap: wrap; margin: .75rem 0; }
 .academic-places [aria-pressed="true"] { background: var(--accent); color: white; border-color: var(--accent); }
 .academic-story button:hover:enabled { border-color: var(--accent); }

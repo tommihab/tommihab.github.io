@@ -3,12 +3,19 @@
   <p class="about-intro">{{ about.intro | escape }}</p>
   <section class="academic-story" aria-labelledby="academic-heading">
     <h2 id="academic-heading">{{ about.title | escape }}</h2>
-    <p class="academic-hint" hidden>{{ about.hint | escape }}</p>
+    <p id="academic-hint" class="academic-hint" hidden>{{ about.hint | escape }}</p>
     <div class="academic-atlas" hidden>
-      <div class="academic-map" role="region" aria-labelledby="academic-heading"
-           data-geography="{{ '/assets/maps/countries-110m.json' | relative_url }}"
-           data-zoom-in="{{ about.zoomIn | escape }}" data-zoom-out="{{ about.zoomOut | escape }}"></div>
+      <div class="academic-map" role="region" aria-labelledby="academic-heading" aria-describedby="academic-hint"
+           tabindex="0" aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Home"
+           data-geography="{{ '/assets/maps/countries-110m.json' | relative_url }}">
+        <canvas aria-hidden="true"></canvas>
+      </div>
+      <div class="academic-zoom">
+        <button type="button" class="academic-zoom-in" aria-label="{{ about.zoomIn | escape }}" title="{{ about.zoomIn | escape }}">+</button>
+        <button type="button" class="academic-zoom-out" aria-label="{{ about.zoomOut | escape }}" title="{{ about.zoomOut | escape }}">−</button>
+      </div>
       <button class="academic-overview" type="button">{{ about.overview | escape }}</button>
+      <a class="academic-credit" href="https://www.naturalearthdata.com/">Natural Earth</a>
     </div>
     <nav class="academic-places" aria-labelledby="academic-heading" hidden></nav>
     <ol class="academic-chapters" aria-live="polite" aria-atomic="false">
