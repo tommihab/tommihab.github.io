@@ -38,4 +38,16 @@
     <p>{{ about.outdoors | escape }}</p>
     <p>{{ about.ropeCourse | escape }}</p>
   </section>
+  <div class="about-photo-strip" id="about-photos">
+    {% for photo in site.data.about.photos %}
+      {% assign description = about.photoDescriptions[forloop.index0] %}
+      <a href="{{ photo.path | relative_url }}" style="--photo-position: {{ photo.position | escape }}">
+        <img src="{{ photo.path | relative_url }}" alt="{{ description | escape }}" loading="lazy" decoding="async">
+      </a>
+    {% endfor %}
+  </div>
+  <dialog class="about-photo-dialog" aria-label="{{ about.away | escape }}">
+    <button type="button" aria-label="{{ about.photoClose | escape }}">×</button>
+    <img alt="">
+  </dialog>
 </div>

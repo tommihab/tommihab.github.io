@@ -70,7 +70,15 @@
           "text": "Palacký University Olomouc is the specialisation stop in my master’s. My focus there is geovisualisation, especially how the design of a map shapes what people see in the data."
         }
       },
-      "ropeCourse": "For ten consecutive seasons, I worked as an instructor at a high ropes course, where I carried out rescues and helped build and maintain the course."
+      "ropeCourse": "For ten consecutive seasons, I worked as an instructor at a high ropes course, where I carried out rescues and helped build and maintain the course.",
+      "photoDescriptions": [
+        "Hiking above a mountain lake",
+        "Visiting the coast",
+        "Climbing a via ferrata",
+        "Out on the bike",
+        "Skiing in the mountains"
+      ],
+      "photoClose": "Close photo"
     },
     "de": {
       "intro": "Ich bin Geograph aus dem Allgäu und Erasmus-Mundus-Stipendiat im Copernicus Master in Digital Earth. Meine Hauptinteressen sind Hydrologie, Fernerkundung und der Umgang mit Naturkatastrophen.",
@@ -110,7 +118,15 @@
           "text": "An der Palacký-Universität in Olomouc liegt der Schwerpunkt meines Masters auf Geovisualisierung. Mich interessiert, wie die Gestaltung einer Karte beeinflusst, was Menschen in den Daten erkennen."
         }
       },
-      "ropeCourse": "Zehn Saisons in Folge arbeitete ich als Trainer in einem Hochseilgarten. Dort rettete ich Gäste und half beim Bau und bei der Instandhaltung der Anlage."
+      "ropeCourse": "Zehn Saisons in Folge arbeitete ich als Trainer in einem Hochseilgarten. Dort rettete ich Gäste und half beim Bau und bei der Instandhaltung der Anlage.",
+      "photoDescriptions": [
+        "Wandern über einem Bergsee",
+        "Unterwegs an der Küste",
+        "Auf einem Klettersteig",
+        "Mit dem Fahrrad unterwegs",
+        "Skifahren in den Bergen"
+      ],
+      "photoClose": "Foto schließen"
     },
     "it": {
       "intro": "Sono un geografo dell’Allgäu e un borsista Erasmus Mundus del Copernicus Master in Digital Earth. Mi interessano soprattutto l’idrologia, il telerilevamento e la gestione delle catastrofi naturali.",
@@ -150,7 +166,15 @@
           "text": "L’Università Palacký di Olomouc è la sede della mia specializzazione in geovisualizzazione. Mi interessa capire come le scelte cartografiche influenzino ciò che si coglie nei dati."
         }
       },
-      "ropeCourse": "Per dieci stagioni consecutive ho lavorato come istruttore in un parco avventura con percorsi in quota, dove ho soccorso i visitatori e contribuito alla costruzione e alla manutenzione dei percorsi."
+      "ropeCourse": "Per dieci stagioni consecutive ho lavorato come istruttore in un parco avventura con percorsi in quota, dove ho soccorso i visitatori e contribuito alla costruzione e alla manutenzione dei percorsi.",
+      "photoDescriptions": [
+        "Escursione sopra un lago di montagna",
+        "In visita sulla costa",
+        "Su una via ferrata",
+        "In bicicletta",
+        "Sci in montagna"
+      ],
+      "photoClose": "Chiudi foto"
     },
     "cs": {
       "intro": "Jsem geograf z Allgäu a stipendista programu Erasmus Mundus. Studuji magisterský program Copernicus Master in Digital Earth. Zajímám se především o hydrologii, dálkový průzkum Země a řízení rizik přírodních katastrof.",
@@ -190,7 +214,15 @@
           "text": "Na Univerzitě Palackého v Olomouci se v rámci magisterského studia zaměřuji na geovizualizaci. Zajímá mě, jak podoba mapy ovlivňuje to, čeho si lidé v datech všimnou."
         }
       },
-      "ropeCourse": "Deset sezón po sobě jsem pracoval jako instruktor v lanovém parku. Zachraňoval jsem návštěvníky a pomáhal se stavbou a údržbou lanových tras."
+      "ropeCourse": "Deset sezón po sobě jsem pracoval jako instruktor v lanovém parku. Zachraňoval jsem návštěvníky a pomáhal se stavbou a údržbou lanových tras.",
+      "photoDescriptions": [
+        "Túra nad horským jezerem",
+        "Na pobřeží",
+        "Na ferratě",
+        "Na kole",
+        "Lyžování v horách"
+      ],
+      "photoClose": "Zavřít fotografii"
     },
     "zh-CN": {
       "intro": "我是一名来自德国阿尔高的地理学者，也是伊拉斯谟世界奖学金获得者，目前就读于哥白尼数字地球硕士项目。我主要关注水文学、遥感和自然灾害管理。",
@@ -230,7 +262,37 @@
           "text": "在奥洛穆茨的帕拉茨基大学，我的硕士专业方向是地理可视化。我尤其关心地图的设计如何影响人们对数据的理解。"
         }
       },
-      "ropeCourse": "我连续十个运营季在一处高空绳索乐园担任教练，负责救援游客，也参与设施的建设和维护。"
+      "ropeCourse": "我连续十个运营季在一处高空绳索乐园担任教练，负责救援游客，也参与设施的建设和维护。",
+      "photoDescriptions": [
+        "山湖上方的徒步之旅",
+        "海边旅行",
+        "攀登铁索攀岩路线",
+        "骑行途中",
+        "在山中滑雪"
+      ],
+      "photoClose": "关闭照片"
     }
-  }
+  },
+  "photos": [
+    {
+      "path": "/assets/images/20260614_093422.jpg",
+      "position": "18% 50%"
+    },
+    {
+      "path": "/assets/images/20260430_173203.jpg",
+      "position": "65% 58%"
+    },
+    {
+      "path": "/assets/images/20260920_150828.jpg",
+      "position": "28% 72%"
+    },
+    {
+      "path": "/assets/images/Bild1.jpg",
+      "position": "35% 50%"
+    },
+    {
+      "path": "/assets/images/Bild2.jpg",
+      "position": "48% 50%"
+    }
+  ]
 }
