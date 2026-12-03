@@ -106,3 +106,10 @@
   @media (max-width: 800px) { .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
   @media (max-width: 500px) { .project-grid { grid-template-columns: 1fr; } }
 </style>
+
+{% if page.portfolio_route == 'about' %}
+  <link rel="stylesheet" href="{{ '/assets/vendor/leaflet-1.9.4/leaflet.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/about.css' | relative_url }}">
+  <script defer src="{{ '/assets/vendor/leaflet-1.9.4/leaflet.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/js/academic-map.js' | relative_url }}"></script>
+{% endif %}

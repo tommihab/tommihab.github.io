@@ -1,0 +1,96 @@
+.about-story {
+  --ink: #193e43;
+  --accent: #205e60;
+  --paper: #f5f7f3;
+  --line: #c6d4ce;
+}
+.about-story [hidden] { display: none !important; }
+.about-story .about-intro { max-width: 62ch; font-size: 1.08em; }
+.about-story h2 { margin: 1.8em 0 .45em; }
+.about-story .academic-hint { margin: 0 0 .85rem; }
+.academic-atlas {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: .45rem;
+}
+.academic-map {
+  height: clamp(18rem, 42vw, 26rem);
+  background: #d7e8e9;
+  font: inherit;
+}
+.academic-map:focus-visible { outline: 3px solid var(--ink); outline-offset: -3px; }
+.academic-map .leaflet-control-zoom a { text-decoration: none; color: var(--ink); }
+.academic-map .leaflet-control-attribution { font-size: 11px; }
+.academic-map .leaflet-control-attribution a { color: #155666; }
+.academic-map .academic-marker {
+  display: grid;
+  place-items: center;
+  background: transparent;
+  border: 0;
+}
+.academic-marker::after {
+  content: "";
+  width: 18px;
+  height: 18px;
+  border: 2px solid #fff;
+  border-radius: 50% 50% 50% 0;
+  background: #275b5f;
+  box-shadow: -1px 2px 3px #153d3f60;
+  transform: translateY(-4px) rotate(-45deg);
+}
+.academic-marker.is-active::after { background: #a44425; width: 23px; height: 23px; }
+.academic-map .leaflet-tooltip {
+  padding: .2em .5em;
+  border-radius: .2rem;
+  color: var(--ink);
+  line-height: 1.35;
+  font-family: inherit;
+  font-weight: 600;
+  font-size: 14px;
+}
+.academic-country {
+  white-space: nowrap;
+  text-align: center;
+  color: #55706e;
+  font: 600 11px/1.2 system-ui, sans-serif;
+  letter-spacing: .06em;
+  text-shadow: 0 1px 3px #fff;
+}
+.academic-overview,
+.academic-places button,
+.academic-controls button {
+  min-height: 2.45rem;
+  padding: .38rem .8rem;
+  border: 1px solid var(--line);
+  background: white;
+  color: var(--ink);
+  border-radius: .3rem;
+  font: inherit;
+  font-size: .86rem;
+  cursor: pointer;
+}
+.academic-overview { position: absolute; z-index: 900; top: 10px; right: 10px; box-shadow: 0 1px 3px #173a3e26; }
+.academic-places { display: flex; gap: .35rem; flex-wrap: wrap; margin: .75rem 0; }
+.academic-places [aria-pressed="true"] { background: var(--accent); color: white; border-color: var(--accent); }
+.academic-story button:hover:enabled { border-color: var(--accent); }
+.academic-story button:focus-visible,
+.academic-marker:focus-visible { outline: 3px solid #ab502b; outline-offset: 2px; }
+.academic-chapters { padding-inline-start: 1.3rem; }
+.academic-chapters li { padding-inline-start: .25rem; }
+.academic-chapters h3 { margin: .1em 0; }
+.academic-chapters .academic-detail { color: #405d5a; font-size: .86em; font-weight: 600; margin: .1rem 0 .65rem; }
+.academic-chapters p:last-child { margin-bottom: 0; max-width: 66ch; }
+.academic-story.is-interactive .academic-chapters {
+  margin: 0;
+  padding: 1rem 1.15rem;
+  border-inline-start: 3px solid var(--accent);
+  border-radius: 0 .3rem .3rem 0;
+  list-style: none;
+  background: var(--paper);
+}
+.academic-story.is-interactive .academic-chapters li { margin: 0; padding: 0; }
+.academic-controls { display: flex; justify-content: flex-end; gap: .4rem; margin-top: .55rem; }
+.academic-controls :disabled { opacity: .44; cursor: default; }
+.about-away { max-width: 66ch; }
