@@ -70,3 +70,14 @@ html[data-theme="dark"] .about-story {
 html[data-theme="dark"] :is(.academic-places button,.academic-controls button) { background: #222d35; }
 html[data-theme="dark"] .academic-places [aria-pressed="true"] { background: #32666e; }
 html[data-theme="dark"] .academic-chapters .academic-detail { color: #b7d4d7; }
+
+html .masthead,
+html .masthead .greedy-nav {
+  background: #fff3e8;
+}
+html .masthead { border-bottom-color: #efdfd1; }
+html[data-theme="dark"] .masthead,
+html[data-theme="dark"] .masthead .greedy-nav {
+  background: #30261f;
+}
+html[data-theme="dark"] .masthead { border-bottom-color: #594539; }
