@@ -40,7 +40,8 @@
   .portfolio-languages {
     position: relative;
     flex-shrink: 0;
-    margin-inline-start: 0.65em;
+    margin-inline-start: auto;
+    padding-inline-start: 1.25rem;
     font-size: 0.8em;
   }
 
@@ -71,7 +72,15 @@
     text-decoration: underline;
   }
 
+  @media (min-width: 1280px) {
+    .masthead .masthead__inner-wrap {
+      max-width: none;
+      padding-inline-start: max(1em, calc((100vw - 1280px) / 2 + 1em));
+    }
+  }
+
   #site-nav .visible-links {
+    min-width: 0;
     justify-content: flex-start;
   }
 
