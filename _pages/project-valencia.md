@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Valencia flood analysis"
+title: "Mapping the October 2024 Valencia Flood with Optical and Radar Imagery"
 permalink: /projects/valencia/
 locale: en
 portfolio_route: projects

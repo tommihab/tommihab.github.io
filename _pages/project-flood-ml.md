@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "Flood mapping at Einen (Ems)"
+title: "Mapping Flood Extent and Depth at Einen (Ems) with Machine Learning and GIS"
 permalink: /projects/flood-ml/
 locale: en
 portfolio_route: projects
