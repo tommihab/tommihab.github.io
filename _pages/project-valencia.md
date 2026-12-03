@@ -47,13 +47,13 @@ I used a comparatively clear Landsat 8 Collection 2 Level-2 scene from **30 Octo
 
 The second run mapped less area as water. All three settings changed between the runs, so the comparison shows the effect of the combined settings.
 
-<figure>
-  <a href="{{ '/assets/images/Landat8 ML4Floods classification _low_TH.png' | relative_url | replace: ' ', '%20' }}"><img src="{{ '/assets/images/Landat8 ML4Floods classification _low_TH.png' | relative_url | replace: ' ', '%20' }}" alt="Post-flood Landsat 8 RGB image and ML4Floods mask at the lower threshold, showing a broad extent of classified water." loading="lazy" decoding="async" style="width: 100%; height: auto;"></a>
+<figure style="width: 100%; max-width: 746px; margin-inline: 0;">
+  <a style="display: block; width: 100%;" href="{{ '/assets/images/Landat8 ML4Floods classification _high_TH.png' | relative_url | replace: ' ', '%20' }}"><img src="{{ '/assets/images/Landat8 ML4Floods classification _high_TH.png' | relative_url | replace: ' ', '%20' }}" alt="Post-flood Landsat 8 RGB image and ML4Floods mask at the lower threshold, showing a broad extent of classified water." width="863" height="440" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;"></a>
   <figcaption>Landsat 8 classification at a water threshold of 0.50.</figcaption>
 </figure>
 
-<figure>
-  <a href="{{ '/assets/images/Landat8 ML4Floods classification _high_TH.png' | relative_url | replace: ' ', '%20' }}"><img src="{{ '/assets/images/Landat8 ML4Floods classification _high_TH.png' | relative_url | replace: ' ', '%20' }}" alt="The same Landsat 8 image classified at a higher threshold, with less area labelled water." loading="lazy" decoding="async" style="width: 100%; height: auto;"></a>
+<figure style="width: 100%; max-width: 746px; margin-inline: 0;">
+  <a style="display: block; width: 100%;" href="{{ '/assets/images/Landat8 ML4Floods classification _low_TH.png' | relative_url | replace: ' ', '%20' }}"><img src="{{ '/assets/images/Landat8 ML4Floods classification _low_TH.png' | relative_url | replace: ' ', '%20' }}" alt="The same Landsat 8 image classified at a higher threshold, with less area labelled water." width="630" height="321" loading="lazy" decoding="async" style="display: block; width: 100%; height: auto;"></a>
   <figcaption>Landsat 8 classification with the higher water threshold of 0.80 and the revised cloud and brightness settings.</figcaption>
 </figure>
 
