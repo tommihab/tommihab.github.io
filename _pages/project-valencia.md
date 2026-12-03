@@ -13,7 +13,7 @@ I mapped flooding around Catarroja and the Albufera lagoon after extreme rainfal
 
 I compared Sentinel-2 Level-2A imagery from **26 October 2024** and **31 October 2024**. A false-colour view helped me see where clouds obscured the post-flood scene. I applied the pretrained ML4Floods model (`WF2_unetv2_bgriswirs`) to classify pixels as land, water or cloud. It mapped the lagoon, the sea and the main river channel clearly, along with patches of water over farmland north and northwest of the lagoon. I excluded pixels flagged as cloud when interpreting the results, which left gaps in the western and southern parts of the study area.
 
-<figure style="max-width: 38rem;">
+<figure style="max-width: 33rem;">
   <a href="{{ '/assets/images/False_Colour_Sentinel2.png' | relative_url }}"><img src="{{ '/assets/images/False_Colour_Sentinel2.png' | relative_url }}" alt="False-colour Sentinel-2 image of southern Valencia with red vegetation and scattered bright clouds around Albufera." loading="lazy" decoding="async" style="width: 100%; height: auto;"></a>
   <figcaption>False-colour Sentinel-2 view of Valencia and the Albufera area after the flood on 31 October 2024.</figcaption>
 </figure>
