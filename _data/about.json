@@ -74,8 +74,8 @@
       "photoDescriptions": [
         "Hiking above a mountain lake",
         "Visiting the coast",
-        "At Sydney Harbour",
         "Climbing a via ferrata",
+        "At Sydney Harbour",
         "Out on the bike",
         "Skiing in the mountains"
       ],
@@ -123,8 +123,8 @@
       "photoDescriptions": [
         "Wandern über einem Bergsee",
         "Unterwegs an der Küste",
-        "Am Hafen von Sydney",
         "Auf einem Klettersteig",
+        "Am Hafen von Sydney",
         "Mit dem Fahrrad unterwegs",
         "Skifahren in den Bergen"
       ],
@@ -172,8 +172,8 @@
       "photoDescriptions": [
         "Escursione sopra un lago di montagna",
         "In visita sulla costa",
-        "Nel porto di Sydney",
         "Su una via ferrata",
+        "Nel porto di Sydney",
         "In bicicletta",
         "Sci in montagna"
       ],
@@ -221,8 +221,8 @@
       "photoDescriptions": [
         "Túra nad horským jezerem",
         "Na pobřeží",
-        "V přístavu v Sydney",
         "Na ferratě",
+        "V přístavu v Sydney",
         "Na kole",
         "Lyžování v horách"
       ],
@@ -270,8 +270,8 @@
       "photoDescriptions": [
         "山湖上方的徒步之旅",
         "海边旅行",
-        "悉尼港畔",
         "攀登铁索攀岩路线",
+        "悉尼港畔",
         "骑行途中",
         "在山中滑雪"
       ],
@@ -288,12 +288,12 @@
       "position": "65% 58%"
     },
     {
-      "path": "/assets/images/20250611_001938-0d3b.jpg",
-      "position": "76% 45%"
-    },
-    {
       "path": "/assets/images/20260920_150828.jpg",
       "position": "28% 72%"
+    },
+    {
+      "path": "/assets/images/20250611_001938-0d3b.jpg",
+      "position": "76% 45%"
     },
     {
       "path": "/assets/images/Bild1.jpg",

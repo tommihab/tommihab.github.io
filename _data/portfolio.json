@@ -24,7 +24,9 @@
     "funding": "Co-funded by the European Union",
     "homeInvitation": "Please have a look at my projects. If you have a question or would like to share ideas, I’d be happy to hear from you.",
     "homeProjectsLink": "Explore my projects",
-    "homeContactLink": "Get in touch"
+    "homeContactLink": "Get in touch",
+    "themeDark": "Switch to dark mode",
+    "themeLight": "Switch to light mode"
   },
   "de": {
     "home": "Startseite",
@@ -51,7 +53,9 @@
     "funding": "Kofinanziert von der Europäischen Union",
     "homeInvitation": "Schau dir gerne meine Projekte an. Wenn du eine Frage hast oder dich über Ideen austauschen möchtest, freue ich mich über deine Nachricht.",
     "homeProjectsLink": "Meine Projekte ansehen",
-    "homeContactLink": "Kontakt aufnehmen"
+    "homeContactLink": "Kontakt aufnehmen",
+    "themeDark": "Dunkles Design einschalten",
+    "themeLight": "Helles Design einschalten"
   },
   "zh-CN": {
     "home": "首页",
@@ -78,7 +82,9 @@
     "funding": "由欧盟共同资助",
     "homeInvitation": "欢迎看看我的项目。如果你有问题或想交流想法，欢迎联系我。",
     "homeProjectsLink": "查看我的项目",
-    "homeContactLink": "联系我"
+    "homeContactLink": "联系我",
+    "themeDark": "切换到深色模式",
+    "themeLight": "切换到浅色模式"
   },
   "it": {
     "home": "Home",
@@ -105,7 +111,9 @@
     "funding": "Cofinanziato dall’Unione europea",
     "homeInvitation": "Dai un’occhiata ai miei progetti. Se hai una domanda o vuoi scambiare qualche idea, mi farà piacere sentirti.",
     "homeProjectsLink": "Esplora i miei progetti",
-    "homeContactLink": "Contattami"
+    "homeContactLink": "Contattami",
+    "themeDark": "Attiva il tema scuro",
+    "themeLight": "Attiva il tema chiaro"
   },
   "cs": {
     "home": "Úvod",
@@ -132,6 +140,8 @@
     "funding": "Spolufinancováno Evropskou unií",
     "homeInvitation": "Podívej se na mé projekty. Pokud máš otázku nebo si chceš vyměnit nápady, budu rád, když se ozveš.",
     "homeProjectsLink": "Prohlédnout mé projekty",
-    "homeContactLink": "Kontaktovat mě"
+    "homeContactLink": "Kontaktovat mě",
+    "themeDark": "Zapnout tmavý vzhled",
+    "themeLight": "Zapnout světlý vzhled"
   }
 }
