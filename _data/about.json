@@ -33,7 +33,7 @@
   ],
   "locales": {
     "en": {
-      "intro": "I’m a geographer from the Allgäu studying for the Copernicus Master in Digital Earth. I use satellite images to trace where floodwater went and river gauge records to forecast how much water will flow downstream.",
+      "intro": "I’m a geographer and Erasmus Mundus scholar from the Allgäu, currently studying for the Copernicus Master in Digital Earth. My main interests are hydrology, remote sensing and natural disaster management.",
       "title": "My academic stations",
       "hint": "Choose a place to fly there, or drag to turn the globe.",
       "previous": "Previous",
@@ -43,7 +43,6 @@
       "zoomOut": "Zoom out",
       "away": "Away from desk",
       "outdoors": "Back home in the Allgäu, I like hiking, climbing via ferratas and skiing. I taught children to ski in Gunzesried.",
-      "theatre": "I also love theatre. For nine years I was part of the youth theatre in Martinszell, just south of Kempten.",
       "stories": {
         "allgaeu": {
           "name": "Allgäu",
@@ -53,7 +52,7 @@
         "cologne": {
           "name": "Cologne",
           "detail": "B.Sc. in Geography · Germany",
-          "text": "I studied geography at the University of Cologne. For my bachelor’s thesis, I used machine learning to forecast discharge on the River Ems at Einen."
+          "text": "I studied geography at the University of Cologne. For my bachelor’s thesis, I used machine learning to forecast discharge on the River Ems at Einen. Alongside my studies, I worked as a research assistant at the Institute of Outdoor Sports and Environmental Science at the German Sport University Cologne. There, I worked across disciplines to explore how outdoor sports are affected by climate change, how they can become more sustainable and what spatial analysis can tell us about both."
         },
         "melbourne": {
           "name": "Melbourne",
@@ -63,17 +62,18 @@
         "salzburg": {
           "name": "Salzburg",
           "detail": "Copernicus Master in Digital Earth · Austria",
-          "text": "I began my Erasmus Mundus master’s at the University of Salzburg in October 2026. One of my programming projects here was a Python simulation of Salzburg’s medieval salt trade."
+          "text": "I began my Erasmus Mundus master’s at the University of Salzburg in October 2026."
         },
         "olomouc": {
           "name": "Olomouc",
           "detail": "Geovisualisation · Czechia",
           "text": "Palacký University Olomouc is the specialisation stop in my master’s. My focus there is geovisualisation, especially how the design of a map shapes what people see in the data."
         }
-      }
+      },
+      "ropeCourse": "For ten consecutive seasons, I worked as an instructor at a high ropes course, where I carried out rescues and helped build and maintain the course."
     },
     "de": {
-      "intro": "Ich komme aus dem Allgäu, habe Geographie studiert und mache gerade den Copernicus Master in Digital Earth. Mit Satellitenbildern untersuche ich, welche Flächen bei einem Hochwasser überflutet waren. Mit Pegeldaten versuche ich vorherzusagen, wie viel Wasser flussabwärts ankommt.",
+      "intro": "Ich bin Geograph aus dem Allgäu und Erasmus-Mundus-Stipendiat im Copernicus Master in Digital Earth. Meine Hauptinteressen sind Hydrologie, Fernerkundung und der Umgang mit Naturkatastrophen.",
       "title": "Meine akademischen Stationen",
       "hint": "Wähle einen Ort für den Flug dorthin oder ziehe am Globus, um ihn zu drehen.",
       "previous": "Zurück",
@@ -83,7 +83,6 @@
       "zoomOut": "Verkleinern",
       "away": "Abseits vom Schreibtisch",
       "outdoors": "Zu Hause im Allgäu gehe ich gerne wandern, auf Klettersteige oder zum Skifahren. In Gunzesried habe ich Kindern das Skifahren beigebracht.",
-      "theatre": "Außerdem liebe ich das Theater. Neun Jahre lang war ich beim Jugendtheater in Martinszell, südlich von Kempten.",
       "stories": {
         "allgaeu": {
           "name": "Allgäu",
@@ -93,7 +92,7 @@
         "cologne": {
           "name": "Köln",
           "detail": "Bachelor in Geographie · Deutschland",
-          "text": "An der Universität zu Köln habe ich Geographie studiert. In meiner Bachelorarbeit habe ich mit maschinellem Lernen den Abfluss der Ems am Pegel Einen vorhergesagt."
+          "text": "An der Universität zu Köln habe ich Geographie studiert. In meiner Bachelorarbeit habe ich mit maschinellem Lernen den Abfluss der Ems am Pegel Einen vorhergesagt. Neben meinem Studium arbeitete ich als wissenschaftliche Hilfskraft am Institut für Outdoor Sport und Umweltforschung der Deutschen Sporthochschule Köln. Dort arbeitete ich fachübergreifend an Fragen dazu, wie sich der Klimawandel auf den Outdoorsport auswirkt, wie dieser nachhaltiger werden kann und was räumliche Analysen dazu beitragen können."
         },
         "melbourne": {
           "name": "Melbourne",
@@ -103,17 +102,18 @@
         "salzburg": {
           "name": "Salzburg",
           "detail": "Copernicus Master in Digital Earth · Österreich",
-          "text": "Im Oktober 2026 habe ich an der Universität Salzburg meinen Erasmus-Mundus-Master begonnen. In einem meiner Programmierprojekte habe ich den mittelalterlichen Salzhandel rund um Salzburg in Python simuliert."
+          "text": "Im Oktober 2026 habe ich an der Universität Salzburg meinen Erasmus-Mundus-Master begonnen."
         },
         "olomouc": {
           "name": "Olomouc",
           "detail": "Geovisualisierung · Tschechien",
           "text": "An der Palacký-Universität in Olomouc liegt der Schwerpunkt meines Masters auf Geovisualisierung. Mich interessiert, wie die Gestaltung einer Karte beeinflusst, was Menschen in den Daten erkennen."
         }
-      }
+      },
+      "ropeCourse": "Zehn Saisons in Folge arbeitete ich als Trainer in einem Hochseilgarten. Dort rettete ich Gäste und half beim Bau und bei der Instandhaltung der Anlage."
     },
     "it": {
-      "intro": "Sono un geografo dell’Allgäu e frequento il Copernicus Master in Digital Earth. Uso le immagini satellitari per ricostruire le aree inondate e i dati idrometrici per prevedere la portata dei fiumi a valle.",
+      "intro": "Sono un geografo dell’Allgäu e un borsista Erasmus Mundus del Copernicus Master in Digital Earth. Mi interessano soprattutto l’idrologia, il telerilevamento e la gestione delle catastrofi naturali.",
       "title": "Le tappe del mio percorso accademico",
       "hint": "Scegli una tappa per raggiungerla sul globo, oppure trascina per ruotarlo.",
       "previous": "Indietro",
@@ -123,7 +123,6 @@
       "zoomOut": "Riduci",
       "away": "Lontano dalla scrivania",
       "outdoors": "Quando torno nell’Allgäu mi piace fare escursioni, percorrere vie ferrate e sciare. A Gunzesried ho insegnato a sciare ai bambini.",
-      "theatre": "Amo anche il teatro. Per nove anni ho fatto parte del gruppo teatrale giovanile di Martinszell, a sud di Kempten.",
       "stories": {
         "allgaeu": {
           "name": "Allgäu",
@@ -133,7 +132,7 @@
         "cologne": {
           "name": "Colonia",
           "detail": "Laurea in geografia · Germania",
-          "text": "Ho studiato geografia all’Università di Colonia. Nella tesi di laurea ho usato l’apprendimento automatico per prevedere la portata del fiume Ems alla stazione idrometrica di Einen."
+          "text": "Ho studiato geografia all’Università di Colonia. Nella tesi di laurea ho usato l’apprendimento automatico per prevedere la portata del fiume Ems alla stazione idrometrica di Einen. Durante gli studi ho lavorato come assistente di ricerca all’Institute of Outdoor Sports and Environmental Science della Deutsche Sporthochschule Köln. Ho lavorato su temi che uniscono più discipline, studiando gli effetti del cambiamento climatico sugli sport all’aperto, come renderli più sostenibili e che cosa può dirci l’analisi spaziale su entrambi gli aspetti."
         },
         "melbourne": {
           "name": "Melbourne",
@@ -143,17 +142,18 @@
         "salzburg": {
           "name": "Salisburgo",
           "detail": "Copernicus Master in Digital Earth · Austria",
-          "text": "Nell’ottobre 2026 ho iniziato il master Erasmus Mundus all’Università di Salisburgo. In uno dei miei progetti di programmazione ho simulato in Python il commercio medievale del sale intorno alla città."
+          "text": "Nell’ottobre 2026 ho iniziato il master Erasmus Mundus all’Università di Salisburgo."
         },
         "olomouc": {
           "name": "Olomouc",
           "detail": "Geovisualizzazione · Cechia",
           "text": "L’Università Palacký di Olomouc è la sede della mia specializzazione in geovisualizzazione. Mi interessa capire come le scelte cartografiche influenzino ciò che si coglie nei dati."
         }
-      }
+      },
+      "ropeCourse": "Per dieci stagioni consecutive ho lavorato come istruttore in un parco avventura con percorsi in quota, dove ho soccorso i visitatori e contribuito alla costruzione e alla manutenzione dei percorsi."
     },
     "cs": {
-      "intro": "Jsem geograf z bavorského Allgäu a studuji program Copernicus Master in Digital Earth. Ze satelitních snímků zjišťuji, která místa při povodních zaplavila voda, a z dat vodoměrných stanic předpovídám průtok řek.",
+      "intro": "Jsem geograf z Allgäu a stipendista programu Erasmus Mundus. Studuji magisterský program Copernicus Master in Digital Earth. Zajímám se především o hydrologii, dálkový průzkum Země a řízení rizik přírodních katastrof.",
       "title": "Moje studijní cesta",
       "hint": "Vyber místo a přileť k němu, nebo tažením otoč glóbus.",
       "previous": "Zpět",
@@ -163,7 +163,6 @@
       "zoomOut": "Oddálit",
       "away": "Mimo pracovnu",
       "outdoors": "Doma v Allgäu rád chodím po horách, lezu po ferratách a lyžuji. V Gunzesriedu jsem učil děti lyžovat.",
-      "theatre": "Mám také rád divadlo. Devět let jsem byl členem mládežnického divadelního souboru v Martinszellu jižně od Kemptenu.",
       "stories": {
         "allgaeu": {
           "name": "Allgäu",
@@ -173,7 +172,7 @@
         "cologne": {
           "name": "Kolín nad Rýnem",
           "detail": "Bakalářské studium geografie · Německo",
-          "text": "Geografii jsem studoval na Univerzitě v Kolíně nad Rýnem. V bakalářské práci jsem pomocí strojového učení předpovídal průtok řeky Ems ve vodoměrné stanici Einen."
+          "text": "Geografii jsem studoval na Univerzitě v Kolíně nad Rýnem. V bakalářské práci jsem pomocí strojového učení předpovídal průtok řeky Ems ve vodoměrné stanici Einen. Při studiu jsem pracoval jako výzkumný asistent na Institutu venkovních sportů a environmentálních věd na Deutsche Sporthochschule Köln. Zabýval jsem se dopady klimatické změny na venkovní sporty a možnostmi, jak je provozovat udržitelněji. K oběma tématům jsem přistupoval i pomocí prostorové analýzy."
         },
         "melbourne": {
           "name": "Melbourne",
@@ -183,17 +182,18 @@
         "salzburg": {
           "name": "Salcburk",
           "detail": "Copernicus Master in Digital Earth · Rakousko",
-          "text": "V říjnu 2026 jsem na Salcburské univerzitě začal studovat magisterský program Erasmus Mundus. V jednom z programátorských projektů jsem v Pythonu simuloval středověký obchod se solí v okolí Salcburku."
+          "text": "V říjnu 2026 jsem na Salcburské univerzitě začal studovat magisterský program Erasmus Mundus."
         },
         "olomouc": {
           "name": "Olomouc",
           "detail": "Geovizualizace · Česko",
           "text": "Na Univerzitě Palackého v Olomouci se v rámci magisterského studia zaměřuji na geovizualizaci. Zajímá mě, jak podoba mapy ovlivňuje to, čeho si lidé v datech všimnou."
         }
-      }
+      },
+      "ropeCourse": "Deset sezón po sobě jsem pracoval jako instruktor v lanovém parku. Zachraňoval jsem návštěvníky a pomáhal se stavbou a údržbou lanových tras."
     },
     "zh-CN": {
-      "intro": "我来自德国阿尔高，学习地理学，目前在哥白尼数字地球硕士项目就读。我用卫星影像追踪洪水淹没了哪些地方，也用水文站的观测数据预测下游的流量。",
+      "intro": "我是一名来自德国阿尔高的地理学者，也是伊拉斯谟世界奖学金获得者，目前就读于哥白尼数字地球硕士项目。我主要关注水文学、遥感和自然灾害管理。",
       "title": "我的求学足迹",
       "hint": "选择一个地点，地球仪会旋转并放大到那里。也可以拖动地球仪自由旋转。",
       "previous": "上一站",
@@ -203,7 +203,6 @@
       "zoomOut": "缩小",
       "away": "书桌之外",
       "outdoors": "回到阿尔高，我喜欢徒步、攀登铁索攀岩路线和滑雪。我也曾在贡策斯里德教孩子们滑雪。",
-      "theatre": "我也喜欢戏剧。我曾在肯普滕以南的马丁斯采尔参加当地的青年剧团，前后有九年。",
       "stories": {
         "allgaeu": {
           "name": "阿尔高",
@@ -213,7 +212,7 @@
         "cologne": {
           "name": "科隆",
           "detail": "地理学学士 · 德国",
-          "text": "我在科隆大学学习地理学。写本科毕业论文时，我用机器学习预测埃姆斯河艾嫩水文站的流量。"
+          "text": "我在科隆大学学习地理学。写本科毕业论文时，我用机器学习预测埃姆斯河艾嫩水文站的流量。 在科隆读书期间，我还在德国科隆体育大学的户外运动与环境科学研究所担任研究助理。我从不同学科的角度探讨气候变化如何影响户外运动、怎样让户外运动更可持续，以及空间分析能为这两个问题提供哪些线索。"
         },
         "melbourne": {
           "name": "墨尔本",
@@ -223,14 +222,15 @@
         "salzburg": {
           "name": "萨尔茨堡",
           "detail": "哥白尼数字地球硕士项目 · 奥地利",
-          "text": "2026 年 10 月，我在萨尔茨堡大学开始了伊拉斯谟世界硕士项目的学习。其中一项编程作业是用 Python 模拟中世纪萨尔茨堡周边的盐业贸易。"
+          "text": "2026 年 10 月，我在萨尔茨堡大学开始了伊拉斯谟世界硕士项目的学习。"
         },
         "olomouc": {
           "name": "奥洛穆茨",
           "detail": "地理可视化 · 捷克",
           "text": "在奥洛穆茨的帕拉茨基大学，我的硕士专业方向是地理可视化。我尤其关心地图的设计如何影响人们对数据的理解。"
         }
-      }
+      },
+      "ropeCourse": "我连续十个运营季在一处高空绳索乐园担任教练，负责救援游客，也参与设施的建设和维护。"
     }
   }
 }
