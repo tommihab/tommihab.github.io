@@ -48,6 +48,16 @@ The two layers overlap across 11.89 ha, equivalent to 2.60% of the mapped vegeta
 
 The local case study used GeoMOLG orthophotos from 2021, 2022 and 2023 for a 1 × 1 km area. The imagery was resampled to 30 cm, and the pretrained HOTOSM DINOv3 Buildings Small model produced annual building masks. Comparing the masks pixel by pixel identified stable building coverage and potential gains and losses.
 
+<figure style="max-width: 46rem;">
+  <a href="{{ '/assets/images/Full_tile_Building_change_detection_21_23.png' | relative_url }}"><img src="{{ '/assets/images/Full_tile_Building_change_detection_21_23.png' | relative_url }}" alt="2023 orthophoto of the full Khirbet al-Fakheit study tile with stable building coverage in blue, potential gains in green and potential losses in red." loading="lazy" decoding="async" style="width: 100%; height: auto;"></a>
+  <figcaption>Potential building change in Khirbet al-Fakheit, Masafer Yatta, from 2021 to 2023. The full study tile shows stable, gained and lost building coverage on the 2023 GeoMOLG orthophoto.</figcaption>
+</figure>
+
+<figure>
+  <a href="{{ '/assets/images/Zoom_image_Building_change_detection_21_23.png' | relative_url }}"><img src="{{ '/assets/images/Zoom_image_Building_change_detection_21_23.png' | relative_url }}" alt="Three panels show the 2021 orthophoto, the 2023 orthophoto and the detected building changes for a zoomed area in Masafer Yatta." loading="lazy" decoding="async" style="width: 100%; height: auto;"></a>
+  <figcaption>Close-up of Khirbet al-Fakheit, Masafer Yatta. The 2021 and 2023 GeoMOLG orthophotos are shown alongside the building-change mask for the same area.</figcaption>
+</figure>
+
 ### Interpreting the building changes
 
 The area classified as buildings increased from **3,268.8 m² in 2021** to **3,542.5 m² in 2022**, then fell to **3,021.9 m² in 2023**. Comparing the 2021 and 2023 images directly, the model detected **1,083.4 m² of potential gain** and **1,330.3 m² of potential loss**. The resulting **net decrease of 246.9 m²** is about 7.6% of the 2021 estimate. About 1,938.5 m² was classified as building area in both images.
@@ -55,16 +65,6 @@ The area classified as buildings increased from **3,268.8 m² in 2021** to **3,5
 The modest net decrease combines over 2,400 m² of pixels that changed classification in one direction or the other. The close-up helps interpret those pixels. For example, red and green strips on opposite edges of the same roof can result from small shifts in image alignment or in the outline drawn by the model. A change covering an entire roof is a clearer candidate for visual review. Shadows and roof materials can also affect segmentation, and the estimates have yet to be checked against independent building footprints.
 
 The regional and local results describe different places, periods and types of change. The regional map identifies shifts in the vegetation signal and built-up probability between a multi-year baseline and 2026. The orthophoto comparison looks at individual buildings in one small area between 2021 and 2023.
-
-<figure style="max-width: 46rem;">
-  <a href="https://raw.githubusercontent.com/tommihab/Hebron-Analysis-Earth-Observation/cddb439bc68c6d3392ce99f4d3e9834a57976661/results/khirbet_orthophoto/Graphics/Full_tile_Building_change_detection_21_23.png"><img src="https://raw.githubusercontent.com/tommihab/Hebron-Analysis-Earth-Observation/cddb439bc68c6d3392ce99f4d3e9834a57976661/results/khirbet_orthophoto/Graphics/Full_tile_Building_change_detection_21_23.png" alt="2023 orthophoto of the full Khirbet al-Fakheit study tile with stable building coverage in blue, potential gains in green and potential losses in red." loading="lazy" decoding="async" style="width: 100%; height: auto;"></a>
-  <figcaption>Potential building change from 2021 to 2023 across the full study tile. GeoMOLG orthophoto and model outputs.</figcaption>
-</figure>
-
-<figure>
-  <a href="https://raw.githubusercontent.com/tommihab/Hebron-Analysis-Earth-Observation/cddb439bc68c6d3392ce99f4d3e9834a57976661/results/khirbet_orthophoto/Graphics/Zoom_image_Building_change_detection_21_23.png"><img src="https://raw.githubusercontent.com/tommihab/Hebron-Analysis-Earth-Observation/cddb439bc68c6d3392ce99f4d3e9834a57976661/results/khirbet_orthophoto/Graphics/Zoom_image_Building_change_detection_21_23.png" alt="Three panels show the 2021 orthophoto, the 2023 orthophoto and the detected building changes for a zoomed area in Masafer Yatta." loading="lazy" decoding="async" style="width: 100%; height: auto;"></a>
-  <figcaption>Detail in Masafer Yatta. The original orthophotos are shown beside the segmentation comparison so that individual detections can be inspected visually.</figcaption>
-</figure>
 
 ## Project repository
 
