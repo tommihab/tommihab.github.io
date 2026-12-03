@@ -1,9 +1,8 @@
 <p>{{ copy.intro }}</p>
 <p>{{ copy.homeInvitation | escape }}</p>
 {% assign local_pages = site.pages | where: 'locale', page.locale %}
-{% assign projects_page = local_pages | where: 'portfolio_route', 'projects' | first %}
 {% assign contact_page = local_pages | where: 'portfolio_route', 'contact' | first %}
 <div class="portfolio-home-links">
-  <a class="btn btn--primary" href="{{ projects_page.url | default: '/projects/' | relative_url }}">{{ copy.homeProjectsLink | escape }}</a>
+  <a class="btn btn--primary" href="{{ '/projects/ems/' | relative_url }}">{{ copy.homeProjectsLink | escape }}</a>
   <a class="btn btn--inverse" href="{{ contact_page.url | default: '/contact/' | relative_url }}">{{ copy.homeContactLink | escape }}</a>
 </div>

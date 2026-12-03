@@ -22,7 +22,7 @@
     "notice": "Formspree forwards your message and contact details to my inbox.",
     "send": "Send message",
     "funding": "Co-funded by the European Union",
-    "homeInvitation": "Take a look at my projects to see how I use satellite imagery and machine learning to map floods and forecast river discharge. If you have a question or would like to share ideas, I’d be happy to hear from you.",
+    "homeInvitation": "Please have a look at my projects. If you have a question or would like to share ideas, I’d be happy to hear from you.",
     "homeProjectsLink": "Explore my projects",
     "homeContactLink": "Get in touch"
   },
@@ -49,7 +49,7 @@
     "notice": "Formspree leitet deine Nachricht und Kontaktdaten an mein Postfach weiter.",
     "send": "Nachricht senden",
     "funding": "Kofinanziert von der Europäischen Union",
-    "homeInvitation": "Schau dir gerne meine Projekte an. Dort zeige ich, wie ich mit Satellitenbildern Überschwemmungen kartiere und mit maschinellem Lernen den Abfluss von Flüssen vorhersage. Wenn du eine Frage hast oder dich über Ideen austauschen möchtest, freue ich mich über deine Nachricht.",
+    "homeInvitation": "Schau dir gerne meine Projekte an. Wenn du eine Frage hast oder dich über Ideen austauschen möchtest, freue ich mich über deine Nachricht.",
     "homeProjectsLink": "Meine Projekte ansehen",
     "homeContactLink": "Kontakt aufnehmen"
   },
@@ -76,7 +76,7 @@
     "notice": "Formspree 会将你的留言和联系方式转发到我的邮箱。",
     "send": "发送留言",
     "funding": "由欧盟共同资助",
-    "homeInvitation": "欢迎看看我的项目，了解我如何利用卫星影像绘制洪水淹没范围，并用机器学习预测河流流量。如果你有问题或想交流想法，欢迎联系我。",
+    "homeInvitation": "欢迎看看我的项目。如果你有问题或想交流想法，欢迎联系我。",
     "homeProjectsLink": "查看我的项目",
     "homeContactLink": "联系我"
   },
@@ -103,7 +103,7 @@
     "notice": "Formspree inoltra il messaggio e i tuoi recapiti alla mia casella di posta.",
     "send": "Invia messaggio",
     "funding": "Cofinanziato dall’Unione europea",
-    "homeInvitation": "Dai un’occhiata ai miei progetti per vedere come uso le immagini satellitari e l’apprendimento automatico per mappare le inondazioni e prevedere la portata dei fiumi. Se hai una domanda o vuoi scambiare qualche idea, mi farà piacere sentirti.",
+    "homeInvitation": "Dai un’occhiata ai miei progetti. Se hai una domanda o vuoi scambiare qualche idea, mi farà piacere sentirti.",
     "homeProjectsLink": "Esplora i miei progetti",
     "homeContactLink": "Contattami"
   },
@@ -130,7 +130,7 @@
     "notice": "Formspree přepošle vaši zprávu a kontaktní údaje do mé e-mailové schránky.",
     "send": "Odeslat zprávu",
     "funding": "Spolufinancováno Evropskou unií",
-    "homeInvitation": "Podívej se na mé projekty a zjisti, jak pomocí družicových snímků mapuji povodně a jak využívám strojové učení k předpovědi průtoku řek. Pokud máš otázku nebo si chceš vyměnit nápady, budu rád, když se ozveš.",
+    "homeInvitation": "Podívej se na mé projekty. Pokud máš otázku nebo si chceš vyměnit nápady, budu rád, když se ozveš.",
     "homeProjectsLink": "Prohlédnout mé projekty",
     "homeContactLink": "Kontaktovat mě"
   }
