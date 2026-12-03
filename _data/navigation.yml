@@ -3,6 +3,8 @@ main:
     url: /
   - title: CV
     url: /assets/images/CV_Tommi_Haberstock.pdf
+  - title: Occupational profile
+    url: /assets/images/Occupational_Profile_Tommi_Haberstock.pdf
   - key: projects
     url: /projects/
   - key: about
