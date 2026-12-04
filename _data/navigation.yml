@@ -4,6 +4,7 @@ main:
   - title: CV
     url: /assets/images/CV_Tommi_Haberstock.pdf
   - title: Occupational profile
+    label_key: occupationalProfile
     url: /assets/images/Occupational_Profile_Tommi_Haberstock.pdf
   - key: projects
     url: /projects/

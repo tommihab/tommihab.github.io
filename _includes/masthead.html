@@ -25,6 +25,9 @@
           {%- for link in site.data.navigation.main -%}
             {% assign nav_url = link.url %}
             {% assign nav_title = link.title %}
+            {% if link.label_key %}
+              {% assign nav_title = copy[link.label_key] | default: link.title %}
+            {% endif %}
             {% if link.key %}
               {% assign nav_url = link.url | remove_first: '/' | prepend: prefix %}
               {% assign nav_title = copy[link.key] %}
