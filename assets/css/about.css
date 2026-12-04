@@ -5,7 +5,7 @@
   --line: #c6d4ce;
 }
 .about-story [hidden] { display: none !important; }
-.about-story .about-intro { max-width: 62ch; font-size: 1.08em; }
+.about-story .about-intro { max-width: none; font-size: 1.08em; }
 .about-story h2 { margin: 1.8em 0 .45em; }
 .about-story .academic-hint { margin: 0 0 .85rem; }
 .academic-atlas {
@@ -113,7 +113,7 @@
 .academic-chapters li { padding-inline-start: .25rem; }
 .academic-chapters h3 { margin: .1em 0; }
 .academic-chapters .academic-detail { color: #405d5a; font-size: .86em; font-weight: 600; margin: .1rem 0 .65rem; }
-.academic-chapters p:last-child { margin-bottom: 0; max-width: 66ch; }
+.academic-chapters p:last-child { margin-bottom: 0; max-width: none; }
 .academic-story.is-interactive .academic-chapters {
   margin: 0;
   padding: 1rem 1.15rem;
@@ -125,7 +125,7 @@
 .academic-story.is-interactive .academic-chapters li { margin: 0; padding: 0; }
 .academic-controls { display: flex; justify-content: flex-end; gap: .4rem; margin-top: .55rem; }
 .academic-controls :disabled { opacity: .44; cursor: default; }
-.about-away { max-width: 66ch; }
+.about-away { max-width: none; }
 
 .about-photo-strip {
   display: flex;

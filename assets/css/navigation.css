@@ -4,8 +4,8 @@ html { font-size: 14.5px; }
 @media (min-width: 1280px) { html { font-size: 17.5px; } }
 
 .masthead .masthead__inner-wrap {
-  max-width: 1440px;
-  padding: .75rem clamp(1rem, 2.5vw, 2.5rem);
+  max-width: 1280px;
+  padding: .75rem 1em;
 }
 .masthead .masthead__menu { padding-inline: 0; }
 .portfolio-nav {
@@ -90,6 +90,6 @@ html { font-size: 14.5px; }
 
 @media (min-width: 1024px) {
   body:has(.sidebar .author__avatar) .masthead__menu {
-    padding-inline-start: calc(var(--portfolio-sidebar-width) + var(--portfolio-content-gap) - clamp(1rem, 2.5vw, 2.5rem));
+    padding-inline-start: calc(var(--portfolio-sidebar-width) + var(--portfolio-content-gap));
   }
 }

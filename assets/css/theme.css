@@ -17,7 +17,7 @@
 }
 .portfolio-theme-toggle[hidden], .theme-moon { display: none; }
 [data-theme="dark"] .theme-sun { display: none; }
-[data-theme="dark"] .theme-moon { display: inline; }
+[data-theme="dark"] .theme-moon { display: block; }
 .portfolio-theme-toggle:hover { border-color: #205e60; }
 .portfolio-theme-toggle:focus-visible { outline: 3px solid #a44425; outline-offset: 3px; }
 
@@ -83,14 +83,14 @@ html[data-theme="dark"] .masthead .portfolio-nav {
 html[data-theme="dark"] .masthead { border-bottom-color: #594539; }
 
 html[data-theme="dark"] .portfolio-contact-form {
-  background: #080b0e;
+  background: #151c21;
   color: #f0f3f5;
-  border: 1px solid #303b43;
+  border: 1px solid #3c4b55;
 }
 html[data-theme="dark"] .portfolio-contact-form :is(label, p, small) { color: #f0f3f5; }
 html[data-theme="dark"] .portfolio-contact-form :is(input,textarea) {
   color-scheme: light;
-  background: #edf0f2;
+  background: #e8ebee;
   color: #20262b;
   border-color: #b7c1c7;
   caret-color: #20262b;
@@ -99,4 +99,12 @@ html[data-theme="dark"] .portfolio-contact-form :is(input,textarea)::placeholder
 .portfolio-contact-form :is(input,textarea):focus-visible {
   outline: 3px solid #cd8243;
   outline-offset: 2px;
+}
+
+.theme-moon {
+  width: 1.15rem;
+  height: 1.15rem;
+  border-radius: 50%;
+  background: currentColor;
+  mask: radial-gradient(circle at 70% 30%, transparent 0 42%, #000 44%);
 }
