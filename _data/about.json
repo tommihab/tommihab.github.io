@@ -58,7 +58,7 @@
       "stories": {
         "allgaeu": {
           "name": "Kempten University of Applied Sciences",
-          "detail": "Business administration · Allgäu, Germany",
+          "detail": "Business administration · Kempten (Allgäu), Germany",
           "text": "The Allgäu is home. I went to school in Kempten, between the foothills of the Alps and the River Iller. In the 2021/22 academic year, I studied business administration at Kempten University of Applied Sciences. Business administration later became my minor in my B.Sc. in Geography."
         },
         "cologne": {
@@ -69,7 +69,7 @@
         "sport": {
           "name": "German Sport University Cologne",
           "detail": "Research assistant · Cologne, Germany",
-          "text": "Alongside my studies, I worked as a research assistant at the Institute of Outdoor Sports and Environmental Science at the German Sport University Cologne. There, I worked across disciplines to explore how outdoor sports are affected by climate change, how they can become more sustainable and what spatial analysis can tell us about both."
+          "text": "Alongside my studies, I worked as a research assistant at the Institute of Outdoor Sports and Environmental Science at the German Sport University Cologne. There, I worked across disciplines to explore how outdoor sports are affected by climate change, how they can become more sustainable and how spatial analysis can support these questions."
         },
         "monash": {
           "name": "Monash University",
@@ -117,7 +117,7 @@
       "stories": {
         "allgaeu": {
           "name": "Hochschule Kempten",
-          "detail": "Betriebswirtschaftslehre · Allgäu, Deutschland",
+          "detail": "Betriebswirtschaftslehre · Kempten (Allgäu), Deutschland",
           "text": "Das Allgäu ist meine Heimat. Zur Schule ging ich in Kempten, an der Iller im Alpenvorland. Im Studienjahr 2021/22 studierte ich Betriebswirtschaftslehre an der Hochschule Kempten. Später wählte ich Betriebswirtschaftslehre als Nebenfach in meinem Geographie-Bachelor."
         },
         "cologne": {
@@ -176,7 +176,7 @@
       "stories": {
         "allgaeu": {
           "name": "Kempten University of Applied Sciences",
-          "detail": "Economia aziendale · Allgäu, Germania",
+          "detail": "Economia aziendale · Kempten (Allgäu), Germania",
           "text": "L’Allgäu è casa mia. Sono andato a scuola a Kempten, sulle rive dell’Iller, ai piedi delle Alpi. Nell’anno accademico 2021/22 ho studiato economia aziendale alla Hochschule Kempten. In seguito ho scelto economia aziendale come materia secondaria nel mio corso di laurea in geografia."
         },
         "cologne": {
@@ -235,7 +235,7 @@
       "stories": {
         "allgaeu": {
           "name": "Hochschule Kempten",
-          "detail": "Podniková ekonomika · Allgäu, Německo",
+          "detail": "Podniková ekonomika · Kempten (Allgäu), Německo",
           "text": "Allgäu je můj domov. Do školy jsem chodil v Kemptenu na řece Iller v podhůří Alp. V akademickém roce 2021/22 jsem studoval podnikovou ekonomiku na Hochschule Kempten. Později jsem si ji zvolil jako vedlejší obor při bakalářském studiu geografie."
         },
         "cologne": {
@@ -294,7 +294,7 @@
       "stories": {
         "allgaeu": {
           "name": "肯普滕应用科学大学",
-          "detail": "工商管理 · 阿尔高，德国",
+          "detail": "工商管理 · 肯普滕（阿尔高），德国",
           "text": "阿尔高是我的家乡。我在阿尔卑斯山麓、伊勒河畔的肯普滕上学。2021/22 学年，我在肯普滕应用科学大学学习工商管理。后来攻读地理学理学学士学位时，我选择了工商管理作为辅修专业。"
         },
         "cologne": {
@@ -363,7 +363,7 @@
     },
     {
       "path": "/assets/images/Bild2.jpg",
-      "position": "48% 50%"
+      "position": "48% 20%"
     }
   ]
 }

@@ -90,7 +90,7 @@ html[data-theme="dark"] .portfolio-contact-form {
 html[data-theme="dark"] .portfolio-contact-form :is(label, p, small) { color: #f0f3f5; }
 html[data-theme="dark"] .portfolio-contact-form :is(input,textarea) {
   color-scheme: light;
-  background: #fff;
+  background: #edf0f2;
   color: #20262b;
   border-color: #b7c1c7;
   caret-color: #20262b;
