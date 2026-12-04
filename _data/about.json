@@ -2,21 +2,33 @@
   "stations": [
     {
       "id": "allgaeu",
-      "lat": 47.62,
-      "lng": 10.35,
-      "zoom": 14
-    },
-    {
-      "id": "cologne",
-      "lat": 50.94,
-      "lng": 6.96,
+      "lat": 47.715,
+      "lng": 10.314,
       "zoom": 16
     },
     {
+      "id": "cologne",
+      "lat": 50.928,
+      "lng": 6.929,
+      "zoom": 16
+    },
+    {
+      "id": "sport",
+      "lat": 50.936,
+      "lng": 6.869,
+      "zoom": 16
+    },
+    {
+      "id": "monash",
+      "lat": -37.91,
+      "lng": 145.135,
+      "zoom": 14
+    },
+    {
       "id": "melbourne",
-      "lat": -37.81,
-      "lng": 144.96,
-      "zoom": 10
+      "lat": -37.798,
+      "lng": 144.961,
+      "zoom": 14
     },
     {
       "id": "salzburg",
@@ -35,7 +47,7 @@
     "en": {
       "intro": "I’m a geographer and Erasmus Mundus scholar from the Allgäu, currently studying for the Copernicus Master in Digital Earth. My main interests are hydrology, remote sensing and natural disaster management.",
       "title": "My academic stations",
-      "hint": "Choose a place to fly there, or drag to turn the globe.",
+      "hint": "Choose a university to fly there, or drag to turn the globe.",
       "previous": "Previous",
       "next": "Next",
       "overview": "Globe view",
@@ -45,28 +57,38 @@
       "outdoors": "Outside my studies, I like running, hiking, climbing via ferratas and skiing. I taught children to ski in Gunzesried.",
       "stories": {
         "allgaeu": {
-          "name": "Allgäu",
-          "detail": "Home · Germany",
+          "name": "Kempten University of Applied Sciences",
+          "detail": "Business administration · Allgäu, Germany",
           "text": "The Allgäu is home. I went to school in Kempten, between the foothills of the Alps and the River Iller. In the 2021/22 academic year, I studied business administration at Kempten University of Applied Sciences. Business administration later became my minor in my B.Sc. in Geography."
         },
         "cologne": {
-          "name": "Cologne",
-          "detail": "B.Sc. in Geography · Germany",
-          "text": "I studied geography at the University of Cologne. For my bachelor’s thesis, I used machine learning to forecast discharge on the River Ems at Einen. Alongside my studies, I worked as a research assistant at the Institute of Outdoor Sports and Environmental Science at the German Sport University Cologne. There, I worked across disciplines to explore how outdoor sports are affected by climate change, how they can become more sustainable and what spatial analysis can tell us about both."
+          "name": "University of Cologne",
+          "detail": "B.Sc. in Geography · Cologne, Germany",
+          "text": "I studied geography at the University of Cologne. For my bachelor’s thesis, I used machine learning to forecast discharge on the River Ems at Einen."
+        },
+        "sport": {
+          "name": "German Sport University Cologne",
+          "detail": "Research assistant · Cologne, Germany",
+          "text": "Alongside my studies, I worked as a research assistant at the Institute of Outdoor Sports and Environmental Science at the German Sport University Cologne. There, I worked across disciplines to explore how outdoor sports are affected by climate change, how they can become more sustainable and what spatial analysis can tell us about both."
+        },
+        "monash": {
+          "name": "Monash University",
+          "detail": "Exchange semester · Melbourne, Australia",
+          "text": "In 2025 I spent a semester studying geography and earth science at Monash University."
         },
         "melbourne": {
-          "name": "Melbourne",
-          "detail": "Exchange and internship · Australia",
-          "text": "In 2025 I spent a semester studying geography and earth science at Monash University. A year later I returned to Melbourne for an internship at the University of Melbourne’s Centre for Disaster Management and Public Safety."
+          "name": "University of Melbourne",
+          "detail": "Research internship · Melbourne, Australia",
+          "text": "In 2026 I returned to Melbourne for an internship at the University of Melbourne’s Centre for Disaster Management and Public Safety. This brought together my interests in hydrology, machine learning and disaster management."
         },
         "salzburg": {
-          "name": "Salzburg",
-          "detail": "Copernicus Master in Digital Earth · Austria",
+          "name": "University of Salzburg",
+          "detail": "Copernicus Master in Digital Earth · Salzburg, Austria",
           "text": "I began my Erasmus Mundus master’s at the University of Salzburg in October 2026."
         },
         "olomouc": {
-          "name": "Olomouc",
-          "detail": "Geovisualisation · Czechia",
+          "name": "Palacký University Olomouc",
+          "detail": "Geovisualisation · Olomouc, Czechia",
           "text": "Palacký University Olomouc is the specialisation stop in my master’s. My focus there is geovisualisation, especially how the design of a map shapes what people see in the data."
         }
       },
@@ -84,7 +106,7 @@
     "de": {
       "intro": "Ich bin Geograph aus dem Allgäu und Erasmus-Mundus-Stipendiat im Copernicus Master in Digital Earth. Meine Hauptinteressen sind Hydrologie, Fernerkundung und der Umgang mit Naturkatastrophen.",
       "title": "Meine akademischen Stationen",
-      "hint": "Wähle einen Ort für den Flug dorthin oder ziehe am Globus, um ihn zu drehen.",
+      "hint": "Wähle eine Hochschule für den Flug dorthin oder ziehe am Globus, um ihn zu drehen.",
       "previous": "Zurück",
       "next": "Weiter",
       "overview": "Globusansicht",
@@ -94,28 +116,38 @@
       "outdoors": "Neben dem Studium gehe ich gerne laufen, wandern, auf Klettersteige oder zum Skifahren. In Gunzesried habe ich Kindern das Skifahren beigebracht.",
       "stories": {
         "allgaeu": {
-          "name": "Allgäu",
-          "detail": "Heimat · Deutschland",
+          "name": "Hochschule Kempten",
+          "detail": "Betriebswirtschaftslehre · Allgäu, Deutschland",
           "text": "Das Allgäu ist meine Heimat. Zur Schule ging ich in Kempten, an der Iller im Alpenvorland. Im Studienjahr 2021/22 studierte ich Betriebswirtschaftslehre an der Hochschule Kempten. Später wählte ich Betriebswirtschaftslehre als Nebenfach in meinem Geographie-Bachelor."
         },
         "cologne": {
-          "name": "Köln",
-          "detail": "Bachelor in Geographie · Deutschland",
-          "text": "An der Universität zu Köln habe ich Geographie studiert. In meiner Bachelorarbeit habe ich mit maschinellem Lernen den Abfluss der Ems am Pegel Einen vorhergesagt. Neben meinem Studium arbeitete ich als wissenschaftliche Hilfskraft am Institut für Outdoor Sport und Umweltforschung der Deutschen Sporthochschule Köln. Dort arbeitete ich fachübergreifend an Fragen dazu, wie sich der Klimawandel auf den Outdoorsport auswirkt, wie dieser nachhaltiger werden kann und was räumliche Analysen dazu beitragen können."
+          "name": "Universität zu Köln",
+          "detail": "Bachelor in Geographie · Köln, Deutschland",
+          "text": "An der Universität zu Köln habe ich Geographie studiert. In meiner Bachelorarbeit habe ich mit maschinellem Lernen den Abfluss der Ems am Pegel Einen vorhergesagt."
+        },
+        "sport": {
+          "name": "Deutsche Sporthochschule Köln",
+          "detail": "Wissenschaftliche Hilfskraft · Köln, Deutschland",
+          "text": "Neben meinem Studium arbeitete ich als wissenschaftliche Hilfskraft am Institut für Outdoor Sport und Umweltforschung der Deutschen Sporthochschule Köln. Dort arbeitete ich fachübergreifend an Fragen dazu, wie sich der Klimawandel auf den Outdoorsport auswirkt, wie dieser nachhaltiger werden kann und was räumliche Analysen dazu beitragen können."
+        },
+        "monash": {
+          "name": "Monash University",
+          "detail": "Auslandssemester · Melbourne, Australien",
+          "text": "2025 habe ich ein Semester Geographie und Geowissenschaften an der Monash University studiert."
         },
         "melbourne": {
-          "name": "Melbourne",
-          "detail": "Auslandssemester und Praktikum · Australien",
-          "text": "2025 habe ich ein Semester Geographie und Geowissenschaften an der Monash University studiert. Ein Jahr später kam ich für ein Praktikum am Centre for Disaster Management and Public Safety der University of Melbourne zurück."
+          "name": "University of Melbourne",
+          "detail": "Forschungspraktikum · Melbourne, Australien",
+          "text": "2026 kam ich für ein Praktikum am Centre for Disaster Management and Public Safety der University of Melbourne zurück. Dabei konnte ich meine Interessen an Hydrologie, maschinellem Lernen und Katastrophenmanagement miteinander verbinden."
         },
         "salzburg": {
-          "name": "Salzburg",
-          "detail": "Copernicus Master in Digital Earth · Österreich",
+          "name": "Universität Salzburg",
+          "detail": "Copernicus Master in Digital Earth · Salzburg, Österreich",
           "text": "Im Oktober 2026 habe ich an der Universität Salzburg meinen Erasmus-Mundus-Master begonnen."
         },
         "olomouc": {
-          "name": "Olomouc",
-          "detail": "Geovisualisierung · Tschechien",
+          "name": "Palacký-Universität Olomouc",
+          "detail": "Geovisualisierung · Olomouc, Tschechien",
           "text": "An der Palacký-Universität in Olomouc liegt der Schwerpunkt meines Masters auf Geovisualisierung. Mich interessiert, wie die Gestaltung einer Karte beeinflusst, was Menschen in den Daten erkennen."
         }
       },
@@ -133,7 +165,7 @@
     "it": {
       "intro": "Sono un geografo dell’Allgäu e un borsista Erasmus Mundus del Copernicus Master in Digital Earth. Mi interessano soprattutto l’idrologia, il telerilevamento e la gestione delle catastrofi naturali.",
       "title": "Le tappe del mio percorso accademico",
-      "hint": "Scegli una tappa per raggiungerla sul globo, oppure trascina per ruotarlo.",
+      "hint": "Scegli un’università per raggiungerla sul globo, oppure trascina per ruotarlo.",
       "previous": "Indietro",
       "next": "Avanti",
       "overview": "Vista del globo",
@@ -143,28 +175,38 @@
       "outdoors": "Nel tempo libero mi piace correre, fare escursioni, percorrere vie ferrate e sciare. A Gunzesried ho insegnato a sciare ai bambini.",
       "stories": {
         "allgaeu": {
-          "name": "Allgäu",
-          "detail": "Casa · Germania",
+          "name": "Kempten University of Applied Sciences",
+          "detail": "Economia aziendale · Allgäu, Germania",
           "text": "L’Allgäu è casa mia. Sono andato a scuola a Kempten, sulle rive dell’Iller, ai piedi delle Alpi. Nell’anno accademico 2021/22 ho studiato economia aziendale alla Hochschule Kempten. In seguito ho scelto economia aziendale come materia secondaria nel mio corso di laurea in geografia."
         },
         "cologne": {
-          "name": "Colonia",
-          "detail": "Laurea in geografia · Germania",
-          "text": "Ho studiato geografia all’Università di Colonia. Nella tesi di laurea ho usato l’apprendimento automatico per prevedere la portata del fiume Ems alla stazione idrometrica di Einen. Durante gli studi ho lavorato come assistente di ricerca all’Institute of Outdoor Sports and Environmental Science della Deutsche Sporthochschule Köln. Ho lavorato su temi che uniscono più discipline, studiando gli effetti del cambiamento climatico sugli sport all’aperto, come renderli più sostenibili e che cosa può dirci l’analisi spaziale su entrambi gli aspetti."
+          "name": "Università di Colonia",
+          "detail": "Laurea in geografia · Colonia, Germania",
+          "text": "Ho studiato geografia all’Università di Colonia. Nella tesi di laurea ho usato l’apprendimento automatico per prevedere la portata del fiume Ems alla stazione idrometrica di Einen."
+        },
+        "sport": {
+          "name": "German Sport University Cologne",
+          "detail": "Assistente di ricerca · Colonia, Germania",
+          "text": "Durante gli studi ho lavorato come assistente di ricerca all’Institute of Outdoor Sports and Environmental Science della Deutsche Sporthochschule Köln. Ho lavorato su temi che uniscono più discipline, studiando gli effetti del cambiamento climatico sugli sport all’aperto, come renderli più sostenibili e che cosa può dirci l’analisi spaziale su entrambi gli aspetti."
+        },
+        "monash": {
+          "name": "Monash University",
+          "detail": "Semestre di scambio · Melbourne, Australia",
+          "text": "Nel 2025 ho studiato geografia e scienze della Terra per un semestre alla Monash University."
         },
         "melbourne": {
-          "name": "Melbourne",
-          "detail": "Scambio e tirocinio · Australia",
-          "text": "Nel 2025 ho studiato geografia e scienze della Terra per un semestre alla Monash University. L’anno seguente sono tornato per un tirocinio al Centre for Disaster Management and Public Safety dell’Università di Melbourne."
+          "name": "Università di Melbourne",
+          "detail": "Tirocinio di ricerca · Melbourne, Australia",
+          "text": "Nel 2026 sono tornato per un tirocinio al Centre for Disaster Management and Public Safety dell’Università di Melbourne. Questa esperienza ha unito i miei interessi per l’idrologia, l’apprendimento automatico e la gestione delle catastrofi."
         },
         "salzburg": {
-          "name": "Salisburgo",
-          "detail": "Copernicus Master in Digital Earth · Austria",
+          "name": "Università di Salisburgo",
+          "detail": "Copernicus Master in Digital Earth · Salisburgo, Austria",
           "text": "Nell’ottobre 2026 ho iniziato il master Erasmus Mundus all’Università di Salisburgo."
         },
         "olomouc": {
-          "name": "Olomouc",
-          "detail": "Geovisualizzazione · Cechia",
+          "name": "Università Palacký di Olomouc",
+          "detail": "Geovisualizzazione · Olomouc, Cechia",
           "text": "L’Università Palacký di Olomouc è la sede della mia specializzazione in geovisualizzazione. Mi interessa capire come le scelte cartografiche influenzino ciò che si coglie nei dati."
         }
       },
@@ -182,7 +224,7 @@
     "cs": {
       "intro": "Jsem geograf z Allgäu a stipendista programu Erasmus Mundus. Studuji magisterský program Copernicus Master in Digital Earth. Zajímám se především o hydrologii, dálkový průzkum Země a řízení rizik přírodních katastrof.",
       "title": "Moje studijní cesta",
-      "hint": "Vyber místo a přileť k němu, nebo tažením otoč glóbus.",
+      "hint": "Vyber univerzitu a přileť k ní, nebo tažením otoč glóbus.",
       "previous": "Zpět",
       "next": "Dále",
       "overview": "Celý glóbus",
@@ -192,28 +234,38 @@
       "outdoors": "Mimo studium rád běhám, chodím po horách, lezu po ferratách a lyžuji. V Gunzesriedu jsem učil děti lyžovat.",
       "stories": {
         "allgaeu": {
-          "name": "Allgäu",
-          "detail": "Domov · Německo",
+          "name": "Hochschule Kempten",
+          "detail": "Podniková ekonomika · Allgäu, Německo",
           "text": "Allgäu je můj domov. Do školy jsem chodil v Kemptenu na řece Iller v podhůří Alp. V akademickém roce 2021/22 jsem studoval podnikovou ekonomiku na Hochschule Kempten. Později jsem si ji zvolil jako vedlejší obor při bakalářském studiu geografie."
         },
         "cologne": {
-          "name": "Kolín nad Rýnem",
-          "detail": "Bakalářské studium geografie · Německo",
-          "text": "Geografii jsem studoval na Univerzitě v Kolíně nad Rýnem. V bakalářské práci jsem pomocí strojového učení předpovídal průtok řeky Ems ve vodoměrné stanici Einen. Při studiu jsem pracoval jako výzkumný asistent na Institutu venkovních sportů a environmentálních věd na Deutsche Sporthochschule Köln. Zabýval jsem se dopady klimatické změny na venkovní sporty a možnostmi, jak je provozovat udržitelněji. K oběma tématům jsem přistupoval i pomocí prostorové analýzy."
+          "name": "Univerzita v Kolíně nad Rýnem",
+          "detail": "Bakalářské studium geografie · Kolín nad Rýnem, Německo",
+          "text": "Geografii jsem studoval na Univerzitě v Kolíně nad Rýnem. V bakalářské práci jsem pomocí strojového učení předpovídal průtok řeky Ems ve vodoměrné stanici Einen."
+        },
+        "sport": {
+          "name": "German Sport University Cologne",
+          "detail": "Výzkumný asistent · Kolín nad Rýnem, Německo",
+          "text": "Při studiu jsem pracoval jako výzkumný asistent na Institutu venkovních sportů a environmentálních věd na Deutsche Sporthochschule Köln. Zabýval jsem se dopady klimatické změny na venkovní sporty a možnostmi, jak je provozovat udržitelněji. K oběma tématům jsem přistupoval i pomocí prostorové analýzy."
+        },
+        "monash": {
+          "name": "Monash University",
+          "detail": "Výměnný semestr · Melbourne, Austrálie",
+          "text": "V roce 2025 jsem strávil semestr studiem geografie a věd o Zemi na Monash University."
         },
         "melbourne": {
-          "name": "Melbourne",
-          "detail": "Studijní pobyt a stáž · Austrálie",
-          "text": "V roce 2025 jsem strávil semestr studiem geografie a věd o Zemi na Monash University. O rok později jsem se do Melbourne vrátil na stáž v Centre for Disaster Management and Public Safety na University of Melbourne."
+          "name": "University of Melbourne",
+          "detail": "Výzkumná stáž · Melbourne, Austrálie",
+          "text": "V roce 2026 jsem se do Melbourne vrátil na stáž v Centre for Disaster Management and Public Safety na University of Melbourne. Tato zkušenost propojila můj zájem o hydrologii, strojové učení a zvládání katastrof."
         },
         "salzburg": {
-          "name": "Salcburk",
-          "detail": "Copernicus Master in Digital Earth · Rakousko",
+          "name": "Salcburská univerzita",
+          "detail": "Copernicus Master in Digital Earth · Salcburk, Rakousko",
           "text": "V říjnu 2026 jsem na Salcburské univerzitě začal studovat magisterský program Erasmus Mundus."
         },
         "olomouc": {
-          "name": "Olomouc",
-          "detail": "Geovizualizace · Česko",
+          "name": "Univerzita Palackého v Olomouci",
+          "detail": "Geovizualizace · Olomouc, Česko",
           "text": "Na Univerzitě Palackého v Olomouci se v rámci magisterského studia zaměřuji na geovizualizaci. Zajímá mě, jak podoba mapy ovlivňuje to, čeho si lidé v datech všimnou."
         }
       },
@@ -231,7 +283,7 @@
     "zh-CN": {
       "intro": "我是一名来自德国阿尔高的地理学者，也是伊拉斯谟世界奖学金获得者，目前就读于哥白尼数字地球硕士项目。我主要关注水文学、遥感和自然灾害管理。",
       "title": "我的求学足迹",
-      "hint": "选择一个地点，地球仪会旋转并放大到那里。也可以拖动地球仪自由旋转。",
+      "hint": "选择一所大学，地球仪会旋转并放大到那里。也可以拖动地球仪自由旋转。",
       "previous": "上一站",
       "next": "下一站",
       "overview": "全球视图",
@@ -241,28 +293,38 @@
       "outdoors": "学习之余，我喜欢跑步、徒步、攀登铁索攀岩路线和滑雪。我也曾在贡策斯里德教孩子们滑雪。",
       "stories": {
         "allgaeu": {
-          "name": "阿尔高",
-          "detail": "家乡 · 德国",
+          "name": "肯普滕应用科学大学",
+          "detail": "工商管理 · 阿尔高，德国",
           "text": "阿尔高是我的家乡。我在阿尔卑斯山麓、伊勒河畔的肯普滕上学。2021/22 学年，我在肯普滕应用科学大学学习工商管理。后来攻读地理学理学学士学位时，我选择了工商管理作为辅修专业。"
         },
         "cologne": {
-          "name": "科隆",
-          "detail": "地理学学士 · 德国",
-          "text": "我在科隆大学学习地理学。写本科毕业论文时，我用机器学习预测埃姆斯河艾嫩水文站的流量。 在科隆读书期间，我还在德国科隆体育大学的户外运动与环境科学研究所担任研究助理。我从不同学科的角度探讨气候变化如何影响户外运动、怎样让户外运动更可持续，以及空间分析能为这两个问题提供哪些线索。"
+          "name": "科隆大学",
+          "detail": "地理学学士 · 科隆，德国",
+          "text": "我在科隆大学学习地理学。写本科毕业论文时，我用机器学习预测埃姆斯河艾嫩水文站的流量。"
+        },
+        "sport": {
+          "name": "德国科隆体育大学",
+          "detail": "研究助理 · 科隆，德国",
+          "text": "在科隆读书期间，我还在德国科隆体育大学的户外运动与环境科学研究所担任研究助理。我从不同学科的角度探讨气候变化如何影响户外运动、怎样让户外运动更可持续，以及空间分析能为这两个问题提供哪些线索。"
+        },
+        "monash": {
+          "name": "莫纳什大学",
+          "detail": "交换学期 · 墨尔本，澳大利亚",
+          "text": "2025 年，我在莫纳什大学学习了一个学期的地理学和地球科学。"
         },
         "melbourne": {
-          "name": "墨尔本",
-          "detail": "交换学习与实习 · 澳大利亚",
-          "text": "2025 年，我在莫纳什大学学习了一个学期的地理学和地球科学。一年后，我回到墨尔本，在墨尔本大学灾害管理与公共安全中心实习。"
+          "name": "墨尔本大学",
+          "detail": "科研实习 · 墨尔本，澳大利亚",
+          "text": "2026 年，我回到墨尔本，在墨尔本大学灾害管理与公共安全中心实习。这段经历将我对水文学、机器学习和灾害管理的兴趣联系在了一起。"
         },
         "salzburg": {
-          "name": "萨尔茨堡",
-          "detail": "哥白尼数字地球硕士项目 · 奥地利",
+          "name": "萨尔茨堡大学",
+          "detail": "哥白尼数字地球硕士项目 · 萨尔茨堡，奥地利",
           "text": "2026 年 10 月，我在萨尔茨堡大学开始了伊拉斯谟世界硕士项目的学习。"
         },
         "olomouc": {
-          "name": "奥洛穆茨",
-          "detail": "地理可视化 · 捷克",
+          "name": "奥洛穆茨帕拉茨基大学",
+          "detail": "地理可视化 · 奥洛穆茨，捷克",
           "text": "在奥洛穆茨的帕拉茨基大学，我的硕士专业方向是地理可视化。我尤其关心地图的设计如何影响人们对数据的理解。"
         }
       },

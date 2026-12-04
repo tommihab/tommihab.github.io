@@ -205,3 +205,16 @@
 @media (prefers-reduced-motion: reduce) {
   .about-photo-strip a { transition: none; }
 }
+
+.academic-places button {
+  max-width: 100%;
+  white-space: normal;
+  text-align: start;
+  line-height: 1.4;
+}
+.academic-marker span {
+  width: max-content;
+  max-width: min(15rem, calc(100vw - 3rem));
+  white-space: normal;
+  text-align: center;
+}
