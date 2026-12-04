@@ -54,7 +54,7 @@
       "zoomIn": "Zoom in",
       "zoomOut": "Zoom out",
       "away": "Away from desk",
-      "outdoors": "Outside my studies, I like running, hiking, climbing via ferratas and skiing. I taught children to ski in Gunzesried.",
+      "outdoors": "Outside my studies, I like running, hiking, climbing via ferratas and skiing and travelling. I taught children to ski in Gunzesried.",
       "stories": {
         "allgaeu": {
           "name": "Kempten University of Applied Sciences",
@@ -64,7 +64,7 @@
         "cologne": {
           "name": "University of Cologne",
           "detail": "B.Sc. in Geography · Cologne, Germany",
-          "text": "I studied geography at the University of Cologne. For my bachelor’s thesis, I used machine learning to forecast discharge on the River Ems at Einen."
+          "text": "I studied geography at the University of Cologne. For my bachelor’s thesis, I used and compared machine learning algorithms to forecast discharge on the Ems River in North Rhine-Westphalia."
         },
         "sport": {
           "name": "German Sport University Cologne",
@@ -92,7 +92,7 @@
           "text": "Palacký University Olomouc is the specialisation stop in my master’s. My focus there is geovisualisation, especially how the design of a map shapes what people see in the data."
         }
       },
-      "ropeCourse": "For ten consecutive seasons, I worked as an instructor at a high ropes course, where I carried out rescues and helped build and maintain the course.",
+      "ropeCourse": "For ten consecutive seasons, I worked as an instructor at a high ropes course, where I carried out rescues and helped build and maintain the facility.",
       "photoDescriptions": [
         "Hiking above a mountain lake",
         "Visiting the coast",
@@ -113,7 +113,7 @@
       "zoomIn": "Vergrößern",
       "zoomOut": "Verkleinern",
       "away": "Abseits vom Schreibtisch",
-      "outdoors": "Neben dem Studium gehe ich gerne laufen, wandern, auf Klettersteige oder zum Skifahren. In Gunzesried habe ich Kindern das Skifahren beigebracht.",
+      "outdoors": "Neben dem Studium gehe ich gerne laufen, wandern, auf Klettersteige oder zum Skifahren und reise gerne. In Gunzesried habe ich Kindern das Skifahren beigebracht.",
       "stories": {
         "allgaeu": {
           "name": "Hochschule Kempten",
@@ -123,7 +123,7 @@
         "cologne": {
           "name": "Universität zu Köln",
           "detail": "Bachelor in Geographie · Köln, Deutschland",
-          "text": "An der Universität zu Köln habe ich Geographie studiert. In meiner Bachelorarbeit habe ich mit maschinellem Lernen den Abfluss der Ems am Pegel Einen vorhergesagt."
+          "text": "An der Universität zu Köln habe ich Geographie studiert. In meiner Bachelorarbeit habe ich Algorithmen des maschinellen Lernens eingesetzt und verglichen, um den Abfluss der Ems in Nordrhein-Westfalen vorherzusagen."
         },
         "sport": {
           "name": "Deutsche Sporthochschule Köln",
@@ -172,7 +172,7 @@
       "zoomIn": "Ingrandisci",
       "zoomOut": "Riduci",
       "away": "Lontano dalla scrivania",
-      "outdoors": "Nel tempo libero mi piace correre, fare escursioni, percorrere vie ferrate e sciare. A Gunzesried ho insegnato a sciare ai bambini.",
+      "outdoors": "Nel tempo libero mi piace correre, fare escursioni, percorrere vie ferrate sciare e viaggiare. A Gunzesried ho insegnato a sciare ai bambini.",
       "stories": {
         "allgaeu": {
           "name": "Kempten University of Applied Sciences",
@@ -182,7 +182,7 @@
         "cologne": {
           "name": "Università di Colonia",
           "detail": "Laurea in geografia · Colonia, Germania",
-          "text": "Ho studiato geografia all’Università di Colonia. Nella tesi di laurea ho usato l’apprendimento automatico per prevedere la portata del fiume Ems alla stazione idrometrica di Einen."
+          "text": "Ho studiato geografia all’Università di Colonia. Nella tesi di laurea ho utilizzato e confrontato algoritmi di apprendimento automatico per prevedere la portata del fiume Ems nella Renania Settentrionale-Vestfalia."
         },
         "sport": {
           "name": "German Sport University Cologne",
@@ -210,7 +210,7 @@
           "text": "L’Università Palacký di Olomouc è la sede della mia specializzazione in geovisualizzazione. Mi interessa capire come le scelte cartografiche influenzino ciò che si coglie nei dati."
         }
       },
-      "ropeCourse": "Per dieci stagioni consecutive ho lavorato come istruttore in un parco avventura con percorsi in quota, dove ho soccorso i visitatori e contribuito alla costruzione e alla manutenzione dei percorsi.",
+      "ropeCourse": "Per dieci stagioni consecutive ho lavorato come istruttore in un parco avventura con percorsi in quota, dove ho soccorso i visitatori e contribuito alla costruzione e alla manutenzione della struttura.",
       "photoDescriptions": [
         "Escursione sopra un lago di montagna",
         "In visita sulla costa",
@@ -231,7 +231,7 @@
       "zoomIn": "Přiblížit",
       "zoomOut": "Oddálit",
       "away": "Mimo pracovnu",
-      "outdoors": "Mimo studium rád běhám, chodím po horách, lezu po ferratách a lyžuji. V Gunzesriedu jsem učil děti lyžovat.",
+      "outdoors": "Mimo studium rád běhám, chodím po horách, lezu po ferratách lyžuji a cestuji. V Gunzesriedu jsem učil děti lyžovat.",
       "stories": {
         "allgaeu": {
           "name": "Hochschule Kempten",
@@ -241,7 +241,7 @@
         "cologne": {
           "name": "Univerzita v Kolíně nad Rýnem",
           "detail": "Bakalářské studium geografie · Kolín nad Rýnem, Německo",
-          "text": "Geografii jsem studoval na Univerzitě v Kolíně nad Rýnem. V bakalářské práci jsem pomocí strojového učení předpovídal průtok řeky Ems ve vodoměrné stanici Einen."
+          "text": "Geografii jsem studoval na Univerzitě v Kolíně nad Rýnem. V bakalářské práci jsem využíval a porovnával algoritmy strojového učení k předpovědi průtoku řeky Ems v Severním Porýní-Vestfálsku."
         },
         "sport": {
           "name": "German Sport University Cologne",
@@ -290,7 +290,7 @@
       "zoomIn": "放大",
       "zoomOut": "缩小",
       "away": "书桌之外",
-      "outdoors": "学习之余，我喜欢跑步、徒步、攀登铁索攀岩路线和滑雪。我也曾在贡策斯里德教孩子们滑雪。",
+      "outdoors": "学习之余，我喜欢跑步、徒步、攀登铁索攀岩路线、滑雪和旅行。我也曾在贡策斯里德教孩子们滑雪。",
       "stories": {
         "allgaeu": {
           "name": "肯普滕应用科学大学",
@@ -300,7 +300,7 @@
         "cologne": {
           "name": "科隆大学",
           "detail": "地理学学士 · 科隆，德国",
-          "text": "我在科隆大学学习地理学。写本科毕业论文时，我用机器学习预测埃姆斯河艾嫩水文站的流量。"
+          "text": "我在科隆大学学习地理学。在本科毕业论文中，我使用并比较了机器学习算法，以预测北莱茵-威斯特法伦州埃姆斯河的流量。"
         },
         "sport": {
           "name": "德国科隆体育大学",
