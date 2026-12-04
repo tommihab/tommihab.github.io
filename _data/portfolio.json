@@ -26,7 +26,9 @@
     "homeProjectsLink": "Explore my projects",
     "homeContactLink": "Get in touch",
     "themeDark": "Switch to dark mode",
-    "themeLight": "Switch to light mode"
+    "themeLight": "Switch to light mode",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu"
   },
   "de": {
     "home": "Startseite",
@@ -55,7 +57,9 @@
     "homeProjectsLink": "Meine Projekte ansehen",
     "homeContactLink": "Kontakt aufnehmen",
     "themeDark": "Dunkles Design einschalten",
-    "themeLight": "Helles Design einschalten"
+    "themeLight": "Helles Design einschalten",
+    "menuOpen": "Menü öffnen",
+    "menuClose": "Menü schließen"
   },
   "zh-CN": {
     "home": "首页",
@@ -84,7 +88,9 @@
     "homeProjectsLink": "查看我的项目",
     "homeContactLink": "联系我",
     "themeDark": "切换到深色模式",
-    "themeLight": "切换到浅色模式"
+    "themeLight": "切换到浅色模式",
+    "menuOpen": "打开菜单",
+    "menuClose": "关闭菜单"
   },
   "it": {
     "home": "Home",
@@ -113,7 +119,9 @@
     "homeProjectsLink": "Esplora i miei progetti",
     "homeContactLink": "Contattami",
     "themeDark": "Attiva il tema scuro",
-    "themeLight": "Attiva il tema chiaro"
+    "themeLight": "Attiva il tema chiaro",
+    "menuOpen": "Apri menu",
+    "menuClose": "Chiudi menu"
   },
   "cs": {
     "home": "Úvod",
@@ -142,6 +150,8 @@
     "homeProjectsLink": "Prohlédnout mé projekty",
     "homeContactLink": "Kontaktovat mě",
     "themeDark": "Zapnout tmavý vzhled",
-    "themeLight": "Zapnout světlý vzhled"
+    "themeLight": "Zapnout světlý vzhled",
+    "menuOpen": "Otevřít nabídku",
+    "menuClose": "Zavřít nabídku"
   }
 }

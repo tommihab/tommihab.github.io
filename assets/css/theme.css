@@ -24,7 +24,7 @@
 html[data-theme="dark"] { background: #151c21; }
 html[data-theme="dark"] body,
 html[data-theme="dark"] .masthead,
-html[data-theme="dark"] .greedy-nav {
+html[data-theme="dark"] .portfolio-nav {
   background: #151c21;
   color: #e0e7e9;
 }
@@ -32,9 +32,9 @@ html[data-theme="dark"] .masthead { border-color: #3c4b55; }
 html[data-theme="dark"] a { color: #8ed3dc; }
 html[data-theme="dark"] a:visited { color: #bbbded; }
 html[data-theme="dark"] a:hover { color: #bcf2f6; }
-html[data-theme="dark"] :is(.greedy-nav, .author__name, .author__urls) a { color: #e0e7e9; }
+html[data-theme="dark"] :is(.portfolio-nav, .author__name, .author__urls) a { color: #e0e7e9; }
 html[data-theme="dark"] :is(h1,h2,h3,h4,h5,h6,hr,thead,td,th,blockquote,.page__footer) { border-color: #3c4b55; }
-html[data-theme="dark"] :is(.portfolio-language-options,.greedy-nav .hidden-links,.author__urls.is--visible,.toc) {
+html[data-theme="dark"] :is(.portfolio-language-options,.portfolio-nav .hidden-links,.author__urls.is--visible,.toc) {
   background: #222d35;
   border-color: #52626b;
   color: #e0e7e9;
@@ -59,7 +59,7 @@ html[data-theme="dark"] .portfolio-theme-toggle { background: #222d35; color: #f
 html[data-theme="dark"] .navicon,
 html[data-theme="dark"] .navicon::before,
 html[data-theme="dark"] .navicon::after { background: #e0e7e9; }
-html[data-theme="dark"] .greedy-nav__toggle.close .navicon { background: transparent; }
+html[data-theme="dark"] .portfolio-nav__toggle.close .navicon { background: transparent; }
 html[data-theme="dark"] .project-card { background: #222d35; border-color: #52626b; color: #e0e7e9; }
 html[data-theme="dark"] .about-story {
   --ink: #e0e7e9;
@@ -72,12 +72,31 @@ html[data-theme="dark"] .academic-places [aria-pressed="true"] { background: #32
 html[data-theme="dark"] .academic-chapters .academic-detail { color: #b7d4d7; }
 
 html .masthead,
-html .masthead .greedy-nav {
+html .masthead .portfolio-nav {
   background: #fff3e8;
 }
 html .masthead { border-bottom-color: #efdfd1; }
 html[data-theme="dark"] .masthead,
-html[data-theme="dark"] .masthead .greedy-nav {
+html[data-theme="dark"] .masthead .portfolio-nav {
   background: #30261f;
 }
 html[data-theme="dark"] .masthead { border-bottom-color: #594539; }
+
+html[data-theme="dark"] .portfolio-contact-form {
+  background: #080b0e;
+  color: #f0f3f5;
+  border: 1px solid #303b43;
+}
+html[data-theme="dark"] .portfolio-contact-form :is(label, p, small) { color: #f0f3f5; }
+html[data-theme="dark"] .portfolio-contact-form :is(input,textarea) {
+  color-scheme: light;
+  background: #fff;
+  color: #20262b;
+  border-color: #b7c1c7;
+  caret-color: #20262b;
+}
+html[data-theme="dark"] .portfolio-contact-form :is(input,textarea)::placeholder { color: #59656d; }
+.portfolio-contact-form :is(input,textarea):focus-visible {
+  outline: 3px solid #cd8243;
+  outline-offset: 2px;
+}

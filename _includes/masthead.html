@@ -13,11 +13,15 @@
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav" aria-label="{{ copy.navigation }}">
+      <nav id="site-nav" class="portfolio-nav" aria-label="{{ copy.navigation }}">
         {% unless logo_path == empty %}
           <a class="site-logo" href="{{ prefix | relative_url }}"><img src="{{ logo_path | relative_url }}" alt="{{ site.masthead_title | default: site.title }}"></a>
         {% endunless %}
-        <ul class="visible-links">
+        <button class="portfolio-menu-toggle" type="button" aria-expanded="false" aria-controls="portfolio-nav-links"
+                aria-label="{{ copy.menuOpen | escape }}" data-open-label="{{ copy.menuOpen | escape }}" data-close-label="{{ copy.menuClose | escape }}">
+          <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+        </button>
+        <ul class="portfolio-nav-links" id="portfolio-nav-links">
           {%- for link in site.data.navigation.main -%}
             {% assign nav_url = link.url %}
             {% assign nav_title = link.title %}
@@ -35,11 +39,6 @@
           {%- endfor -%}
         </ul>
 
-        <button class="greedy-nav__toggle hidden" type="button">
-          <span class="visually-hidden">{{ site.data.ui-text[locale].menu_label | default: "Toggle menu" }}</span>
-          <div class="navicon"></div>
-        </button>
-        <ul class="hidden-links hidden"></ul>
         <details class="portfolio-languages">
           <summary>{{ copy.language }}</summary>
           <div class="portfolio-language-options">
