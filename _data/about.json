@@ -41,6 +41,12 @@
       "lat": 49.59,
       "lng": 17.25,
       "zoom": 16
+    },
+    {
+      "id": "sapienza",
+      "lat": 41.903,
+      "lng": 12.515,
+      "zoom": 16
     }
   ],
   "locales": {
@@ -90,6 +96,11 @@
           "name": "Palacký University Olomouc",
           "detail": "Geovisualisation · Olomouc, Czechia",
           "text": "At Palacký University Olomouc, my master’s specialisation is geovisualisation. I’m particularly interested in how map design influences what people notice in the data."
+        },
+        "sapienza": {
+          "name": "Sapienza University of Rome",
+          "detail": "Blended Intensive Programme (BIP) · Rome, Italy · 2027",
+          "text": "In 2027, I will take part in the Blended Intensive Programme (BIP) “Water pollution: holistic approach and nature-based solutions” at Sapienza University of Rome."
         }
       },
       "ropeCourse": "For ten consecutive seasons, I worked as an instructor at a high ropes course, where I carried out rescues and helped build and maintain the facility.",
@@ -149,6 +160,11 @@
           "name": "Palacký-Universität Olomouc",
           "detail": "Geovisualisierung · Olomouc, Tschechien",
           "text": "An der Palacký-Universität in Olomouc liegt der Schwerpunkt meines Masters auf Geovisualisierung. Mich interessiert, wie die Gestaltung einer Karte beeinflusst, was Menschen in den Daten erkennen."
+        },
+        "sapienza": {
+          "name": "Sapienza-Universität Rom",
+          "detail": "Blended Intensive Programme (BIP) · Rom, Italien · 2027",
+          "text": "2027 werde ich an der Sapienza-Universität in Rom am Blended Intensive Programme (BIP) „Water pollution: holistic approach and nature-based solutions“ teilnehmen. Im Mittelpunkt stehen Wasserverschmutzung, ganzheitliche Ansätze und naturbasierte Lösungen."
         }
       },
       "ropeCourse": "Zehn Saisons lang habe ich in einem Hochseilgarten als Trainer gearbeitet. Zu meinen Aufgaben gehörten die Rettung von Gästen sowie der Bau und die Instandhaltung der Anlage.",
@@ -208,6 +224,11 @@
           "name": "Università Palacký di Olomouc",
           "detail": "Geovisualizzazione · Olomouc, Cechia",
           "text": "All’Università Palacký di Olomouc seguo la specializzazione in geovisualizzazione del mio percorso magistrale. Mi interessa soprattutto capire come il modo in cui è costruita una mappa influenzi la lettura dei dati."
+        },
+        "sapienza": {
+          "name": "Sapienza Università di Roma",
+          "detail": "Blended Intensive Programme (BIP) · Roma, Italia · 2027",
+          "text": "Nel 2027 parteciperò al Blended Intensive Programme (BIP) “Water pollution: holistic approach and nature-based solutions” alla Sapienza Università di Roma. Il programma affronta l’inquinamento delle acque con un approccio integrato e soluzioni basate sulla natura."
         }
       },
       "ropeCourse": "Per dieci stagioni consecutive ho lavorato come istruttore in un parco avventura. Mi occupavo dei soccorsi e partecipavo alla costruzione e alla manutenzione della struttura.",
@@ -267,6 +288,11 @@
           "name": "Univerzita Palackého v Olomouci",
           "detail": "Geovizualizace · Olomouc, Česko",
           "text": "Na Univerzitě Palackého v Olomouci se v rámci magisterského studia specializuji na geovizualizaci. Zajímá mě především to, jak zpracování mapy ovlivňuje, čeho si lidé v datech všimnou."
+        },
+        "sapienza": {
+          "name": "Univerzita Sapienza v Římě",
+          "detail": "Blended Intensive Programme (BIP) · Řím, Itálie · 2027",
+          "text": "V roce 2027 se na Univerzitě Sapienza v Římě zúčastním Blended Intensive Programme (BIP) „Water pollution: holistic approach and nature-based solutions“. Program se zaměřuje na znečištění vody, komplexní přístup k jeho řešení a přírodě blízká opatření."
         }
       },
       "ropeCourse": "Deset sezón po sobě jsem pracoval jako instruktor v lanovém parku. Kromě záchrany návštěvníků jsem se podílel na stavbě a údržbě areálu.",
@@ -326,6 +352,11 @@
           "name": "奥洛穆茨帕拉茨基大学",
           "detail": "地理可视化 · 奥洛穆茨，捷克",
           "text": "在奥洛穆茨帕拉茨基大学，我选择的硕士专业方向是地理可视化。我尤其想了解，一张地图的设计会怎样影响人们从数据中发现的信息。"
+        },
+        "sapienza": {
+          "name": "罗马第一大学（Sapienza）",
+          "detail": "混合式密集课程（BIP） · 罗马，意大利 · 2027",
+          "text": "2027 年，我将到罗马第一大学（Sapienza）参加 Blended Intensive Programme（BIP）“Water pollution: holistic approach and nature-based solutions”。课程围绕水污染展开，探讨综合治理思路和基于自然的解决方案。"
         }
       },
       "ropeCourse": "我曾连续十个运营季在一家高空绳索乐园担任教练，负责游客救援，也参与园区设施的建设和维护。",
