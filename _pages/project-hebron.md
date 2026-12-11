@@ -10,6 +10,22 @@ classes: hebron-project
 
 This GeoHumanitarian Action project uses satellite imagery and aerial orthophotos to study vegetation and built-up change in Hebron Governorate, West Bank. The regional analysis covers the Hebron study area at 10 m resolution. A separate case study examines individual buildings in Khirbet al-Fakheit, Masafer Yatta.
 
+## Interactive story map
+
+Our group’s story map, *A changing landscape in Hebron*, brings together the project’s analyses and reference context. Explore the study areas on a 3D map and scroll through chapters on settlement growth, vegetation and building change, radar observations, night lights and population.
+
+<iframe
+  class="hebron-interactive-map hebron-story-map"
+  src="https://tommihab.github.io/Hebron-StoryMap/#overview"
+  title="A changing landscape in Hebron — interactive group story map"
+  width="1200"
+  height="800"
+  loading="lazy"
+  allowfullscreen>
+</iframe>
+
+[Open the story map in a full browser tab](https://tommihab.github.io/Hebron-StoryMap/#overview){:target="_blank" rel="noopener"}
+
 ## Interactive land-cover change map
 
 Explore the regional analysis in ArcGIS Experience Builder.
