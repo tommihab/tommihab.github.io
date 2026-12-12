@@ -94,3 +94,18 @@ html[data-theme="dark"] .cde-journal {
   .page__content .cde-activity { opacity: 1 !important; transform: none !important; }
   .cde-card { break-inside: avoid; background: transparent; }
 }
+
+/* Keep entries compact until activity photos and stories are added. */
+.page__content .cde-card-image--pending {
+  display: grid;
+  place-items: center;
+  min-height: 7rem;
+  padding: .8rem;
+  border: 1px dashed var(--cde-border);
+  border-radius: .65rem;
+  color: var(--cde-muted);
+  font-size: .75rem;
+}
+@media (max-width: 767px) {
+  .page__content .cde-card-image--pending { height: auto; min-height: 3rem; }
+}

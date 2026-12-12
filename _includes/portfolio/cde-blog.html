@@ -12,14 +12,20 @@
         <div class="cde-card-copy">
           <p class="cde-activity-label">{{ activity.label | escape }}</p>
           <h2 id="cde-{{ activity.id }}">{{ activity.title | escape }}</h2>
-          <p>{{ activity.text | escape }}</p>
+          {% if activity.text %}<p>{{ activity.text | escape }}</p>{% endif %}
           {% if activity.link %}
           <a class="cde-card-link" href="{{ activity.link | relative_url }}">{{ activity.linkText | escape }} <span aria-hidden="true">↗</span></a>
           {% endif %}
         </div>
+        {% if activity.image %}
         <figure class="cde-card-image">
-          <img src="{{ activity.image | relative_url }}" alt="{{ activity.alt | escape }}" loading="lazy" decoding="async" style="object-position: {{ activity.position | escape }}">
+          <img src="{{ activity.image | relative_url }}" alt="{{ activity.alt | escape }}" loading="lazy" decoding="async" style="object-position: {{ activity.position | default: 'center' | escape }}">
         </figure>
+        {% else %}
+        <div class="cde-card-image cde-card-image--pending">
+          <span>{{ blog.photoPending | escape }}</span>
+        </div>
+        {% endif %}
       </article>
     </li>
     {% endfor %}

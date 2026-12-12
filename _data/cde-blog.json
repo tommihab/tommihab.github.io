@@ -1,172 +1,412 @@
 {
   "en": {
     "eyebrow": "Life in the programme",
-    "intro": "Hikes, trips and moments beyond the classroom during the Copernicus Master in Digital Earth.",
+    "intro": "Field trips, outdoor activities and travels during the Copernicus Master in Digital Earth.",
     "entries": [
       {
-        "id": "hikes",
-        "image": "/assets/images/20260614_093422.jpg",
-        "position": "18% 50%",
-        "label": "Preview · Hikes",
-        "title": "Out into the mountains",
-        "text": "A place for hikes with fellow CDE students: the route, the views and the moments along the way. Each entry will share a few impressions and a favourite photo from the day.",
-        "alt": "Hiking above a mountain lake"
+        "id": "weitwoerther-au",
+        "label": "Field trip",
+        "title": "Conservation area Weitwörther Au"
       },
       {
-        "id": "trips",
-        "image": "/assets/images/20260920_150828.jpg",
-        "position": "28% 72%",
-        "label": "Preview · Trips",
-        "title": "Exploring somewhere new",
-        "text": "Day trips and weekends away will find their place here, from nearby lakes to a new city. A short story and a photo will capture what made each outing memorable.",
-        "alt": "Via ferrata above Alpine lakes"
+        "id": "munich-oktoberfest",
+        "label": "Travels",
+        "title": "Munich and Oktoberfest visit"
       },
       {
-        "id": "together",
-        "image": "/assets/images/Bild1.jpg",
-        "position": "35% 50%",
-        "label": "Preview · Life in CDE",
-        "title": "Time together, away from class",
-        "text": "There is more to the programme than lectures and assignments. This space is for shared activities and everyday moments with the people who make CDE special.",
-        "alt": "Cycling in the Allgäu"
+        "id": "europa-league-salzburg",
+        "label": "Football",
+        "title": "Europa League: FC Salzburg"
+      },
+      {
+        "id": "eibensee",
+        "label": "Outdoor activities",
+        "title": "Hike to Eibensee"
+      },
+      {
+        "id": "gaisberg-sunset",
+        "label": "Outdoor activities",
+        "title": "Sunset at Gaisberg"
+      },
+      {
+        "id": "dfb-pokal-munich",
+        "label": "Football",
+        "title": "DFB-Pokal football in Munich"
+      },
+      {
+        "id": "halloween",
+        "label": "CDE life",
+        "title": "Halloween party"
+      },
+      {
+        "id": "bluntautal",
+        "label": "Outdoor activities",
+        "title": "Hike through Bluntautal"
+      },
+      {
+        "id": "zwoelferhorn",
+        "label": "Outdoor activities",
+        "title": "Hike to Zwölferhorn"
+      },
+      {
+        "id": "christmas-market",
+        "label": "CDE life",
+        "title": "Christmas market"
+      },
+      {
+        "id": "thanksgiving",
+        "label": "CDE life",
+        "title": "CDE Thanksgiving buffet"
+      },
+      {
+        "id": "ice-hockey-salzburg",
+        "label": "Ice hockey",
+        "title": "Ice hockey: RB Salzburg"
+      },
+      {
+        "id": "krampus",
+        "label": "CDE life",
+        "title": "Krampus event"
+      },
+      {
+        "id": "skiing",
+        "label": "Outdoor activities",
+        "title": "Skiing"
+      },
+      {
+        "id": "champions-league-munich",
+        "label": "Football",
+        "title": "Champions League in Munich: Bayern–Prague"
       }
     ],
-    "draftNote": "Layout preview: these example cards use photos from my personal collection. Stories from our CDE activities will follow."
+    "photoPending": "Photos to follow"
   },
   "de": {
     "eyebrow": "Einblicke ins Studium",
-    "intro": "Wanderungen, Ausflüge und Erlebnisse abseits des Hörsaals im Copernicus Master in Digital Earth.",
+    "intro": "Exkursionen, Outdoor-Aktivitäten und Reisen während des Copernicus Master in Digital Earth.",
     "entries": [
       {
-        "id": "hikes",
-        "image": "/assets/images/20260614_093422.jpg",
-        "position": "18% 50%",
-        "label": "Vorschau · Wanderungen",
-        "title": "Raus in die Berge",
-        "text": "Hier ist Platz für Wanderungen mit anderen CDE-Studierenden: für die Route, die Aussicht und die Erlebnisse unterwegs. Ein paar Eindrücke und ein Lieblingsfoto halten den Tag fest.",
-        "alt": "Wandern oberhalb eines Bergsees"
+        "id": "weitwoerther-au",
+        "label": "Exkursion",
+        "title": "Naturschutzgebiet Weitwörther Au"
       },
       {
-        "id": "trips",
-        "image": "/assets/images/20260920_150828.jpg",
-        "position": "28% 72%",
-        "label": "Vorschau · Ausflüge",
-        "title": "Neues entdecken",
-        "text": "Ob ein Tag am See oder ein Wochenende in einer anderen Stadt: Hier möchte ich von unseren Ausflügen erzählen. Ein kurzer Text und ein Foto erinnern daran, was den Tag besonders gemacht hat.",
-        "alt": "Klettersteig oberhalb von Alpenseen"
+        "id": "munich-oktoberfest",
+        "label": "Reisen",
+        "title": "München und Oktoberfest"
       },
       {
-        "id": "together",
-        "image": "/assets/images/Bild1.jpg",
-        "position": "35% 50%",
-        "label": "Vorschau · Leben im CDE",
-        "title": "Gemeinsame Zeit neben dem Studium",
-        "text": "Zum Studium gehören nicht nur Vorlesungen und Abgaben. Hier geht es um gemeinsame Unternehmungen und kleine Alltagsmomente mit den Menschen, die CDE ausmachen.",
-        "alt": "Radfahren im Allgäu"
+        "id": "europa-league-salzburg",
+        "label": "Fußball",
+        "title": "Europa League: FC Salzburg"
+      },
+      {
+        "id": "eibensee",
+        "label": "Outdoor-Aktivitäten",
+        "title": "Wanderung zum Eibensee"
+      },
+      {
+        "id": "gaisberg-sunset",
+        "label": "Outdoor-Aktivitäten",
+        "title": "Sonnenuntergang am Gaisberg"
+      },
+      {
+        "id": "dfb-pokal-munich",
+        "label": "Fußball",
+        "title": "DFB-Pokal in München"
+      },
+      {
+        "id": "halloween",
+        "label": "CDE-Leben",
+        "title": "Halloween-Party"
+      },
+      {
+        "id": "bluntautal",
+        "label": "Outdoor-Aktivitäten",
+        "title": "Wanderung durchs Bluntautal"
+      },
+      {
+        "id": "zwoelferhorn",
+        "label": "Outdoor-Aktivitäten",
+        "title": "Wanderung aufs Zwölferhorn"
+      },
+      {
+        "id": "christmas-market",
+        "label": "CDE-Leben",
+        "title": "Weihnachtsmarkt"
+      },
+      {
+        "id": "thanksgiving",
+        "label": "CDE-Leben",
+        "title": "CDE-Thanksgiving-Buffet"
+      },
+      {
+        "id": "ice-hockey-salzburg",
+        "label": "Eishockey",
+        "title": "Eishockey: RB Salzburg"
+      },
+      {
+        "id": "krampus",
+        "label": "CDE-Leben",
+        "title": "Krampusveranstaltung"
+      },
+      {
+        "id": "skiing",
+        "label": "Outdoor-Aktivitäten",
+        "title": "Skifahren"
+      },
+      {
+        "id": "champions-league-munich",
+        "label": "Fußball",
+        "title": "Champions League in München: Bayern–Prag"
       }
     ],
-    "draftNote": "Layout-Vorschau: Die Beispielkarten zeigen Fotos aus meiner privaten Sammlung. Berichte über unsere CDE-Aktivitäten folgen."
+    "photoPending": "Fotos folgen"
   },
   "it": {
     "eyebrow": "La vita nel programma",
-    "intro": "Escursioni, gite e momenti fuori dall’aula durante il Copernicus Master in Digital Earth.",
+    "intro": "Uscite didattiche, attività all’aperto e viaggi durante il Copernicus Master in Digital Earth.",
     "entries": [
       {
-        "id": "hikes",
-        "image": "/assets/images/20260614_093422.jpg",
-        "position": "18% 50%",
-        "label": "Anteprima · Escursioni",
-        "title": "In cammino tra le montagne",
-        "text": "Qui troveranno spazio le escursioni con gli altri studenti CDE: il percorso, i panorami e i momenti vissuti insieme. Bastano qualche impressione e una foto preferita per ricordare la giornata.",
-        "alt": "Escursione sopra un lago di montagna"
+        "id": "weitwoerther-au",
+        "label": "Uscita didattica",
+        "title": "Riserva naturale Weitwörther Au"
       },
       {
-        "id": "trips",
-        "image": "/assets/images/20260920_150828.jpg",
-        "position": "28% 72%",
-        "label": "Anteprima · Gite",
-        "title": "Alla scoperta di posti nuovi",
-        "text": "Una giornata al lago o un fine settimana in una città nuova: qui racconterò le nostre gite. Un breve testo e una foto conserveranno ciò che le ha rese speciali.",
-        "alt": "Via ferrata sopra laghi alpini"
+        "id": "munich-oktoberfest",
+        "label": "Viaggi",
+        "title": "Visita a Monaco e all’Oktoberfest"
       },
       {
-        "id": "together",
-        "image": "/assets/images/Bild1.jpg",
-        "position": "35% 50%",
-        "label": "Anteprima · Vita nel CDE",
-        "title": "Insieme, anche fuori dall’aula",
-        "text": "Il programma non è fatto soltanto di lezioni e consegne. Questo spazio sarà dedicato alle attività condivise e ai piccoli momenti quotidiani con le persone che rendono speciale il CDE.",
-        "alt": "In bicicletta nell’Allgäu"
+        "id": "europa-league-salzburg",
+        "label": "Calcio",
+        "title": "Europa League: FC Salzburg"
+      },
+      {
+        "id": "eibensee",
+        "label": "Attività all’aperto",
+        "title": "Escursione al lago Eibensee"
+      },
+      {
+        "id": "gaisberg-sunset",
+        "label": "Attività all’aperto",
+        "title": "Tramonto sul Gaisberg"
+      },
+      {
+        "id": "dfb-pokal-munich",
+        "label": "Calcio",
+        "title": "DFB-Pokal a Monaco"
+      },
+      {
+        "id": "halloween",
+        "label": "Vita nel CDE",
+        "title": "Festa di Halloween"
+      },
+      {
+        "id": "bluntautal",
+        "label": "Attività all’aperto",
+        "title": "Escursione nella valle Bluntautal"
+      },
+      {
+        "id": "zwoelferhorn",
+        "label": "Attività all’aperto",
+        "title": "Escursione sullo Zwölferhorn"
+      },
+      {
+        "id": "christmas-market",
+        "label": "Vita nel CDE",
+        "title": "Mercatino di Natale"
+      },
+      {
+        "id": "thanksgiving",
+        "label": "Vita nel CDE",
+        "title": "Buffet del Ringraziamento CDE"
+      },
+      {
+        "id": "ice-hockey-salzburg",
+        "label": "Hockey su ghiaccio",
+        "title": "Hockey su ghiaccio: RB Salzburg"
+      },
+      {
+        "id": "krampus",
+        "label": "Vita nel CDE",
+        "title": "Evento dei Krampus"
+      },
+      {
+        "id": "skiing",
+        "label": "Attività all’aperto",
+        "title": "Sci"
+      },
+      {
+        "id": "champions-league-munich",
+        "label": "Calcio",
+        "title": "Champions League a Monaco: Bayern–Praga"
       }
     ],
-    "draftNote": "Anteprima del layout: queste schede di esempio usano foto della mia raccolta personale. Seguiranno i racconti delle nostre attività CDE."
+    "photoPending": "Foto in arrivo"
   },
   "cs": {
     "eyebrow": "Ze života v programu",
-    "intro": "Výlety, túry a zážitky mimo učebnu během studia Copernicus Master in Digital Earth.",
+    "intro": "Exkurze, venkovní aktivity a cestování během studia Copernicus Master in Digital Earth.",
     "entries": [
       {
-        "id": "hikes",
-        "image": "/assets/images/20260614_093422.jpg",
-        "position": "18% 50%",
-        "label": "Ukázka · Túry",
-        "title": "Vzhůru do hor",
-        "text": "Tady budou příběhy z túr se spolužáky z CDE: kudy jsme šli, co jsme viděli a co jsme cestou zažili. Každý příspěvek přinese pár dojmů a oblíbenou fotku z výletu.",
-        "alt": "Túra nad horským jezerem"
+        "id": "weitwoerther-au",
+        "label": "Exkurze",
+        "title": "Přírodní rezervace Weitwörther Au"
       },
       {
-        "id": "trips",
-        "image": "/assets/images/20260920_150828.jpg",
-        "position": "28% 72%",
-        "label": "Ukázka · Výlety",
-        "title": "Objevování nových míst",
-        "text": "Den u jezera nebo víkend v novém městě: tady najdou místo naše společné výlety. Krátký příběh a fotografie připomenou, čím byl každý z nich zajímavý.",
-        "alt": "Via ferrata nad alpskými jezery"
+        "id": "munich-oktoberfest",
+        "label": "Cestování",
+        "title": "Návštěva Mnichova a Oktoberfestu"
       },
       {
-        "id": "together",
-        "image": "/assets/images/Bild1.jpg",
-        "position": "35% 50%",
-        "label": "Ukázka · Život v CDE",
-        "title": "Společně i mimo výuku",
-        "text": "Studium nejsou jen přednášky a odevzdávání úkolů. Tento prostor bude patřit společným aktivitám a drobným každodenním zážitkům s lidmi, kteří dělají CDE výjimečným.",
-        "alt": "Na kole v Allgäu"
+        "id": "europa-league-salzburg",
+        "label": "Fotbal",
+        "title": "Evropská liga: FC Salzburg"
+      },
+      {
+        "id": "eibensee",
+        "label": "Venkovní aktivity",
+        "title": "Túra k jezeru Eibensee"
+      },
+      {
+        "id": "gaisberg-sunset",
+        "label": "Venkovní aktivity",
+        "title": "Západ slunce na Gaisbergu"
+      },
+      {
+        "id": "dfb-pokal-munich",
+        "label": "Fotbal",
+        "title": "DFB-Pokal v Mnichově"
+      },
+      {
+        "id": "halloween",
+        "label": "Život v CDE",
+        "title": "Halloweenská párty"
+      },
+      {
+        "id": "bluntautal",
+        "label": "Venkovní aktivity",
+        "title": "Túra údolím Bluntautal"
+      },
+      {
+        "id": "zwoelferhorn",
+        "label": "Venkovní aktivity",
+        "title": "Výšlap na Zwölferhorn"
+      },
+      {
+        "id": "christmas-market",
+        "label": "Život v CDE",
+        "title": "Vánoční trhy"
+      },
+      {
+        "id": "thanksgiving",
+        "label": "Život v CDE",
+        "title": "CDE: společné pohoštění na Den díkůvzdání"
+      },
+      {
+        "id": "ice-hockey-salzburg",
+        "label": "Lední hokej",
+        "title": "Lední hokej: RB Salzburg"
+      },
+      {
+        "id": "krampus",
+        "label": "Život v CDE",
+        "title": "Krampusové"
+      },
+      {
+        "id": "skiing",
+        "label": "Venkovní aktivity",
+        "title": "Lyžování"
+      },
+      {
+        "id": "champions-league-munich",
+        "label": "Fotbal",
+        "title": "Liga mistrů v Mnichově: Bayern–Praha"
       }
     ],
-    "draftNote": "Ukázka vzhledu: tyto vzorové příspěvky používají fotografie z mé osobní sbírky. Zážitky z našich aktivit CDE přibudou později."
+    "photoPending": "Fotografie doplním později"
   },
   "zh-CN": {
     "eyebrow": "项目生活记录",
-    "intro": "记录 Copernicus Master in Digital Earth 学习期间的徒步、旅行，以及课堂之外的点滴。",
+    "intro": "记录 Copernicus Master in Digital Earth 学习期间的实地考察、户外活动和旅行。",
     "entries": [
       {
-        "id": "hikes",
-        "image": "/assets/images/20260614_093422.jpg",
-        "position": "18% 50%",
-        "label": "预览 · 徒步",
-        "title": "走进山野",
-        "text": "这里将记录与 CDE 同学一起徒步的经历：走过的路线、看到的风景，以及路上的趣事。每篇用几句话和一张喜欢的照片，留住当天的印象。",
-        "alt": "在山间湖泊上方徒步"
+        "id": "weitwoerther-au",
+        "label": "实地考察",
+        "title": "Weitwörther Au 自然保护区"
       },
       {
-        "id": "trips",
-        "image": "/assets/images/20260920_150828.jpg",
-        "position": "28% 72%",
-        "label": "预览 · 旅行",
-        "title": "探索新的地方",
-        "text": "无论是去湖边度过一天，还是到一座新城市过周末，我们的出游都可以记录在这里。一段短文配上一张照片，记下每次旅途中特别的瞬间。",
-        "alt": "在阿尔卑斯山湖泊上方攀登铁索道"
+        "id": "munich-oktoberfest",
+        "label": "旅行",
+        "title": "慕尼黑与啤酒节之行"
       },
       {
-        "id": "together",
-        "image": "/assets/images/Bild1.jpg",
-        "position": "35% 50%",
-        "label": "预览 · CDE 生活",
-        "title": "课余时光，一起度过",
-        "text": "学习生活不只有上课和交作业。这里将分享与 CDE 同学一起参加的活动，以及日常相处中值得记住的小事。",
-        "alt": "在阿尔高骑行"
+        "id": "europa-league-salzburg",
+        "label": "足球",
+        "title": "欧联杯：FC Salzburg"
+      },
+      {
+        "id": "eibensee",
+        "label": "户外活动",
+        "title": "徒步前往 Eibensee 湖"
+      },
+      {
+        "id": "gaisberg-sunset",
+        "label": "户外活动",
+        "title": "Gaisberg 山上的日落"
+      },
+      {
+        "id": "dfb-pokal-munich",
+        "label": "足球",
+        "title": "慕尼黑德国杯足球赛"
+      },
+      {
+        "id": "halloween",
+        "label": "CDE 生活",
+        "title": "万圣节派对"
+      },
+      {
+        "id": "bluntautal",
+        "label": "户外活动",
+        "title": "徒步穿越 Bluntautal 山谷"
+      },
+      {
+        "id": "zwoelferhorn",
+        "label": "户外活动",
+        "title": "徒步登上 Zwölferhorn 山"
+      },
+      {
+        "id": "christmas-market",
+        "label": "CDE 生活",
+        "title": "圣诞集市"
+      },
+      {
+        "id": "thanksgiving",
+        "label": "CDE 生活",
+        "title": "CDE 感恩节自助餐"
+      },
+      {
+        "id": "ice-hockey-salzburg",
+        "label": "冰球",
+        "title": "冰球：RB Salzburg"
+      },
+      {
+        "id": "krampus",
+        "label": "CDE 生活",
+        "title": "Krampus 活动"
+      },
+      {
+        "id": "skiing",
+        "label": "户外活动",
+        "title": "滑雪"
+      },
+      {
+        "id": "champions-league-munich",
+        "label": "足球",
+        "title": "慕尼黑欧冠之行：拜仁对阵布拉格球队"
       }
     ],
-    "draftNote": "版式预览：以下示例使用了我的个人照片，之后会补充我们参加 CDE 活动的真实故事。"
+    "photoPending": "照片待补充"
   }
 }
