@@ -29,7 +29,8 @@
     "themeLight": "Switch to light mode",
     "menuOpen": "Open menu",
     "menuClose": "Close menu",
-    "occupationalProfile": "Occupational profile"
+    "occupationalProfile": "Occupational profile",
+    "cde-blog": "CDE Blog"
   },
   "de": {
     "home": "Startseite",
@@ -61,7 +62,8 @@
     "themeLight": "Helles Design einschalten",
     "menuOpen": "Menü öffnen",
     "menuClose": "Menü schließen",
-    "occupationalProfile": "Berufliches Profil"
+    "occupationalProfile": "Berufliches Profil",
+    "cde-blog": "CDE Blog"
   },
   "zh-CN": {
     "home": "首页",
@@ -93,7 +95,8 @@
     "themeLight": "切换到浅色模式",
     "menuOpen": "打开菜单",
     "menuClose": "关闭菜单",
-    "occupationalProfile": "专业能力概况"
+    "occupationalProfile": "专业能力概况",
+    "cde-blog": "CDE Blog"
   },
   "it": {
     "home": "Home",
@@ -125,7 +128,8 @@
     "themeLight": "Attiva il tema chiaro",
     "menuOpen": "Apri menu",
     "menuClose": "Chiudi menu",
-    "occupationalProfile": "Profilo professionale"
+    "occupationalProfile": "Profilo professionale",
+    "cde-blog": "CDE Blog"
   },
   "cs": {
     "home": "Úvod",
@@ -157,6 +161,7 @@
     "themeLight": "Zapnout světlý vzhled",
     "menuOpen": "Otevřít nabídku",
     "menuClose": "Zavřít nabídku",
-    "occupationalProfile": "Profesní profil"
+    "occupationalProfile": "Profesní profil",
+    "cde-blog": "CDE Blog"
   }
 }

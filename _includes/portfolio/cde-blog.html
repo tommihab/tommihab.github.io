@@ -1,0 +1,26 @@
+{% assign blog = site.data.cde-blog[page.locale] | default: site.data.cde-blog.en %}
+<div class="cde-journal">
+  <div class="cde-journal-intro">
+    <p class="cde-eyebrow">{{ blog.eyebrow | escape }}</p>
+    <p>{{ blog.intro | escape }}</p>
+  </div>
+  <ol class="cde-activity-list">
+    {% for activity in blog.entries %}
+    <li class="cde-activity">
+      <article class="cde-card" aria-labelledby="cde-{{ activity.id }}">
+        <div class="cde-card-copy">
+          <p class="cde-activity-label">{{ activity.label | escape }}</p>
+          <h2 id="cde-{{ activity.id }}">{{ activity.title | escape }}</h2>
+          <p>{{ activity.text | escape }}</p>
+          {% if activity.link %}
+          <a class="cde-card-link" href="{{ activity.link | relative_url }}">{{ activity.linkText | escape }} <span aria-hidden="true">↗</span></a>
+          {% endif %}
+        </div>
+        <figure class="cde-card-image">
+          <img src="{{ activity.image | relative_url }}" alt="{{ activity.alt | escape }}" loading="lazy" decoding="async" style="object-position: {{ activity.position | escape }}">
+        </figure>
+      </article>
+    </li>
+    {% endfor %}
+  </ol>
+</div>

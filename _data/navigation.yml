@@ -10,5 +10,8 @@ main:
     url: /projects/
   - key: about
     url: /about/
+  - title: CDE Blog
+    key: cde-blog
+    url: /cde-blog/
   - key: contact
     url: /contact/

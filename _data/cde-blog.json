@@ -1,0 +1,187 @@
+{
+  "en": {
+    "eyebrow": "Life in the programme",
+    "intro": "A journal of activities, group projects and experiences from the Copernicus Master in Digital Earth. Scroll down to follow the story.",
+    "entries": [
+      {
+        "id": "salzburg",
+        "image": "/assets/images/cde_titelbild.jpg",
+        "position": "center",
+        "label": "Salzburg · October 2026",
+        "title": "A new chapter in Digital Earth",
+        "text": "In October 2026, I began the Copernicus Master in Digital Earth in Salzburg. This journal follows the projects, shared experiences and activities that shape my time in the programme.",
+        "alt": "Copernicus Master in Digital Earth programme image"
+      },
+      {
+        "id": "hebron",
+        "image": "/assets/images/Full_tile_Building_change_detection_21_23.png",
+        "position": "center",
+        "label": "GeoHumanitarian Action · Group project",
+        "title": "Studying a changing landscape in Hebron",
+        "text": "For our Hebron group project, we brought together different Earth observation approaches to examine landscape change. My contribution included comparing orthophotos from 2021 to 2023 to identify building gains and losses in Khirbet al-Fakheit.",
+        "alt": "Orthophoto showing building gains and losses in Khirbet al-Fakheit",
+        "link": "/projects/hebron/",
+        "linkText": "Explore the project"
+      },
+      {
+        "id": "story-map",
+        "image": "/assets/images/Zoom_image_Building_change_detection_21_23.png",
+        "position": "center",
+        "label": "Geovisualisation · Sharing our work",
+        "title": "From analysis to an interactive story",
+        "text": "Our story map brings the Hebron analyses together in a scrollable narrative with maps and graphics. Readers can move between study areas and explore how the different datasets describe changes in the landscape.",
+        "alt": "Detailed comparison of buildings in Khirbet al-Fakheit between 2021 and 2023",
+        "link": "https://tommihab.github.io/Hebron-StoryMap/#overview",
+        "linkText": "Open the story map"
+      }
+    ]
+  },
+  "de": {
+    "eyebrow": "Einblicke ins Studium",
+    "intro": "Hier sammle ich Aktivitäten, Gruppenprojekte und Erlebnisse aus dem Copernicus Master in Digital Earth. Scrolle nach unten und begleite mich durch das Studium.",
+    "entries": [
+      {
+        "id": "salzburg",
+        "image": "/assets/images/cde_titelbild.jpg",
+        "position": "center",
+        "label": "Salzburg · Oktober 2026",
+        "title": "Ein neues Kapitel in Salzburg",
+        "text": "Im Oktober 2026 habe ich den Copernicus Master in Digital Earth in Salzburg begonnen. In diesem Blog halte ich fest, welche Projekte, gemeinsamen Erlebnisse und Aktivitäten mein Studium prägen.",
+        "alt": "Titelbild des Copernicus Master in Digital Earth"
+      },
+      {
+        "id": "hebron",
+        "image": "/assets/images/Full_tile_Building_change_detection_21_23.png",
+        "position": "center",
+        "label": "GeoHumanitarian Action · Gruppenprojekt",
+        "title": "Landschaft im Wandel: Hebron",
+        "text": "In unserem Gruppenprojekt zu Hebron haben wir verschiedene Ansätze der Erdbeobachtung kombiniert, um Veränderungen der Landschaft zu untersuchen. Mein Beitrag umfasste den Vergleich von Orthophotos aus den Jahren 2021 bis 2023, mit denen ich neue und verschwundene Gebäudeflächen in Khirbet al-Fakheit erfasst habe.",
+        "alt": "Orthophoto mit neu hinzugekommenen und verschwundenen Gebäudeflächen in Khirbet al-Fakheit",
+        "link": "/projects/hebron/",
+        "linkText": "Zum Projekt"
+      },
+      {
+        "id": "story-map",
+        "image": "/assets/images/Zoom_image_Building_change_detection_21_23.png",
+        "position": "center",
+        "label": "Geovisualisierung · Ergebnisse vermitteln",
+        "title": "Von der Analyse zur interaktiven Geschichte",
+        "text": "Unsere Story Map verbindet die Analysen zu Hebron mit Karten und Grafiken zu einer Geschichte, durch die man scrollen kann. Dabei lassen sich die Untersuchungsgebiete erkunden und die Veränderungen aus der Perspektive verschiedener Datensätze betrachten.",
+        "alt": "Detailvergleich der Gebäude in Khirbet al-Fakheit zwischen 2021 und 2023",
+        "link": "https://tommihab.github.io/Hebron-StoryMap/#overview",
+        "linkText": "Story Map öffnen"
+      }
+    ]
+  },
+  "it": {
+    "eyebrow": "La vita nel programma",
+    "intro": "Attività, progetti di gruppo ed esperienze del Copernicus Master in Digital Earth. Scorri la pagina per seguire il mio percorso.",
+    "entries": [
+      {
+        "id": "salzburg",
+        "image": "/assets/images/cde_titelbild.jpg",
+        "position": "center",
+        "label": "Salisburgo · Ottobre 2026",
+        "title": "Un nuovo capitolo a Salisburgo",
+        "text": "Nell’ottobre 2026 ho iniziato il Copernicus Master in Digital Earth a Salisburgo. In questo blog raccolgo i progetti, le attività e le esperienze condivise che accompagnano il mio percorso.",
+        "alt": "Immagine del Copernicus Master in Digital Earth"
+      },
+      {
+        "id": "hebron",
+        "image": "/assets/images/Full_tile_Building_change_detection_21_23.png",
+        "position": "center",
+        "label": "GeoHumanitarian Action · Progetto di gruppo",
+        "title": "Il paesaggio di Hebron che cambia",
+        "text": "Nel progetto di gruppo su Hebron abbiamo combinato diversi metodi di osservazione della Terra per studiare le trasformazioni del paesaggio. Il mio contributo ha incluso il confronto di ortofoto dal 2021 al 2023 per individuare le superfici edificate comparse e scomparse a Khirbet al-Fakheit.",
+        "alt": "Ortofoto con le variazioni delle superfici edificate a Khirbet al-Fakheit",
+        "link": "/projects/hebron/",
+        "linkText": "Scopri il progetto"
+      },
+      {
+        "id": "story-map",
+        "image": "/assets/images/Zoom_image_Building_change_detection_21_23.png",
+        "position": "center",
+        "label": "Geovisualizzazione · Condividere i risultati",
+        "title": "Dall’analisi a una storia interattiva",
+        "text": "La nostra story map riunisce le analisi su Hebron in un racconto da esplorare scorrendo tra mappe e immagini. Permette di passare da un’area di studio all’altra e osservare come i diversi dati descrivono i cambiamenti del paesaggio.",
+        "alt": "Confronto dettagliato degli edifici di Khirbet al-Fakheit tra il 2021 e il 2023",
+        "link": "https://tommihab.github.io/Hebron-StoryMap/#overview",
+        "linkText": "Apri la story map"
+      }
+    ]
+  },
+  "cs": {
+    "eyebrow": "Ze života v programu",
+    "intro": "Aktivity, skupinové projekty a zážitky z programu Copernicus Master in Digital Earth. Posuň se níž a sleduj můj příběh.",
+    "entries": [
+      {
+        "id": "salzburg",
+        "image": "/assets/images/cde_titelbild.jpg",
+        "position": "center",
+        "label": "Salcburk · Říjen 2026",
+        "title": "Nová kapitola v Salcburku",
+        "text": "V říjnu 2026 jsem v Salcburku začal studovat Copernicus Master in Digital Earth. Na tomto blogu zachycuji projekty, společné zážitky a aktivity, které provázejí mé studium.",
+        "alt": "Úvodní obrázek programu Copernicus Master in Digital Earth"
+      },
+      {
+        "id": "hebron",
+        "image": "/assets/images/Full_tile_Building_change_detection_21_23.png",
+        "position": "center",
+        "label": "GeoHumanitarian Action · Skupinový projekt",
+        "title": "Proměny krajiny v Hebronu",
+        "text": "Ve skupinovém projektu zaměřeném na Hebron jsme propojili různé přístupy pozorování Země, abychom prozkoumali změny krajiny. Můj příspěvek zahrnoval porovnání ortofot z let 2021 až 2023 a určení přírůstků a úbytků ploch budov v Khirbet al-Fakheit.",
+        "alt": "Ortofoto s přírůstky a úbytky ploch budov v Khirbet al-Fakheit",
+        "link": "/projects/hebron/",
+        "linkText": "Prohlédnout projekt"
+      },
+      {
+        "id": "story-map",
+        "image": "/assets/images/Zoom_image_Building_change_detection_21_23.png",
+        "position": "center",
+        "label": "Geovizualizace · Sdílení výsledků",
+        "title": "Od analýzy k interaktivnímu příběhu",
+        "text": "Naše příběhová mapa propojuje analýzy Hebronu do vyprávění s mapami a obrázky. Při procházení lze přecházet mezi studovanými oblastmi a sledovat, jak různé datové sady zachycují proměny krajiny.",
+        "alt": "Podrobné srovnání budov v Khirbet al-Fakheit mezi lety 2021 a 2023",
+        "link": "https://tommihab.github.io/Hebron-StoryMap/#overview",
+        "linkText": "Otevřít příběhovou mapu"
+      }
+    ]
+  },
+  "zh-CN": {
+    "eyebrow": "项目生活记录",
+    "intro": "这里记录我在 Copernicus Master in Digital Earth 硕士项目中的活动、小组项目与经历。向下滚动，一起看看这段学习旅程。",
+    "entries": [
+      {
+        "id": "salzburg",
+        "image": "/assets/images/cde_titelbild.jpg",
+        "position": "center",
+        "label": "萨尔茨堡 · 2026年10月",
+        "title": "在萨尔茨堡开启新篇章",
+        "text": "2026年10月，我在萨尔茨堡开始了 Copernicus Master in Digital Earth 的学习。这个博客将记录学习期间的项目、活动，以及与同学们共同经历的点滴。",
+        "alt": "Copernicus Master in Digital Earth 项目图片"
+      },
+      {
+        "id": "hebron",
+        "image": "/assets/images/Full_tile_Building_change_detection_21_23.png",
+        "position": "center",
+        "label": "GeoHumanitarian Action · 小组项目",
+        "title": "研究希伯伦的景观变化",
+        "text": "在希伯伦小组项目中，我们结合多种地球观测方法研究景观变化。我参与的工作包括比较2021至2023年的正射影像，识别 Khirbet al-Fakheit 建筑面积的增加和减少。",
+        "alt": "显示 Khirbet al-Fakheit 建筑面积增减的正射影像",
+        "link": "/projects/hebron/",
+        "linkText": "查看项目"
+      },
+      {
+        "id": "story-map",
+        "image": "/assets/images/Zoom_image_Building_change_detection_21_23.png",
+        "position": "center",
+        "label": "地理可视化 · 分享成果",
+        "title": "从数据分析到交互式故事",
+        "text": "我们制作的故事地图将希伯伦的各项分析串联起来，读者可以一边滚动一边浏览地图和图像。通过切换研究区域，还能了解不同数据如何呈现景观的变化。",
+        "alt": "Khirbet al-Fakheit 2021至2023年建筑变化的详细对比",
+        "link": "https://tommihab.github.io/Hebron-StoryMap/#overview",
+        "linkText": "打开故事地图"
+      }
+    ]
+  }
+}
