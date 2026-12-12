@@ -3,6 +3,7 @@
   <div class="cde-journal-intro">
     <p class="cde-eyebrow">{{ blog.eyebrow | escape }}</p>
     <p>{{ blog.intro | escape }}</p>
+    {% if blog.draftNote %}<p class="cde-draft-note">{{ blog.draftNote | escape }}</p>{% endif %}
   </div>
   <ol class="cde-activity-list">
     {% for activity in blog.entries %}

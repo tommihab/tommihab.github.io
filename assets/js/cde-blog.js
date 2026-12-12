@@ -16,16 +16,16 @@
           observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.08, rootMargin: "0px 0px -24px 0px" });
-    cards.forEach(card => {
-      // Keep initially visible entries readable immediately; animate later entries.
-      if (card.getBoundingClientRect().top >= window.innerHeight) {
-        card.classList.add("cde-awaiting");
-        observer.observe(card);
-      }
-    });
+    }, { threshold: 0.12, rootMargin: "0px 0px -24px 0px" });
+    cards.forEach(card => card.classList.add("cde-awaiting"));
+    // Paint the offset state before observing, including the first visible card.
+    window.requestAnimationFrame(() => window.requestAnimationFrame(() => {
+      if (preference.matches) { revealAll(); return; }
+      cards.forEach(card => observer.observe(card));
+    }));
     preference.addEventListener("change", revealAll);
     window.addEventListener("beforeprint", revealAll);
+    window.addEventListener("pagehide", revealAll);
   } catch (_) {
     revealAll();
   }
