@@ -32,7 +32,7 @@
 }
 .cde-card {
   display: grid;
-  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
   align-items: stretch;
   overflow: hidden;
   border: 1px solid var(--cde-border);
@@ -44,7 +44,7 @@
   margin: .4rem 0 .65rem;
   padding: 0;
   border: 0;
-  font-size: clamp(1.2rem, 1.8vw, 1.5rem);
+  font-size: clamp(1.05rem, 1.5vw, 1.25rem);
   line-height: 1.25;
 }
 .page__content .cde-card p { margin: 0; line-height: 1.6; }
@@ -53,7 +53,7 @@
   display: block;
   position: relative;
   min-width: 0;
-  min-height: 12rem;
+  min-height: 10rem;
   margin: .55rem;
 }
 .cde-card-image img {
@@ -82,7 +82,7 @@ html[data-theme="dark"] .cde-journal {
   .cde-card-copy { padding: 1rem 1.1rem; }
   .cde-activity:nth-child(n) .cde-card-copy { order: 1; }
   .cde-activity:nth-child(n) .cde-card-image { order: 2; }
-  .page__content .cde-card-image { min-height: 0; height: 10.5rem; }
+  .page__content .cde-card-image { min-height: 0; height: 8.5rem; }
   .page__content .cde-activity-list { gap: 1.3rem; }
   .page__content .cde-activity.cde-awaiting { transform: translateX(-2rem); }
   .page__content .cde-activity:nth-child(even).cde-awaiting { transform: translateX(2rem); }
@@ -99,7 +99,7 @@ html[data-theme="dark"] .cde-journal {
 .page__content .cde-card-image--pending {
   display: grid;
   place-items: center;
-  min-height: 7rem;
+  min-height: 6rem;
   padding: .8rem;
   border: 1px dashed var(--cde-border);
   border-radius: .65rem;

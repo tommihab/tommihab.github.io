@@ -4,6 +4,11 @@
     "intro": "Field trips, outdoor activities and travels during the Copernicus Master in Digital Earth.",
     "entries": [
       {
+        "id": "arriving-salzburg",
+        "label": "CDE life",
+        "title": "Arriving in Salzburg"
+      },
+      {
         "id": "weitwoerther-au",
         "label": "Field trip",
         "title": "Conservation area Weitwörther Au"
@@ -15,7 +20,7 @@
       },
       {
         "id": "europa-league-salzburg",
-        "label": "Football",
+        "label": "Events",
         "title": "Europa League: FC Salzburg"
       },
       {
@@ -30,7 +35,7 @@
       },
       {
         "id": "dfb-pokal-munich",
-        "label": "Football",
+        "label": "Events",
         "title": "DFB-Pokal football in Munich"
       },
       {
@@ -60,7 +65,7 @@
       },
       {
         "id": "ice-hockey-salzburg",
-        "label": "Ice hockey",
+        "label": "Events",
         "title": "Ice hockey: RB Salzburg"
       },
       {
@@ -75,7 +80,7 @@
       },
       {
         "id": "champions-league-munich",
-        "label": "Football",
+        "label": "Events",
         "title": "Champions League in Munich: Bayern–Prague"
       }
     ],
@@ -85,6 +90,11 @@
     "eyebrow": "Einblicke ins Studium",
     "intro": "Exkursionen, Outdoor-Aktivitäten und Reisen während des Copernicus Master in Digital Earth.",
     "entries": [
+      {
+        "id": "arriving-salzburg",
+        "label": "CDE-Leben",
+        "title": "Ankommen in Salzburg"
+      },
       {
         "id": "weitwoerther-au",
         "label": "Exkursion",
@@ -97,7 +107,7 @@
       },
       {
         "id": "europa-league-salzburg",
-        "label": "Fußball",
+        "label": "Veranstaltungen",
         "title": "Europa League: FC Salzburg"
       },
       {
@@ -112,7 +122,7 @@
       },
       {
         "id": "dfb-pokal-munich",
-        "label": "Fußball",
+        "label": "Veranstaltungen",
         "title": "DFB-Pokal in München"
       },
       {
@@ -142,7 +152,7 @@
       },
       {
         "id": "ice-hockey-salzburg",
-        "label": "Eishockey",
+        "label": "Veranstaltungen",
         "title": "Eishockey: RB Salzburg"
       },
       {
@@ -157,7 +167,7 @@
       },
       {
         "id": "champions-league-munich",
-        "label": "Fußball",
+        "label": "Veranstaltungen",
         "title": "Champions League in München: Bayern–Prag"
       }
     ],
@@ -167,6 +177,11 @@
     "eyebrow": "La vita nel programma",
     "intro": "Uscite didattiche, attività all’aperto e viaggi durante il Copernicus Master in Digital Earth.",
     "entries": [
+      {
+        "id": "arriving-salzburg",
+        "label": "Vita nel CDE",
+        "title": "L’arrivo a Salisburgo"
+      },
       {
         "id": "weitwoerther-au",
         "label": "Uscita didattica",
@@ -179,7 +194,7 @@
       },
       {
         "id": "europa-league-salzburg",
-        "label": "Calcio",
+        "label": "Eventi",
         "title": "Europa League: FC Salzburg"
       },
       {
@@ -194,7 +209,7 @@
       },
       {
         "id": "dfb-pokal-munich",
-        "label": "Calcio",
+        "label": "Eventi",
         "title": "DFB-Pokal a Monaco"
       },
       {
@@ -224,7 +239,7 @@
       },
       {
         "id": "ice-hockey-salzburg",
-        "label": "Hockey su ghiaccio",
+        "label": "Eventi",
         "title": "Hockey su ghiaccio: RB Salzburg"
       },
       {
@@ -239,7 +254,7 @@
       },
       {
         "id": "champions-league-munich",
-        "label": "Calcio",
+        "label": "Eventi",
         "title": "Champions League a Monaco: Bayern–Praga"
       }
     ],
@@ -249,6 +264,11 @@
     "eyebrow": "Ze života v programu",
     "intro": "Exkurze, venkovní aktivity a cestování během studia Copernicus Master in Digital Earth.",
     "entries": [
+      {
+        "id": "arriving-salzburg",
+        "label": "Život v CDE",
+        "title": "Příjezd do Salcburku"
+      },
       {
         "id": "weitwoerther-au",
         "label": "Exkurze",
@@ -261,7 +281,7 @@
       },
       {
         "id": "europa-league-salzburg",
-        "label": "Fotbal",
+        "label": "Akce",
         "title": "Evropská liga: FC Salzburg"
       },
       {
@@ -276,7 +296,7 @@
       },
       {
         "id": "dfb-pokal-munich",
-        "label": "Fotbal",
+        "label": "Akce",
         "title": "DFB-Pokal v Mnichově"
       },
       {
@@ -306,7 +326,7 @@
       },
       {
         "id": "ice-hockey-salzburg",
-        "label": "Lední hokej",
+        "label": "Akce",
         "title": "Lední hokej: RB Salzburg"
       },
       {
@@ -321,7 +341,7 @@
       },
       {
         "id": "champions-league-munich",
-        "label": "Fotbal",
+        "label": "Akce",
         "title": "Liga mistrů v Mnichově: Bayern–Praha"
       }
     ],
@@ -331,6 +351,11 @@
     "eyebrow": "项目生活记录",
     "intro": "记录 Copernicus Master in Digital Earth 学习期间的实地考察、户外活动和旅行。",
     "entries": [
+      {
+        "id": "arriving-salzburg",
+        "label": "CDE 生活",
+        "title": "抵达萨尔茨堡"
+      },
       {
         "id": "weitwoerther-au",
         "label": "实地考察",
@@ -343,7 +368,7 @@
       },
       {
         "id": "europa-league-salzburg",
-        "label": "足球",
+        "label": "活动",
         "title": "欧联杯：FC Salzburg"
       },
       {
@@ -358,7 +383,7 @@
       },
       {
         "id": "dfb-pokal-munich",
-        "label": "足球",
+        "label": "活动",
         "title": "慕尼黑德国杯足球赛"
       },
       {
@@ -388,7 +413,7 @@
       },
       {
         "id": "ice-hockey-salzburg",
-        "label": "冰球",
+        "label": "活动",
         "title": "冰球：RB Salzburg"
       },
       {
@@ -403,7 +428,7 @@
       },
       {
         "id": "champions-league-munich",
-        "label": "足球",
+        "label": "活动",
         "title": "慕尼黑欧冠之行：拜仁对阵布拉格球队"
       }
     ],
