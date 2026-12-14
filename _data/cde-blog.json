@@ -6,82 +6,86 @@
       {
         "id": "arriving-salzburg",
         "label": "CDE life | September 2026",
-        "title": "Arriving in Salzburg"
+        "title": "Arriving in Salzburg",
+        "text": "In the last week of September 2026, the third cohort of Erasmus Mundus students arrived in Salzburg to begin the Copernicus Master in Digital Earth. Our first week was about settling in, sorting out practical matters and getting to know the university. We also met one another and the people behind the programme."
       },
       {
         "id": "weitwoerther-au",
         "label": "Field trip | 6 October 2026",
-        "title": "Conservation area Weitwörther Au"
+        "title": "Conservation area Weitwörther Au",
+        "text": "Our excursion to the Salzach floodplains took us to the Weitwörther Au conservation area and the Auenwerkstatt. It was a chance to explore the area together and get to know one another outside the university."
       },
       {
         "id": "munich-oktoberfest",
         "label": "Travels | 4 October 2026",
-        "title": "Munich and Oktoberfest visit"
+        "title": "Munich and Oktoberfest visit",
+        "text": "An ESN trip took us to Munich for a visit to Oktoberfest. We also explored the city and tried some local food."
       },
       {
         "id": "europa-league-salzburg",
         "label": "Events | 15 October 2026",
-        "title": "Europa League: FC Salzburg"
+        "title": "Europa League: FC Salzburg",
+        "text": "After class, we headed to the stadium to watch FC Salzburg take on AC Milan in the Europa League. Salzburg lost, but we still had a good evening together."
       },
       {
         "id": "eibensee",
         "label": "Outdoor activities | 18 October 2026",
-        "title": "Hike to Eibensee"
+        "title": "Hike to Eibensee",
+        "text": "I organised an easy hike to Eibensee and planned a route that welcomed everyone, regardless of hiking experience. We walked through the autumn forest before the group split. About half continued up to the Ellmaustein summit, with a great view over Lake Fuschl."
       },
       {
         "id": "gaisberg-sunset",
         "label": "Outdoor activities | 22 October 2026",
-        "title": "Sunset at Gaisberg"
+        "title": "Sunset at Gaisberg",
+        "text": "After class, we made a spontaneous trip up Gaisberg by bus to catch the sunset and watch the paragliders. It was beautiful but very cold, so we warmed up over dinner in a mountain hut. We then hiked down in the dark."
       },
       {
         "id": "dfb-pokal-munich",
         "label": "Events | 28 October 2026",
-        "title": "DFB-Pokal football in Munich"
+        "title": "DFB-Pokal football in Munich",
+        "text": "We went to Munich to watch Bayern play second-division side Magdeburg in the DFB-Pokal. Bayern won 6–1, so we certainly weren’t short of goals."
       },
       {
         "id": "halloween",
         "label": "CDE life | 31 October 2026",
-        "title": "Halloween party"
+        "title": "Halloween party",
+        "text": "Our cohort dressed up in scary costumes for a Halloween party at a fellow student’s apartment. There was good music and plenty of good company."
       },
       {
         "id": "bluntautal",
         "label": "Outdoor activities | 2 November 2026",
-        "title": "Hike through Bluntautal"
+        "title": "Hike through Bluntautal",
+        "text": "On a cold, cloudy day, we took the train south from Salzburg and headed into Bluntautal. Our hike took us past the Bluntau lakes and on to the Torrener waterfall."
       },
       {
         "id": "zwoelferhorn",
         "label": "Outdoor activities | 14 November 2026",
-        "title": "Hike to Zwölferhorn"
+        "title": "Hike to Zwölferhorn",
+        "text": "We made the most of a sunny weekend and took the bus to St. Gilgen to hike up Zwölferhorn. Near the summit, we had to make our way through snow, but the views rewarded the effort. Hungry on the way down, we stopped for dinner at Schurl’s Most & Schmankerlhütte."
       },
       {
         "id": "christmas-market",
         "label": "CDE life | 21 November 2026",
-        "title": "Christmas market"
+        "title": "Christmas market",
+        "text": "It didn’t take long after the Christmas market opened for our CDE group to pay a visit. We enjoyed the food and Glühwein before deciding to continue the evening together at a bar."
       },
       {
         "id": "thanksgiving",
         "label": "CDE life | 28 November 2026",
-        "title": "CDE Thanksgiving buffet"
-      },
-      {
-        "id": "ice-hockey-salzburg",
-        "label": "Events | 4 December 2026",
-        "title": "Ice hockey: RB Salzburg"
+        "title": "CDE Thanksgiving buffet",
+        "text": "Barsha and Charlotte organised a CDE Thanksgiving buffet, with everyone bringing traditional food from their home country. Sharing the food gave the evening a real family feel. There was plenty of laughter around the table."
       },
       {
         "id": "krampus",
         "label": "CDE life | 5 December 2026",
-        "title": "Krampus event"
-      },
-      {
-        "id": "skiing",
-        "label": "Outdoor activities",
-        "title": "Skiing"
+        "title": "Krampus event",
+        "text": "Salzburg was packed with visitors for the traditional Krampus event. Our CDE group joined the crowds to experience this rather scary tradition for ourselves."
       },
       {
         "id": "champions-league-munich",
         "label": "Events | 8 December 2026",
-        "title": "Champions League in Munich: Bayern–Prague"
+        "title": "Champions League in Munich: Bayern–Prague",
+        "text": "We travelled to Munich early on the public holiday to explore the city and its Christmas markets. After traditional Bavarian food at an Augustiner beer hall, we headed to the Champions League match. The evening ended with a historic 5–3 win for Slavia Prague over Bayern."
       }
     ],
     "photoPending": "Photos to follow"
@@ -93,82 +97,86 @@
       {
         "id": "arriving-salzburg",
         "label": "CDE-Leben | September 2026",
-        "title": "Ankommen in Salzburg"
+        "title": "Ankommen in Salzburg",
+        "text": "In der letzten Septemberwoche 2026 kam der dritte Jahrgang der Erasmus-Mundus-Studierenden nach Salzburg, um den Copernicus Master in Digital Earth zu beginnen. In der ersten Woche ging es ums Ankommen, um Organisatorisches und darum, die Universität kennenzulernen. Wir lernten uns gegenseitig und die Menschen hinter dem Studiengang kennen."
       },
       {
         "id": "weitwoerther-au",
         "label": "Exkursion | 6. Oktober 2026",
-        "title": "Naturschutzgebiet Weitwörther Au"
+        "title": "Naturschutzgebiet Weitwörther Au",
+        "text": "Unsere Exkursion in die Salzachauen führte uns ins Naturschutzgebiet Weitwörther Au und in die Auenwerkstatt. Dabei konnten wir gemeinsam die Gegend erkunden und uns auch außerhalb der Universität besser kennenlernen."
       },
       {
         "id": "munich-oktoberfest",
         "label": "Reisen | 4. Oktober 2026",
-        "title": "München und Oktoberfest"
+        "title": "München und Oktoberfest",
+        "text": "Mit einer von ESN organisierten Fahrt ging es nach München zum Oktoberfest. Wir nutzten den Ausflug auch, um die Stadt zu erkunden und lokale Spezialitäten zu probieren."
       },
       {
         "id": "europa-league-salzburg",
         "label": "Veranstaltungen | 15. Oktober 2026",
-        "title": "Europa League: FC Salzburg"
+        "title": "Europa League: FC Salzburg",
+        "text": "Nach der Uni ging es ins Stadion zum Europa-League-Spiel des FC Salzburg gegen den AC Mailand. Salzburg verlor zwar, aber wir hatten trotzdem einen schönen gemeinsamen Abend."
       },
       {
         "id": "eibensee",
         "label": "Outdoor-Aktivitäten | 18. Oktober 2026",
-        "title": "Wanderung zum Eibensee"
+        "title": "Wanderung zum Eibensee",
+        "text": "Ich organisierte eine leichte Wanderung zum Eibensee und plante die Route so, dass alle unabhängig von ihrer Wandererfahrung mitkommen konnten. Wir wanderten durch den herbstlichen Wald, bevor sich die Gruppe aufteilte. Etwa die Hälfte ging noch auf den Ellmaustein weiter und wurde mit einem tollen Blick über den Fuschlsee belohnt."
       },
       {
         "id": "gaisberg-sunset",
         "label": "Outdoor-Aktivitäten | 22. Oktober 2026",
-        "title": "Sonnenuntergang am Gaisberg"
+        "title": "Sonnenuntergang am Gaisberg",
+        "text": "Spontan beschlossen wir nach der Uni, mit dem Bus auf den Gaisberg zu fahren, um den Sonnenuntergang noch zu erwischen, während über uns Paragleiter unterwegs waren. Die Aussicht war wunderschön, aber es war kalt, also wärmten wir uns beim Abendessen in einer Hütte auf. Danach wanderten wir im Dunkeln wieder ins Tal."
       },
       {
         "id": "dfb-pokal-munich",
         "label": "Veranstaltungen | 28. Oktober 2026",
-        "title": "DFB-Pokal in München"
+        "title": "DFB-Pokal in München",
+        "text": "In München sahen wir das DFB-Pokal-Spiel der Bayern gegen den Zweitligisten Magdeburg. Bayern gewann 6:1, an Toren mangelte es an diesem Abend also nicht."
       },
       {
         "id": "halloween",
         "label": "CDE-Leben | 31. Oktober 2026",
-        "title": "Halloween-Party"
+        "title": "Halloween-Party",
+        "text": "Für eine Halloween-Party in der Wohnung eines Kommilitonen schlüpfte unser Jahrgang in gruselige Kostüme. Mit guter Musik und guter Gesellschaft wurde es ein schöner gemeinsamer Abend."
       },
       {
         "id": "bluntautal",
         "label": "Outdoor-Aktivitäten | 2. November 2026",
-        "title": "Wanderung durchs Bluntautal"
+        "title": "Wanderung durchs Bluntautal",
+        "text": "An einem kalten, bewölkten Tag fuhren wir mit dem Zug von Salzburg Richtung Süden ins Bluntautal. Unsere Wanderung führte an den Bluntauseen vorbei bis zum Torrener Wasserfall."
       },
       {
         "id": "zwoelferhorn",
         "label": "Outdoor-Aktivitäten | 14. November 2026",
-        "title": "Wanderung aufs Zwölferhorn"
+        "title": "Wanderung aufs Zwölferhorn",
+        "text": "Wir nutzten ein sonniges Wochenende, fuhren mit dem Bus nach St. Gilgen und wanderten aufs Zwölferhorn. In Gipfelnähe mussten wir uns durch den Schnee bewegen, doch die Aussicht lohnte die Mühe. Auf dem Rückweg hatten wir Hunger und kehrten zum Abendessen in Schurl’s Most & Schmankerlhütte ein."
       },
       {
         "id": "christmas-market",
         "label": "CDE-Leben | 21. November 2026",
-        "title": "Weihnachtsmarkt"
+        "title": "Weihnachtsmarkt",
+        "text": "Kaum hatte der Weihnachtsmarkt geöffnet, war auch unsere CDE-Gruppe dort. Nach gutem Essen und Glühwein beschlossen wir, den Abend gemeinsam in einer Bar fortzusetzen."
       },
       {
         "id": "thanksgiving",
         "label": "CDE-Leben | 28. November 2026",
-        "title": "CDE-Thanksgiving-Buffet"
-      },
-      {
-        "id": "ice-hockey-salzburg",
-        "label": "Veranstaltungen | 4. Dezember 2026",
-        "title": "Eishockey: RB Salzburg"
+        "title": "CDE-Thanksgiving-Buffet",
+        "text": "Barsha und Charlotte organisierten ein CDE-Thanksgiving-Buffet, zu dem alle ein traditionelles Gericht aus ihrem Heimatland mitbrachten. Das gemeinsame Essen fühlte sich fast wie ein Familienabend an. Gelacht wurde dabei reichlich."
       },
       {
         "id": "krampus",
         "label": "CDE-Leben | 5. Dezember 2026",
-        "title": "Krampusveranstaltung"
-      },
-      {
-        "id": "skiing",
-        "label": "Outdoor-Aktivitäten",
-        "title": "Skifahren"
+        "title": "Krampusveranstaltung",
+        "text": "Zum traditionellen Krampustag war Salzburg voller Besucher aus aller Welt. Auch unsere CDE-Gruppe mischte sich unter die Menschen, um diese ziemlich gruselige Tradition selbst zu erleben."
       },
       {
         "id": "champions-league-munich",
         "label": "Veranstaltungen | 8. Dezember 2026",
-        "title": "Champions League in München: Bayern–Prag"
+        "title": "Champions League in München: Bayern–Prag",
+        "text": "Am Feiertag fuhren wir früh nach München, um die Stadt und ihre Weihnachtsmärkte zu erkunden. Nach bayerischem Essen in einem Augustiner-Brauhaus ging es zum Champions-League-Spiel. Der Abend endete mit einem historischen 5:3-Sieg von Slavia Prag gegen Bayern."
       }
     ],
     "photoPending": "Fotos folgen"
@@ -180,82 +188,86 @@
       {
         "id": "arriving-salzburg",
         "label": "Vita nel CDE | Settembre 2026",
-        "title": "L’arrivo a Salisburgo"
+        "title": "L’arrivo a Salisburgo",
+        "text": "Nell’ultima settimana di settembre 2026, la terza coorte di studenti Erasmus Mundus è arrivata a Salisburgo per iniziare il Copernicus Master in Digital Earth. La prima settimana è servita ad ambientarci, sistemare le questioni pratiche e conoscere l’università. Abbiamo anche cominciato a conoscerci tra noi e incontrato le persone che seguono il programma."
       },
       {
         "id": "weitwoerther-au",
         "label": "Uscita didattica | 6 ottobre 2026",
-        "title": "Riserva naturale Weitwörther Au"
+        "title": "Riserva naturale Weitwörther Au",
+        "text": "L’escursione nelle aree golenali del Salzach ci ha portati nella riserva naturale Weitwörther Au e all’Auenwerkstatt. È stata un’occasione per esplorare la zona insieme e conoscerci meglio fuori dall’università."
       },
       {
         "id": "munich-oktoberfest",
         "label": "Viaggi | 4 ottobre 2026",
-        "title": "Visita a Monaco e all’Oktoberfest"
+        "title": "Visita a Monaco e all’Oktoberfest",
+        "text": "Una gita organizzata da ESN ci ha portati a Monaco per l’Oktoberfest. Ne abbiamo approfittato anche per visitare la città e assaggiare qualche specialità locale."
       },
       {
         "id": "europa-league-salzburg",
         "label": "Eventi | 15 ottobre 2026",
-        "title": "Europa League: FC Salzburg"
+        "title": "Europa League: FC Salzburg",
+        "text": "Dopo le lezioni siamo andati allo stadio per vedere il FC Salzburg contro il Milan in Europa League. Il Salisburgo ha perso, ma ci siamo comunque goduti la serata insieme."
       },
       {
         "id": "eibensee",
         "label": "Attività all’aperto | 18 ottobre 2026",
-        "title": "Escursione al lago Eibensee"
+        "title": "Escursione al lago Eibensee",
+        "text": "Ho organizzato un’escursione facile al lago Eibensee, scegliendo un percorso aperto a tutti, anche a chi aveva poca esperienza in montagna. Abbiamo camminato nel bosco autunnale prima di dividerci in due gruppi. Circa metà di noi ha proseguito fino alla cima dell’Ellmaustein, con una bellissima vista sul lago Fuschlsee."
       },
       {
         "id": "gaisberg-sunset",
         "label": "Attività all’aperto | 22 ottobre 2026",
-        "title": "Tramonto sul Gaisberg"
+        "title": "Tramonto sul Gaisberg",
+        "text": "Con un programma deciso all’ultimo dopo le lezioni, abbiamo preso l’autobus per il Gaisberg appena in tempo per il tramonto, mentre in cielo c’erano ancora i parapendii. Il panorama era bellissimo, ma faceva freddo, così ci siamo riscaldati cenando in un rifugio. Poi siamo ridiscesi a piedi al buio."
       },
       {
         "id": "dfb-pokal-munich",
         "label": "Eventi | 28 ottobre 2026",
-        "title": "DFB-Pokal a Monaco"
+        "title": "DFB-Pokal a Monaco",
+        "text": "Siamo andati a Monaco per vedere il Bayern contro il Magdeburgo, squadra di seconda divisione, in DFB-Pokal. Il Bayern ha vinto 6–1: di gol, quella sera, ne abbiamo visti parecchi."
       },
       {
         "id": "halloween",
         "label": "Vita nel CDE | 31 ottobre 2026",
-        "title": "Festa di Halloween"
+        "title": "Festa di Halloween",
+        "text": "Per Halloween ci siamo ritrovati nell’appartamento di un compagno di corso, tutti con costumi spaventosi. Non sono mancate la buona musica e la compagnia."
       },
       {
         "id": "bluntautal",
         "label": "Attività all’aperto | 2 novembre 2026",
-        "title": "Escursione nella valle Bluntautal"
+        "title": "Escursione nella valle Bluntautal",
+        "text": "In una giornata fredda e nuvolosa abbiamo preso il treno da Salisburgo verso sud per raggiungere la valle Bluntautal. Il percorso ci ha portati oltre i laghi Bluntau fino alla cascata di Torren."
       },
       {
         "id": "zwoelferhorn",
         "label": "Attività all’aperto | 14 novembre 2026",
-        "title": "Escursione sullo Zwölferhorn"
+        "title": "Escursione sullo Zwölferhorn",
+        "text": "Abbiamo approfittato di un fine settimana di sole per prendere l’autobus fino a St. Gilgen e salire a piedi sullo Zwölferhorn. Vicino alla cima abbiamo dovuto attraversare la neve, ma il panorama ci ha ripagati della fatica. Affamati durante la discesa, ci siamo fermati a cena da Schurl’s Most & Schmankerlhütte."
       },
       {
         "id": "christmas-market",
         "label": "Vita nel CDE | 21 novembre 2026",
-        "title": "Mercatino di Natale"
+        "title": "Mercatino di Natale",
+        "text": "Non abbiamo aspettato molto dopo l’apertura del mercatino di Natale per andarci con il gruppo CDE. Dopo aver mangiato e bevuto un po’ di Glühwein, abbiamo deciso di proseguire la serata insieme in un bar."
       },
       {
         "id": "thanksgiving",
         "label": "Vita nel CDE | 28 novembre 2026",
-        "title": "Buffet del Ringraziamento CDE"
-      },
-      {
-        "id": "ice-hockey-salzburg",
-        "label": "Eventi | 4 dicembre 2026",
-        "title": "Hockey su ghiaccio: RB Salzburg"
+        "title": "Buffet del Ringraziamento CDE",
+        "text": "Barsha e Charlotte hanno organizzato un buffet del Ringraziamento CDE e ognuno ha portato un piatto tradizionale del proprio paese. Condividere il cibo ha dato alla serata un’atmosfera di famiglia. A tavola ci sono state anche tante risate."
       },
       {
         "id": "krampus",
         "label": "Vita nel CDE | 5 dicembre 2026",
-        "title": "Evento dei Krampus"
-      },
-      {
-        "id": "skiing",
-        "label": "Attività all’aperto",
-        "title": "Sci"
+        "title": "Evento dei Krampus",
+        "text": "Per il tradizionale evento dei Krampus, Salisburgo era piena di visitatori da tutto il mondo. Anche il nostro gruppo CDE si è unito alla folla per vivere di persona questa usanza piuttosto spaventosa."
       },
       {
         "id": "champions-league-munich",
         "label": "Eventi | 8 dicembre 2026",
-        "title": "Champions League a Monaco: Bayern–Praga"
+        "title": "Champions League a Monaco: Bayern–Praga",
+        "text": "Nel giorno festivo siamo partiti presto per Monaco, dove abbiamo visitato la città e i mercatini di Natale. Dopo un pasto bavarese in una birreria Augustiner, siamo andati alla partita di Champions League. La serata si è conclusa con una storica vittoria dello Slavia Praga sul Bayern per 5–3."
       }
     ],
     "photoPending": "Foto in arrivo"
@@ -267,82 +279,86 @@
       {
         "id": "arriving-salzburg",
         "label": "Život v CDE | Září 2026",
-        "title": "Příjezd do Salcburku"
+        "title": "Příjezd do Salcburku",
+        "text": "V posledním zářijovém týdnu roku 2026 dorazil do Salcburku třetí ročník studentů Erasmus Mundus, aby zahájil studium Copernicus Master in Digital Earth. První týden jsme věnovali zabydlování, organizačním záležitostem a poznávání univerzity. Seznámili jsme se také mezi sebou a s lidmi, kteří se o program starají."
       },
       {
         "id": "weitwoerther-au",
         "label": "Exkurze | 6. října 2026",
-        "title": "Přírodní rezervace Weitwörther Au"
+        "title": "Přírodní rezervace Weitwörther Au",
+        "text": "Exkurze do lužní krajiny podél Salzachu nás zavedla do přírodní rezervace Weitwörther Au a do Auenwerkstatt. Mohli jsme společně poznat okolí a lépe se seznámit i mimo univerzitu."
       },
       {
         "id": "munich-oktoberfest",
         "label": "Cestování | 4. října 2026",
-        "title": "Návštěva Mnichova a Oktoberfestu"
+        "title": "Návštěva Mnichova a Oktoberfestu",
+        "text": "S ESN jsme vyrazili do Mnichova na Oktoberfest. Během výletu jsme si také prošli město a ochutnali místní jídlo."
       },
       {
         "id": "europa-league-salzburg",
         "label": "Akce | 15. října 2026",
-        "title": "Evropská liga: FC Salzburg"
+        "title": "Evropská liga: FC Salzburg",
+        "text": "Po výuce jsme zamířili na stadion na zápas Evropské ligy mezi FC Salzburg a AC Milán. Salzburg sice prohrál, ale společný večer jsme si i tak užili."
       },
       {
         "id": "eibensee",
         "label": "Venkovní aktivity | 18. října 2026",
-        "title": "Túra k jezeru Eibensee"
+        "title": "Túra k jezeru Eibensee",
+        "text": "Zorganizoval jsem nenáročný výlet k jezeru Eibensee a naplánoval trasu tak, aby se mohl přidat každý bez ohledu na zkušenosti s turistikou. Prošli jsme podzimním lesem a později se rozdělili. Zhruba polovina pokračovala na vrchol Ellmaustein, odkud byl krásný výhled na jezero Fuschlsee."
       },
       {
         "id": "gaisberg-sunset",
         "label": "Venkovní aktivity | 22. října 2026",
-        "title": "Západ slunce na Gaisbergu"
+        "title": "Západ slunce na Gaisbergu",
+        "text": "Po výuce nás spontánně napadlo vyjet autobusem na Gaisberg a stihnout západ slunce, zatímco nad námi ještě létali paraglidisté. Výhled byl krásný, ale byla zima, a tak jsme se zahřáli u večeře v horské chatě. Dolů jsme pak sestoupili pěšky za tmy."
       },
       {
         "id": "dfb-pokal-munich",
         "label": "Akce | 28. října 2026",
-        "title": "DFB-Pokal v Mnichově"
+        "title": "DFB-Pokal v Mnichově",
+        "text": "V Mnichově jsme sledovali zápas DFB-Pokalu mezi Bayernem a druholigovým Magdeburgem. Bayern vyhrál 6:1, takže o góly ten večer nouze nebyla."
       },
       {
         "id": "halloween",
         "label": "Život v CDE | 31. října 2026",
-        "title": "Halloweenská párty"
+        "title": "Halloweenská párty",
+        "text": "Na halloweenskou párty v bytě jednoho ze spolužáků jsme přišli ve strašidelných kostýmech. Nechyběla dobrá hudba ani příjemná společnost."
       },
       {
         "id": "bluntautal",
         "label": "Venkovní aktivity | 2. listopadu 2026",
-        "title": "Túra údolím Bluntautal"
+        "title": "Túra údolím Bluntautal",
+        "text": "Za chladného a zataženého dne jsme vyrazili vlakem ze Salcburku na jih do údolí Bluntautal. Trasa vedla kolem jezer Bluntauseen až k Torrenskému vodopádu."
       },
       {
         "id": "zwoelferhorn",
         "label": "Venkovní aktivity | 14. listopadu 2026",
-        "title": "Výšlap na Zwölferhorn"
+        "title": "Výšlap na Zwölferhorn",
+        "text": "Využili jsme slunečný víkend, dojeli autobusem do St. Gilgenu a vyrazili na Zwölferhorn. U vrcholu jsme se museli prodírat sněhem, ale výhled za tu námahu stál. Cestou dolů jsme dostali hlad a zastavili se na večeři v Schurl’s Most & Schmankerlhütte."
       },
       {
         "id": "christmas-market",
         "label": "Život v CDE | 21. listopadu 2026",
-        "title": "Vánoční trhy"
+        "title": "Vánoční trhy",
+        "text": "Krátce po otevření vánočních trhů tam vyrazila i naše skupina CDE. Po dobrém jídle a svařáku jsme se rozhodli pokračovat ve společném večeru v baru."
       },
       {
         "id": "thanksgiving",
         "label": "Život v CDE | 28. listopadu 2026",
-        "title": "CDE: společné pohoštění na Den díkůvzdání"
-      },
-      {
-        "id": "ice-hockey-salzburg",
-        "label": "Akce | 4. prosince 2026",
-        "title": "Lední hokej: RB Salzburg"
+        "title": "CDE: společné pohoštění na Den díkůvzdání",
+        "text": "Barsha a Charlotte uspořádaly společné pohoštění CDE na Den díkůvzdání a každý přinesl tradiční jídlo ze své země. U společného stolu to působilo skoro jako rodinný večer. A hodně jsme se nasmáli."
       },
       {
         "id": "krampus",
         "label": "Život v CDE | 5. prosince 2026",
-        "title": "Krampusové"
-      },
-      {
-        "id": "skiing",
-        "label": "Venkovní aktivity",
-        "title": "Lyžování"
+        "title": "Krampusové",
+        "text": "Na tradiční krampusovskou akci dorazily do Salcburku davy návštěvníků z celého světa. Přidala se i naše skupina CDE, abychom si tuto docela strašidelnou tradici zažili na vlastní kůži."
       },
       {
         "id": "champions-league-munich",
         "label": "Akce | 8. prosince 2026",
-        "title": "Liga mistrů v Mnichově: Bayern–Praha"
+        "title": "Liga mistrů v Mnichově: Bayern–Praha",
+        "text": "O svátku jsme brzy vyrazili do Mnichova, kde jsme si prošli město a vánoční trhy. Po bavorském jídle v pivnici Augustiner jsme zamířili na zápas Ligy mistrů. Večer skončil historickou výhrou Slavie Praha nad Bayernem 5:3."
       }
     ],
     "photoPending": "Fotografie doplním později"
@@ -354,82 +370,86 @@
       {
         "id": "arriving-salzburg",
         "label": "CDE 生活 | 2026年9月",
-        "title": "抵达萨尔茨堡"
+        "title": "抵达萨尔茨堡",
+        "text": "2026年9月的最后一周，第三届 Erasmus Mundus 学生来到萨尔茨堡，开始了 Copernicus Master in Digital Earth 的学习。第一周主要是安顿下来、办理入学事务，以及熟悉大学。我们也借此机会认识了彼此，并见到了负责这个项目的老师和工作人员。"
       },
       {
         "id": "weitwoerther-au",
         "label": "实地考察 | 2026年10月6日",
-        "title": "Weitwörther Au 自然保护区"
+        "title": "Weitwörther Au 自然保护区",
+        "text": "这次前往 Salzach 河漫滩的实地考察，带我们走进了 Weitwörther Au 自然保护区和 Auenwerkstatt。我们一起探索周边环境，也在课堂之外多了一次互相认识的机会。"
       },
       {
         "id": "munich-oktoberfest",
         "label": "旅行 | 2026年10月4日",
-        "title": "慕尼黑与啤酒节之行"
+        "title": "慕尼黑与啤酒节之行",
+        "text": "我们参加了 ESN 组织的慕尼黑之旅，去体验啤酒节。除了逛啤酒节，我们还游览了城市，尝了当地的食物。"
       },
       {
         "id": "europa-league-salzburg",
         "label": "活动 | 2026年10月15日",
-        "title": "欧联杯：FC Salzburg"
+        "title": "欧联杯：FC Salzburg",
+        "text": "下课后，我们到球场观看了 FC Salzburg 对阵 AC Milan 的欧联杯比赛。虽然萨尔茨堡输了，但大家还是一起度过了愉快的夜晚。"
       },
       {
         "id": "eibensee",
         "label": "户外活动 | 2026年10月18日",
-        "title": "徒步前往 Eibensee 湖"
+        "title": "徒步前往 Eibensee 湖",
+        "text": "我组织了这次前往 Eibensee 湖的轻松徒步，并规划了适合不同徒步经验的同学参加的路线。我们穿过秋天的森林，之后分成了两组。大约一半的人继续登上 Ellmaustein 山顶，俯瞰 Fuschlsee 湖。"
       },
       {
         "id": "gaisberg-sunset",
         "label": "户外活动 | 2026年10月22日",
-        "title": "Gaisberg 山上的日落"
+        "title": "Gaisberg 山上的日落",
+        "text": "下课后临时起意，我们坐上开往 Gaisberg 的公交车，赶在日落前上山，天空中还有人在玩滑翔伞。风景很美，但山上很冷，于是我们到山间小屋吃晚饭、暖暖身子。之后，大家摸着夜色徒步下山。"
       },
       {
         "id": "dfb-pokal-munich",
         "label": "活动 | 2026年10月28日",
-        "title": "慕尼黑德国杯足球赛"
+        "title": "慕尼黑德国杯足球赛",
+        "text": "我们到慕尼黑观看拜仁对阵德乙球队马格德堡的德国杯比赛。拜仁以6比1获胜，那晚确实看到了不少进球。"
       },
       {
         "id": "halloween",
         "label": "CDE 生活 | 2026年10月31日",
-        "title": "万圣节派对"
+        "title": "万圣节派对",
+        "text": "万圣节那天，我们这一届的同学穿上吓人的服装，在一位同学的公寓里聚会。有好听的音乐，也有聊得来的朋友。"
       },
       {
         "id": "bluntautal",
         "label": "户外活动 | 2026年11月2日",
-        "title": "徒步穿越 Bluntautal 山谷"
+        "title": "徒步穿越 Bluntautal 山谷",
+        "text": "一个寒冷的阴天，我们从萨尔茨堡坐火车向南出发，前往 Bluntautal 山谷。沿途经过 Bluntau 湖群，一直走到了 Torrener 瀑布。"
       },
       {
         "id": "zwoelferhorn",
         "label": "户外活动 | 2026年11月14日",
-        "title": "徒步登上 Zwölferhorn 山"
+        "title": "徒步登上 Zwölferhorn 山",
+        "text": "趁着周末晴天，我们坐公交车到 St. Gilgen，再徒步登上 Zwölferhorn。接近山顶时需要穿过积雪，但眼前的风景让这一趟很值得。下山途中大家都饿了，便在 Schurl’s Most & Schmankerlhütte 停下来吃晚饭。"
       },
       {
         "id": "christmas-market",
         "label": "CDE 生活 | 2026年11月21日",
-        "title": "圣诞集市"
+        "title": "圣诞集市",
+        "text": "圣诞集市刚开不久，我们的 CDE 小组就去逛了。吃了些东西、喝过热红酒 Glühwein 后，大家决定再一起去酒吧坐坐。"
       },
       {
         "id": "thanksgiving",
         "label": "CDE 生活 | 2026年11月28日",
-        "title": "CDE 感恩节自助餐"
-      },
-      {
-        "id": "ice-hockey-salzburg",
-        "label": "活动 | 2026年12月4日",
-        "title": "冰球：RB Salzburg"
+        "title": "CDE 感恩节自助餐",
+        "text": "Barsha 和 Charlotte 用心组织了 CDE 感恩节自助餐，每个人都带来一道自己家乡的传统菜。大家一起分享食物，气氛像家庭聚餐一样。餐桌上也少不了笑声。"
       },
       {
         "id": "krampus",
         "label": "CDE 生活 | 2026年12月5日",
-        "title": "Krampus 活动"
-      },
-      {
-        "id": "skiing",
-        "label": "户外活动",
-        "title": "滑雪"
+        "title": "Krampus 活动",
+        "text": "传统的 Krampus 活动当天，萨尔茨堡挤满了来自世界各地的游客。我们的 CDE 小组也加入人群，亲身体验了一次这个有些吓人的传统。"
       },
       {
         "id": "champions-league-munich",
         "label": "活动 | 2026年12月8日",
-        "title": "慕尼黑欧冠之行：拜仁对阵布拉格球队"
+        "title": "慕尼黑欧冠之行：拜仁对阵布拉格球队",
+        "text": "公共假日那天，我们一早前往慕尼黑，游览城市和圣诞集市。在一家 Augustiner 啤酒馆吃过传统巴伐利亚菜后，我们去了欧冠比赛现场。最终，布拉格斯拉维亚以5比3击败拜仁，我们也见证了这个历史性的夜晚。"
       }
     ],
     "photoPending": "照片待补充"
