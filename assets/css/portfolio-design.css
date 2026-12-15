@@ -55,3 +55,43 @@ html[data-theme="dark"] {
   .portfolio-home-landscape { height: clamp(8rem, 32vw, 13rem); object-position: center 54%; }
 }
 @media (max-width: 500px) { .project-thesis .project-card { display: block; } }
+
+/* Keep navigation available and make the current section easy to recognise. */
+.masthead {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 .2rem 1rem rgb(40 48 43 / 7%);
+}
+.masthead .masthead__inner-wrap { padding-block: .6rem; }
+.portfolio-nav-links { gap: .25rem clamp(.25rem, .7vw, .65rem); }
+.portfolio-nav-links a {
+  padding: .55rem .65rem;
+  border-radius: .55rem;
+  transition: background-color .18s ease, color .18s ease;
+}
+.portfolio-nav-links a:hover {
+  background: #f0dfd0;
+  text-decoration: none;
+}
+.portfolio-nav-links a[aria-current="page"] {
+  background: #dce8e2;
+  color: #214e4c;
+  box-shadow: inset 0 -2px #668e81;
+  font-weight: 600;
+}
+html[data-theme="dark"] .portfolio-nav-links a:hover { background: #4a3b30; }
+html[data-theme="dark"] .portfolio-nav-links a[aria-current="page"] {
+  background: #35564e;
+  color: #edf7f0;
+  box-shadow: inset 0 -2px #a0c6b5;
+}
+.portfolio-languages summary { border-radius: .45rem; }
+.portfolio-language-options { border-radius: .55rem; overflow: hidden; }
+#academic-stations, .page__content :is(h2,h3,[id]) { scroll-margin-top: 7rem; }
+@media (max-width: 767px) {
+  .portfolio-nav.is-open .portfolio-nav-links { max-height: 65vh; overflow-y: auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portfolio-nav-links a { transition: none; }
+}
