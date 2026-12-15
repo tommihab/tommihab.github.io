@@ -382,3 +382,17 @@ html body .page__footer {
   background: transparent;
   border-top: 0;
 }
+
+/* Blend out the light mattes baked into the footer logo files. */
+html:not([data-theme="dark"]) .portfolio-footer-logos img {
+  mix-blend-mode: multiply;
+}
+
+/* Give dark lettering on transparent logo files an even backing in dark mode. */
+html[data-theme="dark"] .portfolio-footer-logos img {
+  box-sizing: border-box;
+  background-color: #fff;
+  border-radius: .45rem;
+  padding: .35rem;
+  object-position: center;
+}
