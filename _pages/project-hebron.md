@@ -5,7 +5,7 @@ permalink: /projects/hebron/
 locale: en
 portfolio_route: projects
 author_profile: true
-classes: hebron-project
+classes: hebron-project project-detail
 ---
 
 This GeoHumanitarian Action project uses satellite imagery and aerial orthophotos to study vegetation and built-up change in Hebron Governorate, West Bank. The regional analysis covers the Hebron study area at 10 m resolution. A separate case study examines individual buildings in Khirbet al-Fakheit, Masafer Yatta.

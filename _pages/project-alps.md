@@ -5,6 +5,7 @@ permalink: /projects/alps/
 locale: en
 portfolio_route: projects
 author_profile: true
+classes: project-detail
 ---
 
 ## Overview

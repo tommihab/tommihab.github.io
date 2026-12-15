@@ -238,3 +238,25 @@ html[data-theme="dark"] body {
     padding-inline: 0;
   }
 }
+
+/* Compact figures stay inside the project text column. */
+.project-detail .page__content figure {
+  width: 85%;
+  max-width: 52rem;
+  margin-inline: auto;
+}
+.project-detail .page__content figure img {
+  display: block;
+  max-width: 100%;
+  max-height: 38rem;
+  object-fit: contain;
+  margin-inline: auto;
+}
+.hebron-project .hebron-interactive-map {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+@media (max-width: 700px) {
+  .project-detail .page__content figure { width: 100%; }
+}

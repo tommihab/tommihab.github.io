@@ -5,6 +5,7 @@ permalink: /projects/flood-ml/
 locale: en
 portfolio_route: projects
 author_profile: true
+classes: project-detail
 ---
 
 This project maps potential flood extent and water depth along the Ems near Einen, North Rhine-Westphalia. An LSTM provides next-day water levels at the Einen gauge as inputs to the GIS workflow. The [Ems thesis]({{ '/projects/ems/' | relative_url }}) uses the same gauge to compare models for forecasting river discharge.

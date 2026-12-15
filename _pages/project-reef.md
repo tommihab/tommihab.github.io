@@ -5,6 +5,7 @@ permalink: /projects/reef/
 locale: en
 portfolio_route: projects
 author_profile: true
+classes: project-detail
 ---
 
 This 2024 project examines how sugarcane cultivation in coastal Queensland contributes to nutrient inputs to the Great Barrier Reef and how those inputs affect the reef ecosystem. I combined a systematic literature review with expert interviews and mapped land use across the reef catchments using data from the Queensland Spatial Catalogue.
