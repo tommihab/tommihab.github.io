@@ -54,11 +54,9 @@ The analysis compares June–September 2026 with a baseline built from the same 
 
 ### Interpreting the regional map
 
-Potential vegetation loss appears in scattered patches across the study area. The vegetation index measures changes in the dry-season signal, which can reflect shifts in vegetation cover, differences in rainfall or crop management. The comparison with a three-year baseline shows where conditions in 2026 differed from the baseline average. Pinpointing when those changes began would require observations from the intervening years.
+Vegetation decline appears in scattered patches and may reflect changes in cover, rainfall or crop management. Built-up expansion is clustered, particularly in the north and centre, and covers about 56 times the area of mapped reduction. Bare ground and mixed 10 m pixels can affect these estimates.
 
-Potential built-up expansion appears in clusters, including in the northern and central parts of the study area, and covers about 56 times as much area as potential reduction. These areas reflect shifts in Dynamic World's estimated built-up probability. Bright bare ground and 10 m pixels that combine roofs, roads and soil can affect the result, especially around the edges of developed areas.
-
-The two layers overlap across 11.89 ha, equivalent to 2.60% of the mapped vegetation loss and 2.84% of the mapped built-up expansion. Most of the mapped vegetation decline falls outside the expansion layer. The overlapping patches are useful places to check imagery from matching dates before drawing conclusions about land conversion.
+The layers overlap across 11.89 ha, or 2.60% of mapped vegetation loss. These patches warrant closer checks with imagery from matching dates before interpreting them as land conversion.
 
 ## Building change in Khirbet al-Fakheit, 2021–2023
 
@@ -76,11 +74,9 @@ The local case study used GeoMOLG orthophotos from 2021, 2022 and 2023 for a 1 �
 
 ### Interpreting the building changes
 
-The area classified as buildings increased from **3,268.8 m² in 2021** to **3,542.5 m² in 2022**, then fell to **3,021.9 m² in 2023**. Comparing the 2021 and 2023 images directly, the model detected **1,083.4 m² of potential gain** and **1,330.3 m² of potential loss**. The resulting **net decrease of 246.9 m²** is about 7.6% of the 2021 estimate. About 1,938.5 m² was classified as building area in both images.
+Detected building area rose from **3,268.8 m² in 2021** to **3,542.5 m² in 2022**, then fell to **3,021.9 m² in 2023**. The 2021–2023 comparison shows **1,083.4 m² of potential gain** and **1,330.3 m² of potential loss**, giving a **net decrease of 246.9 m² (7.6%)**.
 
-The modest net decrease combines over 2,400 m² of pixels that changed classification in one direction or the other. The close-up helps interpret those pixels. For example, red and green strips on opposite edges of the same roof can result from small shifts in image alignment or in the outline drawn by the model. A change covering an entire roof is a clearer candidate for visual review. Shadows and roof materials can also affect segmentation, and the estimates have yet to be checked against independent building footprints.
-
-The regional and local results describe different places, periods and types of change. The regional map identifies shifts in the vegetation signal and built-up probability between a multi-year baseline and 2026. The orthophoto comparison looks at individual buildings in one small area between 2021 and 2023.
+Red and green strips along the same roof may result from small alignment shifts. Changes covering entire roofs are stronger candidates for visual review. Shadows and roof materials also affect segmentation, so independent validation is still needed.
 
 ## Project repository
 
