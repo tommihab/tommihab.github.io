@@ -1,3 +1,5 @@
+<div class="portfolio-home-intro">
+  <div class="portfolio-home-copy">
 <p>{{ copy.intro }}</p>
 <p>{{ copy.homeInvitation | escape }}</p>
 {% assign local_pages = site.pages | where: 'locale', page.locale %}
@@ -6,3 +8,7 @@
   <a class="btn btn--primary" href="{{ '/projects/ems/' | relative_url }}">{{ copy.homeProjectsLink | escape }}</a>
   <a class="btn btn--inverse" href="{{ contact_page.url | default: '/contact/' | relative_url }}">{{ copy.homeContactLink | escape }}</a>
 </div>
+  </div>
+  <img class="portfolio-home-landscape" src="{{ '/assets/images/20260614_093422.jpg' | relative_url }}" alt="" decoding="async">
+</div>
+{% include portfolio/academic-stations.html %}

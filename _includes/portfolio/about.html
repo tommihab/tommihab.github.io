@@ -1,38 +1,8 @@
 {% assign about = site.data.about.locales[page.locale] | default: site.data.about.locales.en %}
 <div class="about-story" markdown="0">
   <p class="about-intro">{{ about.intro | escape }}</p>
-  <section class="academic-story" aria-labelledby="academic-heading">
-    <h2 id="academic-heading">{{ about.title | escape }}</h2>
-    <p id="academic-hint" class="academic-hint" hidden>{{ about.hint | escape }}</p>
-    <div class="academic-atlas" hidden>
-      <div class="academic-map" role="region" aria-labelledby="academic-heading" aria-describedby="academic-hint"
-           tabindex="0" aria-keyshortcuts="ArrowLeft ArrowRight ArrowUp ArrowDown Home"
-           data-geography="{{ '/assets/maps/countries-110m.json' | relative_url }}">
-        <canvas aria-hidden="true"></canvas>
-      </div>
-      <div class="academic-zoom">
-        <button type="button" class="academic-zoom-in" aria-label="{{ about.zoomIn | escape }}" title="{{ about.zoomIn | escape }}">+</button>
-        <button type="button" class="academic-zoom-out" aria-label="{{ about.zoomOut | escape }}" title="{{ about.zoomOut | escape }}">−</button>
-      </div>
-      <button class="academic-overview" type="button">{{ about.overview | escape }}</button>
-      <a class="academic-credit" href="https://www.naturalearthdata.com/">Natural Earth</a>
-    </div>
-    <nav class="academic-places" aria-labelledby="academic-heading" hidden></nav>
-    <ol class="academic-chapters" aria-live="polite" aria-atomic="false">
-      {% for place in site.data.about.stations %}
-        {% assign story = about.stories[place.id] %}
-        <li id="station-{{ place.id }}" data-lat="{{ place.lat }}" data-lng="{{ place.lng }}" data-zoom="{{ place.zoom }}">
-          <h3>{{ story.name | escape }}</h3>
-          <p class="academic-detail">{{ story.detail | escape }}</p>
-          <p>{{ story.text | escape }}</p>
-        </li>
-      {% endfor %}
-    </ol>
-    <div class="academic-controls" hidden>
-      <button type="button" class="academic-previous">{{ about.previous | escape }}</button>
-      <button type="button" class="academic-next">{{ about.next | escape }}</button>
-    </div>
-  </section>
+  {% assign home_page = site.pages | where: 'locale', page.locale | where: 'portfolio_route', 'home' | first %}
+  <p><a class="station-shortcut" href="{{ home_page.url | default: '/' | relative_url }}#academic-stations">{{ about.title | escape }} <span aria-hidden="true">→</span></a></p>
   <section class="about-away" aria-labelledby="away-heading">
     <h2 id="away-heading">{{ about.away | escape }}</h2>
     <p>{{ about.outdoors | escape }}</p>

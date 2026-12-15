@@ -1,0 +1,57 @@
+:root {
+  --portfolio-ink: #1d383b;
+  --portfolio-surface: #f1f5f2;
+  --portfolio-rule: #c9d6d1;
+  --portfolio-accent: #225d60;
+}
+html[data-theme="dark"] {
+  --portfolio-ink: #e4efed;
+  --portfolio-surface: #223033;
+  --portfolio-rule: #43565a;
+  --portfolio-accent: #a4d8d1;
+}
+.page__title, .page__content h2 {
+  color: var(--portfolio-ink);
+  text-wrap: balance;
+  letter-spacing: -.025em;
+}
+.page__title {
+  font-size: clamp(1.85rem, 3.4vw, 2.85rem);
+  line-height: 1.12;
+}
+.portfolio-home-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  border: 1px solid var(--portfolio-rule);
+  border-radius: 1rem;
+  overflow: hidden;
+  background: var(--portfolio-surface);
+  margin: 1.25rem 0 2.5rem;
+}
+.portfolio-home-copy { padding: clamp(1.15rem, 3vw, 2rem); align-self: center; }
+.portfolio-home-copy p:first-child { font-size: 1.16em; line-height: 1.55; color: var(--portfolio-ink); }
+.portfolio-home-copy p { margin-bottom: 1rem; }
+.portfolio-home-landscape { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 28% center; min-height: 0; }
+.portfolio-home-links .btn { border-radius: .55rem; padding: .65em .95em; margin: 0; }
+.portfolio-home-links .btn.btn--primary { background: #255a5c; color: #fff; }
+.portfolio-home-links .btn.btn--inverse { background: transparent; color: var(--portfolio-ink); border: 1px solid var(--portfolio-rule); }
+#academic-stations { scroll-margin-top: 2rem; }
+.academic-atlas, .about-photo-strip a { border-radius: .8rem; }
+.academic-story.is-interactive .academic-chapters { border-radius: .55rem; padding: 1.1rem 1.3rem; }
+.academic-places button { border-radius: 1rem; }
+.station-shortcut { color: var(--portfolio-accent); text-underline-offset: .2em; }
+.project-grid .project-card {
+  border-radius: .85rem;
+  border-color: var(--portfolio-rule);
+  background: var(--portfolio-surface);
+}
+.project-card-title { padding: 1rem; font-size: .92em; line-height: 1.4; }
+.project-grid.project-thesis { grid-template-columns: 1fr; }
+.project-thesis .project-card { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: center; }
+.project-thesis .project-card-title { padding: clamp(1rem, 3vw, 2rem); font-size: clamp(1.1rem, 2vw, 1.45rem); color: var(--portfolio-ink); }
+.project-grid .project-card:focus-visible, .portfolio-home-links a:focus-visible { outline: 3px solid var(--portfolio-accent); outline-offset: 3px; }
+@media (max-width: 700px) {
+  .portfolio-home-intro { grid-template-columns: 1fr; }
+  .portfolio-home-landscape { height: clamp(8rem, 32vw, 13rem); object-position: center 54%; }
+}
+@media (max-width: 500px) { .project-thesis .project-card { display: block; } }
