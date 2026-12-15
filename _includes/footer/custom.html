@@ -24,6 +24,10 @@
 </div>
 
 <style>
+  html:not([data-theme="dark"]) .portfolio-footer-logos img {
+    filter: url(#portfolio-logo-remove-white);
+  }
+
   .portfolio-footer-logos {
     display: flex;
     flex-wrap: wrap;
