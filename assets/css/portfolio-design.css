@@ -368,9 +368,19 @@ html[data-theme="dark"] .sidebar .author__urls a .fa-github { color: #fff; }
   margin: .7rem;
   border-radius: 1rem;
 }
-.project-card img[src$="/False_Colour_Sentinel2.png"] {
+.valencia-preview {
+  position: relative;
+  overflow: hidden;
+}
+.valencia-preview img {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 110.2%;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
   object-position: right center;
-  clip-path: inset(0 0 0 9.2%);
 }
 .project-detail figure img[src$="/False_Colour_Sentinel2.png"] { clip-path: inset(0 0 0 9.2%); }
 @media (max-width: 700px) {
