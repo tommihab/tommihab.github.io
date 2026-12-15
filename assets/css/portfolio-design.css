@@ -395,7 +395,7 @@ html body .page__footer {
 
 /* Blend out the light mattes baked into the footer logo files. */
 html:not([data-theme="dark"]) .portfolio-footer-logos img {
-  mix-blend-mode: multiply;
+  filter: url(#portfolio-logo-remove-white);
 }
 
 /* Give dark lettering on transparent logo files an even backing in dark mode. */

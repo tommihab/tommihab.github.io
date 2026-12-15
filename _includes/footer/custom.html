@@ -1,3 +1,13 @@
+<svg width="0" height="0" aria-hidden="true" style="position: absolute;">
+  <filter id="portfolio-logo-remove-white" color-interpolation-filters="sRGB">
+    <feColorMatrix in="SourceGraphic" type="matrix"
+      values="0 0 0 0 0
+              0 0 0 0 0
+              0 0 0 0 0
+              -8 -8 -8 0 24" result="nonWhite" />
+    <feComposite in="SourceGraphic" in2="nonWhite" operator="in" />
+  </filter>
+</svg>
 {% assign footer_copy = site.data.portfolio[page.locale] | default: site.data.portfolio.en %}
 <div class="portfolio-footer-logos">
   <img src="{{ '/assets/images/cde_titelbild.jpg' | relative_url }}"
