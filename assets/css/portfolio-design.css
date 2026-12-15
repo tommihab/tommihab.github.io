@@ -377,9 +377,8 @@ html[data-theme="dark"] .sidebar .author__urls a .fa-github { color: #fff; }
   .portfolio-home-landscape { height: clamp(8rem, 32vw, 13rem); }
 }
 
-/* Carry the page's contour motif into both navigation bars. */
-.portfolio-nav .portfolio-nav-links,
-.portfolio-header-tools {
+/* Carry the page's contour motif into the footer. */
+html body .page__footer {
   background-image:
     radial-gradient(ellipse 75% 180% at -28% 100%, transparent 76%, var(--wash-line) 77%, transparent 78% 84%, var(--wash-line) 85%, transparent 86%),
     linear-gradient(110deg, var(--wash-sage), var(--wash-water));
