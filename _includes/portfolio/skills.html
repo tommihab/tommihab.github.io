@@ -1,0 +1,18 @@
+{% assign skills = site.data.skills.locales[page.locale] | default: site.data.skills.locales.en %}
+<section class="portfolio-skills" aria-labelledby="skills-heading">
+  <h2 id="skills-heading">{{ skills.title | escape }}</h2>
+  <div class="portfolio-skills-grid">
+    {% for card in skills.cards %}
+    <article class="portfolio-skill">
+      <h3>{{ card[0] | escape }}</h3>
+      <p>{{ card[1] | escape }}</p>
+      {% assign skill_tools = site.data.skills.tools[forloop.index0] %}
+      {% if skill_tools.size > 0 %}
+      <ul class="portfolio-skill-tools">
+        {% for tool in skill_tools %}<li>{{ tool | escape }}</li>{% endfor %}
+      </ul>
+      {% endif %}
+    </article>
+    {% endfor %}
+  </div>
+</section>

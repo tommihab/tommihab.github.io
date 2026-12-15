@@ -1,0 +1,174 @@
+{
+  "tools": [
+    [
+      "Sentinel · Landsat",
+      "SNAP · Google Earth Engine",
+      "eCognition · EnMAP"
+    ],
+    [
+      "ArcGIS Pro · QGIS",
+      "R · SPSS",
+      "Metashape"
+    ],
+    [
+      "Python",
+      "Random Forest · LSTM · CNN-LSTM",
+      "SAM3 · DINOv3"
+    ],
+    [
+      "Canva"
+    ],
+    [
+      "Web of Science · Scopus · IEEE",
+      "Citavi · Zotero"
+    ],
+    []
+  ],
+  "locales": {
+    "en": {
+      "title": "Skills & expertise",
+      "cards": [
+        [
+          "Earth observation",
+          "Satellite image analysis, environmental change detection and flood mapping."
+        ],
+        [
+          "GIS & spatial analysis",
+          "Raster and vector processing, spatial statistics and drone data modelling."
+        ],
+        [
+          "Data science & AI",
+          "Discharge forecasting, image segmentation and training and evaluating machine learning models."
+        ],
+        [
+          "Geovisualisation",
+          "Thematic maps and visualisations that communicate spatial patterns and research findings."
+        ],
+        [
+          "Research",
+          "Systematic literature research, quantitative analysis and scientific writing."
+        ],
+        [
+          "Working together",
+          "Analytical problem-solving, independent learning and collaboration across disciplines and cultures."
+        ]
+      ]
+    },
+    "de": {
+      "title": "Kenntnisse & Fähigkeiten",
+      "cards": [
+        [
+          "Erdbeobachtung",
+          "Satellitenbilder auswerten, Umweltveränderungen erfassen und Überschwemmungen kartieren."
+        ],
+        [
+          "GIS & räumliche Analyse",
+          "Raster- und Vektordaten verarbeiten, räumliche Statistik anwenden und Drohnendaten modellieren."
+        ],
+        [
+          "Data Science & KI",
+          "Abflüsse vorhersagen, Bilder segmentieren und Modelle des maschinellen Lernens trainieren und bewerten."
+        ],
+        [
+          "Geovisualisierung",
+          "Thematische Karten und Visualisierungen gestalten, die räumliche Muster und Forschungsergebnisse verständlich zeigen."
+        ],
+        [
+          "Forschung",
+          "Systematisch Literatur recherchieren, Daten quantitativ auswerten und wissenschaftliche Texte verfassen."
+        ],
+        [
+          "Zusammenarbeit",
+          "Analytisch Probleme lösen, sich neue Methoden selbstständig erarbeiten und in internationalen, interdisziplinären Teams arbeiten."
+        ]
+      ]
+    },
+    "it": {
+      "title": "Competenze",
+      "cards": [
+        [
+          "Osservazione della Terra",
+          "Analisi di immagini satellitari, monitoraggio dei cambiamenti ambientali e mappatura delle inondazioni."
+        ],
+        [
+          "GIS e analisi spaziale",
+          "Elaborazione di dati raster e vettoriali, statistica spaziale e modellazione di dati da drone."
+        ],
+        [
+          "Data science e IA",
+          "Previsione delle portate fluviali, segmentazione delle immagini e sviluppo e valutazione di modelli di machine learning."
+        ],
+        [
+          "Geovisualizzazione",
+          "Carte tematiche e visualizzazioni per comunicare fenomeni spaziali e risultati della ricerca."
+        ],
+        [
+          "Ricerca",
+          "Ricerca bibliografica sistematica, analisi quantitativa e scrittura scientifica."
+        ],
+        [
+          "Collaborazione",
+          "Risoluzione dei problemi, apprendimento autonomo e lavoro in gruppi interdisciplinari e internazionali."
+        ]
+      ]
+    },
+    "cs": {
+      "title": "Dovednosti a odborné zaměření",
+      "cards": [
+        [
+          "Pozorování Země",
+          "Analýza družicových snímků, sledování změn životního prostředí a mapování záplav."
+        ],
+        [
+          "GIS a prostorová analýza",
+          "Zpracování rastrových a vektorových dat, prostorová statistika a modelování dat z dronů."
+        ],
+        [
+          "Datová věda a AI",
+          "Předpověď říčních průtoků, segmentace obrazu a trénování a hodnocení modelů strojového učení."
+        ],
+        [
+          "Geovizualizace",
+          "Tvorba tematických map a vizualizací, které srozumitelně představují prostorové jevy a výsledky výzkumu."
+        ],
+        [
+          "Výzkum",
+          "Systematická rešerše literatury, kvantitativní analýza a odborné psaní."
+        ],
+        [
+          "Spolupráce",
+          "Analytické řešení problémů, samostatné osvojování nových metod a práce v mezinárodních a mezioborových týmech."
+        ]
+      ]
+    },
+    "zh-CN": {
+      "title": "技能与专长",
+      "cards": [
+        [
+          "地球观测",
+          "分析卫星影像，监测环境变化，并绘制洪水淹没范围图。"
+        ],
+        [
+          "GIS 与空间分析",
+          "处理栅格和矢量数据，开展空间统计分析及无人机数据建模。"
+        ],
+        [
+          "数据科学与人工智能",
+          "开展河流流量预测与影像分割，训练并评估机器学习模型。"
+        ],
+        [
+          "地理可视化",
+          "制作专题地图与可视化作品，清晰呈现空间特征和研究成果。"
+        ],
+        [
+          "科研能力",
+          "开展系统文献检索、定量分析与学术写作。"
+        ],
+        [
+          "团队协作",
+          "运用分析思维解决问题，自主学习新方法，并在跨学科、跨文化团队中合作。"
+        ]
+      ]
+    }
+  }
+}

@@ -160,3 +160,32 @@ html[data-theme="dark"] .portfolio-nav-links a[aria-current="page"] {
   html[data-theme="dark"] .portfolio-menu-toggle { background: #263a33; border-color: #42584a; }
   .portfolio-nav .portfolio-nav-links { flex-basis: 100%; padding: .5rem; border-radius: 1rem; }
 }
+
+.portfolio-skills { margin-block: 2.5rem 3rem; }
+.portfolio-skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .85rem; }
+.portfolio-skill {
+  padding: 1.15rem;
+  background: var(--portfolio-surface);
+  border: 1px solid var(--portfolio-rule);
+  border-radius: .85rem;
+}
+.page__content .portfolio-skill h3 { margin: 0 0 .65rem; font-size: 1rem; color: var(--portfolio-ink); }
+.page__content .portfolio-skill p { margin: 0; font-size: .9rem; line-height: 1.6; }
+.page__content .portfolio-skill-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .35rem;
+  list-style: none;
+  padding: 0;
+  margin: .85rem 0 0;
+}
+.portfolio-skill-tools li {
+  margin: 0;
+  padding: .2rem .45rem;
+  border: 1px solid var(--portfolio-rule);
+  border-radius: .35rem;
+  font-size: .72rem;
+  line-height: 1.5;
+}
+@media (max-width: 1000px) { .portfolio-skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 500px) { .portfolio-skills-grid { grid-template-columns: 1fr; } }
