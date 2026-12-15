@@ -190,13 +190,21 @@ html[data-theme="dark"] .portfolio-nav-links a[aria-current="page"] {
 @media (max-width: 1000px) { .portfolio-skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 500px) { .portfolio-skills-grid { grid-template-columns: 1fr; } }
 
-/* A faint coordinate-dot texture and a wider, comfortably inset canvas. */
+/* Contour lines and soft tints give the page a topographic backdrop. */
 body {
-  background-image: radial-gradient(circle, rgb(55 90 73 / 10%) .8px, transparent .9px);
-  background-size: 24px 24px;
+  --contour-line: rgb(64 104 85 / 12%);
+  --contour-sage: #e8f1e8;
+  --contour-blue: #e8f0f3;
+  background-image:
+    repeating-radial-gradient(ellipse at 2% 12%, transparent 0 23px, var(--contour-line) 24px, transparent 25px 31px),
+    radial-gradient(ellipse at 5% 10%, var(--contour-sage), transparent 58%),
+    radial-gradient(ellipse at 96% 86%, var(--contour-blue), transparent 52%);
+  background-size: 100% max(100vh, 46rem);
 }
 html[data-theme="dark"] body {
-  background-image: radial-gradient(circle, rgb(166 195 177 / 10%) .8px, transparent .9px);
+  --contour-line: rgb(158 203 179 / 10%);
+  --contour-sage: #1b302a;
+  --contour-blue: #192b36;
 }
 @media (min-width: 1024px) {
   body {
@@ -263,11 +271,10 @@ html[data-theme="dark"] body {
 
 /* Compact contact links use the same palette as the portfolio cards. */
 .sidebar .author__urls > li {
-  display: inline-block;
+  display: block;
   max-width: 100%;
-  margin: 0 .2rem .3rem 0;
+  margin: 0 0 .35rem;
   white-space: normal;
-  vertical-align: top;
 }
 .sidebar .author__urls a {
   display: inline-flex;
@@ -295,6 +302,13 @@ html[data-theme="dark"] body {
   outline-offset: 2px;
 }
 .sidebar .author__urls a i { flex: 0 0 auto; font-size: 1rem; color: inherit; }
+.sidebar .author__urls a .fa-linkedin { color: #0a66c2; }
+.sidebar .author__urls a .fa-github { color: #181717; }
+html[data-theme="dark"] .sidebar .author__urls a .fa-linkedin {
+  background: #fff;
+  border-radius: .15rem;
+}
+html[data-theme="dark"] .sidebar .author__urls a .fa-github { color: #fff; }
 .sidebar .author__urls a[href^="mailto:"] {
   gap: .25rem;
   padding-inline: .4rem;
