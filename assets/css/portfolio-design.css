@@ -277,9 +277,19 @@ body::before {
 
 /* Compact figures stay inside the project text column. */
 .project-detail .page__content figure {
+  display: block;
   width: 85%;
   max-width: 52rem;
   margin-inline: auto;
+}
+.project-detail .page__content figure > a {
+  display: block;
+}
+.project-detail .page__content figure > figcaption {
+  display: block;
+  width: 100%;
+  margin: .55rem 0 0;
+  text-align: center;
 }
 .project-detail .page__content figure img {
   display: block;
@@ -382,7 +392,7 @@ html[data-theme="dark"] .sidebar .author__urls a .fa-github { color: #fff; }
   object-fit: cover;
   object-position: right center;
 }
-.project-detail figure img[src$="/False_Colour_Sentinel2.png"] { clip-path: inset(0 0 0 9.2%); }
+.project-detail figure img[src$="/False_Colour_Sentinel2.png"] { clip-path: inset(0 0 0 9.2%); transform: translateX(-4.6%); }
 @media (max-width: 700px) {
   .portfolio-home-landscape { height: clamp(8rem, 32vw, 13rem); }
 }

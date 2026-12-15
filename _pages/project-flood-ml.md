@@ -41,6 +41,7 @@ In ArcGIS Pro, the workflow uses a digital elevation model (DEM) from OpenGeodat
   <summary>Original ArcGIS Pro workflow (German)</summary>
   <figure>
     <a href="{{ '/assets/images/Workflow_GIS_Ems.png' | relative_url }}"><img src="{{ '/assets/images/Workflow_GIS_Ems.png' | relative_url }}" alt="Original ArcGIS Pro flowchart showing the GIS steps and raster calculations used to map flooding." width="2945" height="5432" loading="lazy" decoding="async" style="max-width: 100%; height: auto; background: white;"></a>
+    <figcaption>Original ArcGIS Pro workflow for mapping inundation and water depth (German).</figcaption>
   </figure>
 </details>
 
