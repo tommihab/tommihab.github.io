@@ -95,3 +95,68 @@ html[data-theme="dark"] .portfolio-nav-links a[aria-current="page"] {
 @media (prefers-reduced-motion: reduce) {
   .portfolio-nav-links a { transition: none; }
 }
+
+/* Two floating navigation bars share the page's content alignment. */
+html .masthead,
+html[data-theme="dark"] .masthead,
+html .masthead .portfolio-nav,
+html[data-theme="dark"] .masthead .portfolio-nav {
+  background: transparent;
+}
+html .masthead {
+  border: 0;
+  box-shadow: none;
+}
+.masthead .masthead__inner-wrap { padding-block: .75rem; }
+.portfolio-nav { gap: .65rem; }
+.portfolio-nav .portfolio-nav-links,
+.portfolio-header-tools {
+  background: #e8eee8;
+  border: 1px solid #d3ded5;
+  box-shadow: 0 .25rem 1rem rgb(27 49 40 / 9%);
+  border-radius: 1.6rem;
+}
+.portfolio-nav .portfolio-nav-links {
+  flex: 0 1 auto;
+  gap: .15rem;
+  padding: .3rem;
+}
+.portfolio-nav-links a { padding: .5rem .65rem; border-radius: 1.2rem; }
+.portfolio-nav-links a:hover { background: #dce5dc; }
+.portfolio-nav-links a[aria-current="page"] {
+  background: #c8d9cb;
+  color: #234b3c;
+  box-shadow: none;
+}
+.portfolio-header-tools {
+  display: flex;
+  align-items: center;
+  flex: 0 0 auto;
+  gap: .65rem;
+  padding: .3rem .5rem .3rem .85rem;
+  margin-inline-start: auto;
+}
+.portfolio-nav .portfolio-languages { margin: 0; padding: 0; }
+.portfolio-nav .portfolio-theme-toggle { border-radius: 50%; }
+html[data-theme="dark"] .portfolio-nav .portfolio-nav-links,
+html[data-theme="dark"] .portfolio-header-tools {
+  background: #263a33;
+  border-color: #42584a;
+  box-shadow: 0 .25rem 1rem rgb(0 0 0 / 18%);
+}
+html[data-theme="dark"] .portfolio-nav-links a:hover { background: #354e40; }
+html[data-theme="dark"] .portfolio-nav-links a[aria-current="page"] {
+  background: #4a6b55;
+  color: #f0f8ef;
+  box-shadow: none;
+}
+@media (max-width: 767px) {
+  .portfolio-header-tools { order: 2; }
+  .portfolio-menu-toggle {
+    background: #e8eee8;
+    border-color: #d3ded5;
+    border-radius: 50%;
+  }
+  html[data-theme="dark"] .portfolio-menu-toggle { background: #263a33; border-color: #42584a; }
+  .portfolio-nav .portfolio-nav-links { flex-basis: 100%; padding: .5rem; border-radius: 1rem; }
+}
