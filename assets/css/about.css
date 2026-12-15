@@ -152,10 +152,10 @@
 .about-photo-strip a:focus-visible {
   outline: 3px solid #a44425;
   outline-offset: 3px;
-  flex-grow: 4;
+  flex-grow: 2.5;
 }
 @media (hover: hover) and (pointer: fine) {
-  .about-photo-strip a:hover { flex-grow: 4; }
+  .about-photo-strip a:hover { flex-grow: 2.5; }
 }
 .about-photo-dialog {
   box-sizing: border-box;
