@@ -189,3 +189,52 @@ html[data-theme="dark"] .portfolio-nav-links a[aria-current="page"] {
 }
 @media (max-width: 1000px) { .portfolio-skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 500px) { .portfolio-skills-grid { grid-template-columns: 1fr; } }
+
+/* A faint coordinate-dot texture and a wider, comfortably inset canvas. */
+body {
+  background-image: radial-gradient(circle, rgb(55 90 73 / 10%) .8px, transparent .9px);
+  background-size: 24px 24px;
+}
+html[data-theme="dark"] body {
+  background-image: radial-gradient(circle, rgb(166 195 177 / 10%) .8px, transparent .9px);
+}
+@media (min-width: 1024px) {
+  body {
+    --portfolio-sidebar-width: 230px;
+    --portfolio-content-gap: clamp(1.5rem, 2.5vw, 2.5rem);
+    --portfolio-canvas-width: min(1440px, calc(100% - clamp(3rem, 6vw, 7rem)));
+  }
+  #main {
+    width: var(--portfolio-canvas-width);
+    max-width: 1440px;
+    padding-inline: 0;
+    margin-inline: auto;
+  }
+  #main:has(.sidebar .author__avatar) {
+    display: grid;
+    grid-template-columns: var(--portfolio-sidebar-width) minmax(0, 1fr);
+    gap: var(--portfolio-content-gap);
+    align-items: start;
+  }
+  #main:has(.sidebar .author__avatar)::after { content: none; }
+  #main .sidebar:has(.author__avatar) {
+    width: 100%;
+    margin: 0;
+    float: none;
+    position: sticky;
+    top: 6rem;
+  }
+  #main .sidebar:has(.author__avatar) ~ :is(.page, .archive) {
+    width: 100%;
+    min-width: 0;
+    padding-inline: 0;
+    margin: 0;
+    float: none;
+  }
+  .masthead .masthead__inner-wrap {
+    width: var(--portfolio-canvas-width);
+    max-width: 1440px;
+    margin-inline: auto;
+    padding-inline: 0;
+  }
+}
