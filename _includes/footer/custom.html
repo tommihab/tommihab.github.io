@@ -11,17 +11,23 @@
 {% assign footer_about = site.data.about.locales[page.locale] | default: site.data.about.locales.en %}
 {% assign footer_copy = site.data.portfolio[page.locale] | default: site.data.portfolio.en %}
 <div class="portfolio-footer-logos">
-  <img src="{{ '/assets/images/cde_titelbild.jpg' | relative_url }}"
-       alt="Copernicus Master in Digital Earth">
+  <a href="https://master-cde.eu/">
+    <img src="{{ '/assets/images/cde_titelbild.jpg' | relative_url }}"
+         alt="Copernicus Master in Digital Earth">
+  </a>
 
   <img src="{{ '/assets/images/eu_co_funded_en.jpg' | relative_url }}"
        alt="{{ footer_copy.funding }}">
 
-  <img src="{{ '/assets/images/Universität_Salzburg_2026_logo.svg.webp' | relative_url }}"
-       alt="Paris Lodron Universität Salzburg">
+  <a href="https://www.plus.ac.at/?lang=en">
+    <img src="{{ '/assets/images/Universität_Salzburg_2026_logo.svg.webp' | relative_url }}"
+         alt="Paris Lodron Universität Salzburg">
+  </a>
 
-  <img src="{{ '/assets/images/UPOL_Logo.png' | relative_url }}"
-       alt="{{ footer_about.stories.olomouc.name | escape }}">
+  <a href="https://www.upol.cz/en/">
+    <img src="{{ '/assets/images/UPOL_Logo.png' | relative_url }}"
+         alt="{{ footer_about.stories.olomouc.name | escape }}">
+  </a>
 </div>
 
 <style>
@@ -36,6 +42,12 @@
     align-items: center;
     gap: 1rem;
     margin-bottom: 1rem;
+  }
+
+  .portfolio-footer-logos a {
+    display: block;
+    min-width: 0;
+    max-width: 100%;
   }
 
   .portfolio-footer-logos img {

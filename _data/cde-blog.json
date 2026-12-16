@@ -20,12 +20,6 @@
         "alt": "Conservation area Weitwörther Au"
       },
       {
-        "id": "munich-oktoberfest",
-        "label": "Travels | 4 October 2026",
-        "title": "Munich and Oktoberfest visit",
-        "text": "With ESN, we headed to Munich for Oktoberfest. Alongside the festival, we made time to explore the city and try some local food."
-      },
-      {
         "id": "europa-league-salzburg",
         "label": "Events | 15 October 2026",
         "title": "Europa League: FC Salzburg",
@@ -69,13 +63,17 @@
         "id": "bluntautal",
         "label": "Outdoor activities | 2 November 2026",
         "title": "Hike through Bluntautal",
-        "text": "Cold weather and cloudy skies didn’t stop us heading out: we caught the train south from Salzburg and set off into Bluntautal. The route led us past the Bluntau lakes and all the way to the Torrener waterfall."
+        "text": "Cold weather and cloudy skies didn’t stop us heading out: we caught the train south from Salzburg and set off into Bluntautal. The route led us past the Bluntau lakes and all the way to the Torrener waterfall.",
+        "image": "/assets/images/Bluntautal.jpg",
+        "alt": "Hike through Bluntautal"
       },
       {
         "id": "zwoelferhorn",
         "label": "Outdoor activities | 14 November 2026",
         "title": "Hike to Zwölferhorn",
-        "text": "A sunny weekend was our cue to catch the bus to St. Gilgen and hike up Zwölferhorn. Snow near the summit made the final stretch more of an effort, but the views were worth it. By the time we were heading down, dinner at Schurl’s Most & Schmankerlhütte was very welcome."
+        "text": "A sunny weekend was our cue to catch the bus to St. Gilgen and hike up Zwölferhorn. Snow near the summit made the final stretch more of an effort, but the views were worth it. By the time we were heading down, dinner at Schurl’s Most & Schmankerlhütte was very welcome.",
+        "image": "/assets/images/Zwölferhorn.jpg",
+        "alt": "Hike to Zwölferhorn"
       },
       {
         "id": "christmas-market",
@@ -87,13 +85,17 @@
         "id": "thanksgiving",
         "label": "CDE life | 28 November 2026",
         "title": "CDE Thanksgiving buffet",
-        "text": "Barsha and Charlotte brought everyone together for a CDE Thanksgiving buffet, with each of us contributing traditional food from home. Between sharing dishes and all the laughter around the table, it felt like a big family gathering."
+        "text": "Barsha and Charlotte brought everyone together for a CDE Thanksgiving buffet, with each of us contributing traditional food from home. Between sharing dishes and all the laughter around the table, it felt like a big family gathering.",
+        "image": "/assets/images/Thanksgiving.JPG",
+        "alt": "CDE Thanksgiving buffet"
       },
       {
         "id": "krampus",
         "label": "CDE life | 5 December 2026",
         "title": "Krampus event",
-        "text": "Salzburg was packed with visitors from around the world for the traditional Krampus event. Our CDE group joined the crowds to see this rather scary tradition up close."
+        "text": "Salzburg was packed with visitors from around the world for the traditional Krampus event. Our CDE group joined the crowds to see this rather scary tradition up close.",
+        "image": "/assets/images/Krampus.jpg",
+        "alt": "Krampus event"
       },
       {
         "id": "champions-league-munich",
@@ -125,12 +127,6 @@
         "text": "Unsere Exkursion in die Salzachauen führte uns ins Naturschutzgebiet Weitwörther Au und in die Auenwerkstatt. Dabei konnten wir gemeinsam die Gegend erkunden und uns auch außerhalb der Universität besser kennenlernen.",
         "image": "/assets/images/CDE_Field_trip.jpg",
         "alt": "Naturschutzgebiet Weitwörther Au"
-      },
-      {
-        "id": "munich-oktoberfest",
-        "label": "Reisen | 4. Oktober 2026",
-        "title": "München und Oktoberfest",
-        "text": "Mit einer von ESN organisierten Fahrt ging es nach München zum Oktoberfest. Wir nutzten den Ausflug auch, um die Stadt zu erkunden und lokale Spezialitäten zu probieren."
       },
       {
         "id": "europa-league-salzburg",
@@ -176,13 +172,17 @@
         "id": "bluntautal",
         "label": "Outdoor-Aktivitäten | 2. November 2026",
         "title": "Wanderung durchs Bluntautal",
-        "text": "An einem kalten, bewölkten Tag fuhren wir mit dem Zug von Salzburg Richtung Süden ins Bluntautal. Unsere Wanderung führte an den Bluntauseen vorbei bis zum Torrener Wasserfall."
+        "text": "An einem kalten, bewölkten Tag fuhren wir mit dem Zug von Salzburg Richtung Süden ins Bluntautal. Unsere Wanderung führte an den Bluntauseen vorbei bis zum Torrener Wasserfall.",
+        "image": "/assets/images/Bluntautal.jpg",
+        "alt": "Wanderung durchs Bluntautal"
       },
       {
         "id": "zwoelferhorn",
         "label": "Outdoor-Aktivitäten | 14. November 2026",
         "title": "Wanderung aufs Zwölferhorn",
-        "text": "Wir nutzten ein sonniges Wochenende, fuhren mit dem Bus nach St. Gilgen und wanderten aufs Zwölferhorn. In Gipfelnähe mussten wir uns durch den Schnee bewegen, doch die Aussicht lohnte die Mühe. Auf dem Rückweg hatten wir Hunger und kehrten zum Abendessen in Schurl’s Most & Schmankerlhütte ein."
+        "text": "Wir nutzten ein sonniges Wochenende, fuhren mit dem Bus nach St. Gilgen und wanderten aufs Zwölferhorn. In Gipfelnähe mussten wir uns durch den Schnee bewegen, doch die Aussicht lohnte die Mühe. Auf dem Rückweg hatten wir Hunger und kehrten zum Abendessen in Schurl’s Most & Schmankerlhütte ein.",
+        "image": "/assets/images/Zwölferhorn.jpg",
+        "alt": "Wanderung aufs Zwölferhorn"
       },
       {
         "id": "christmas-market",
@@ -194,13 +194,17 @@
         "id": "thanksgiving",
         "label": "CDE-Leben | 28. November 2026",
         "title": "CDE-Thanksgiving-Buffet",
-        "text": "Barsha und Charlotte organisierten ein CDE-Thanksgiving-Buffet, zu dem alle ein traditionelles Gericht aus ihrem Heimatland mitbrachten. Das gemeinsame Essen fühlte sich fast wie ein Familienabend an. Gelacht wurde dabei reichlich."
+        "text": "Barsha und Charlotte organisierten ein CDE-Thanksgiving-Buffet, zu dem alle ein traditionelles Gericht aus ihrem Heimatland mitbrachten. Das gemeinsame Essen fühlte sich fast wie ein Familienabend an. Gelacht wurde dabei reichlich.",
+        "image": "/assets/images/Thanksgiving.JPG",
+        "alt": "CDE-Buffet zu Thanksgiving"
       },
       {
         "id": "krampus",
         "label": "CDE-Leben | 5. Dezember 2026",
         "title": "Krampusveranstaltung",
-        "text": "Zum traditionellen Krampustag war Salzburg voller Besucher aus aller Welt. Auch unsere CDE-Gruppe mischte sich unter die Menschen, um diese ziemlich gruselige Tradition selbst zu erleben."
+        "text": "Zum traditionellen Krampustag war Salzburg voller Besucher aus aller Welt. Auch unsere CDE-Gruppe mischte sich unter die Menschen, um diese ziemlich gruselige Tradition selbst zu erleben.",
+        "image": "/assets/images/Krampus.jpg",
+        "alt": "Krampus-Veranstaltung"
       },
       {
         "id": "champions-league-munich",
@@ -232,12 +236,6 @@
         "text": "L’escursione nelle aree golenali del Salzach ci ha portati nella riserva naturale Weitwörther Au e all’Auenwerkstatt. È stata un’occasione per esplorare la zona insieme e conoscerci meglio fuori dall’università.",
         "image": "/assets/images/CDE_Field_trip.jpg",
         "alt": "Riserva naturale Weitwörther Au"
-      },
-      {
-        "id": "munich-oktoberfest",
-        "label": "Viaggi | 4 ottobre 2026",
-        "title": "Visita a Monaco e all’Oktoberfest",
-        "text": "Una gita organizzata da ESN ci ha portati a Monaco per l’Oktoberfest. Ne abbiamo approfittato anche per visitare la città e assaggiare qualche specialità locale."
       },
       {
         "id": "europa-league-salzburg",
@@ -283,13 +281,17 @@
         "id": "bluntautal",
         "label": "Attività all’aperto | 2 novembre 2026",
         "title": "Escursione nella valle Bluntautal",
-        "text": "In una giornata fredda e nuvolosa abbiamo preso il treno da Salisburgo verso sud per raggiungere la valle Bluntautal. Il percorso ci ha portati oltre i laghi Bluntau fino alla cascata di Torren."
+        "text": "In una giornata fredda e nuvolosa abbiamo preso il treno da Salisburgo verso sud per raggiungere la valle Bluntautal. Il percorso ci ha portati oltre i laghi Bluntau fino alla cascata di Torren.",
+        "image": "/assets/images/Bluntautal.jpg",
+        "alt": "Escursione nella valle del Bluntautal"
       },
       {
         "id": "zwoelferhorn",
         "label": "Attività all’aperto | 14 novembre 2026",
         "title": "Escursione sullo Zwölferhorn",
-        "text": "Abbiamo approfittato di un fine settimana di sole per prendere l’autobus fino a St. Gilgen e salire a piedi sullo Zwölferhorn. Vicino alla cima abbiamo dovuto attraversare la neve, ma il panorama ci ha ripagati della fatica. Affamati durante la discesa, ci siamo fermati a cena da Schurl’s Most & Schmankerlhütte."
+        "text": "Abbiamo approfittato di un fine settimana di sole per prendere l’autobus fino a St. Gilgen e salire a piedi sullo Zwölferhorn. Vicino alla cima abbiamo dovuto attraversare la neve, ma il panorama ci ha ripagati della fatica. Affamati durante la discesa, ci siamo fermati a cena da Schurl’s Most & Schmankerlhütte.",
+        "image": "/assets/images/Zwölferhorn.jpg",
+        "alt": "Escursione allo Zwölferhorn"
       },
       {
         "id": "christmas-market",
@@ -301,13 +303,17 @@
         "id": "thanksgiving",
         "label": "Vita nel CDE | 28 novembre 2026",
         "title": "Buffet del Ringraziamento CDE",
-        "text": "Barsha e Charlotte hanno organizzato un buffet del Ringraziamento CDE e ognuno ha portato un piatto tradizionale del proprio paese. Condividere il cibo ha dato alla serata un’atmosfera di famiglia. A tavola ci sono state anche tante risate."
+        "text": "Barsha e Charlotte hanno organizzato un buffet del Ringraziamento CDE e ognuno ha portato un piatto tradizionale del proprio paese. Condividere il cibo ha dato alla serata un’atmosfera di famiglia. A tavola ci sono state anche tante risate.",
+        "image": "/assets/images/Thanksgiving.JPG",
+        "alt": "Buffet del Ringraziamento del CDE"
       },
       {
         "id": "krampus",
         "label": "Vita nel CDE | 5 dicembre 2026",
         "title": "Evento dei Krampus",
-        "text": "Per il tradizionale evento dei Krampus, Salisburgo era piena di visitatori da tutto il mondo. Anche il nostro gruppo CDE si è unito alla folla per vivere di persona questa usanza piuttosto spaventosa."
+        "text": "Per il tradizionale evento dei Krampus, Salisburgo era piena di visitatori da tutto il mondo. Anche il nostro gruppo CDE si è unito alla folla per vivere di persona questa usanza piuttosto spaventosa.",
+        "image": "/assets/images/Krampus.jpg",
+        "alt": "Evento dei Krampus"
       },
       {
         "id": "champions-league-munich",
@@ -339,12 +345,6 @@
         "text": "Exkurze do lužní krajiny podél Salzachu nás zavedla do přírodní rezervace Weitwörther Au a do Auenwerkstatt. Mohli jsme společně poznat okolí a lépe se seznámit i mimo univerzitu.",
         "image": "/assets/images/CDE_Field_trip.jpg",
         "alt": "Přírodní rezervace Weitwörther Au"
-      },
-      {
-        "id": "munich-oktoberfest",
-        "label": "Cestování | 4. října 2026",
-        "title": "Návštěva Mnichova a Oktoberfestu",
-        "text": "S ESN jsme vyrazili do Mnichova na Oktoberfest. Během výletu jsme si také prošli město a ochutnali místní jídlo."
       },
       {
         "id": "europa-league-salzburg",
@@ -390,13 +390,17 @@
         "id": "bluntautal",
         "label": "Venkovní aktivity | 2. listopadu 2026",
         "title": "Túra údolím Bluntautal",
-        "text": "Za chladného a zataženého dne jsme vyrazili vlakem ze Salcburku na jih do údolí Bluntautal. Trasa vedla kolem jezer Bluntauseen až k Torrenskému vodopádu."
+        "text": "Za chladného a zataženého dne jsme vyrazili vlakem ze Salcburku na jih do údolí Bluntautal. Trasa vedla kolem jezer Bluntauseen až k Torrenskému vodopádu.",
+        "image": "/assets/images/Bluntautal.jpg",
+        "alt": "Výlet údolím Bluntautal"
       },
       {
         "id": "zwoelferhorn",
         "label": "Venkovní aktivity | 14. listopadu 2026",
         "title": "Výšlap na Zwölferhorn",
-        "text": "Využili jsme slunečný víkend, dojeli autobusem do St. Gilgenu a vyrazili na Zwölferhorn. U vrcholu jsme se museli prodírat sněhem, ale výhled za tu námahu stál. Cestou dolů jsme dostali hlad a zastavili se na večeři v Schurl’s Most & Schmankerlhütte."
+        "text": "Využili jsme slunečný víkend, dojeli autobusem do St. Gilgenu a vyrazili na Zwölferhorn. U vrcholu jsme se museli prodírat sněhem, ale výhled za tu námahu stál. Cestou dolů jsme dostali hlad a zastavili se na večeři v Schurl’s Most & Schmankerlhütte.",
+        "image": "/assets/images/Zwölferhorn.jpg",
+        "alt": "Výstup na Zwölferhorn"
       },
       {
         "id": "christmas-market",
@@ -408,13 +412,17 @@
         "id": "thanksgiving",
         "label": "Život v CDE | 28. listopadu 2026",
         "title": "CDE: společné pohoštění na Den díkůvzdání",
-        "text": "Barsha a Charlotte uspořádaly společné pohoštění CDE na Den díkůvzdání a každý přinesl tradiční jídlo ze své země. U společného stolu to působilo skoro jako rodinný večer. A hodně jsme se nasmáli."
+        "text": "Barsha a Charlotte uspořádaly společné pohoštění CDE na Den díkůvzdání a každý přinesl tradiční jídlo ze své země. U společného stolu to působilo skoro jako rodinný večer. A hodně jsme se nasmáli.",
+        "image": "/assets/images/Thanksgiving.JPG",
+        "alt": "Bufet CDE ke Dni díkůvzdání"
       },
       {
         "id": "krampus",
         "label": "Život v CDE | 5. prosince 2026",
         "title": "Krampusové",
-        "text": "Na tradiční krampusovskou akci dorazily do Salcburku davy návštěvníků z celého světa. Přidala se i naše skupina CDE, abychom si tuto docela strašidelnou tradici zažili na vlastní kůži."
+        "text": "Na tradiční krampusovskou akci dorazily do Salcburku davy návštěvníků z celého světa. Přidala se i naše skupina CDE, abychom si tuto docela strašidelnou tradici zažili na vlastní kůži.",
+        "image": "/assets/images/Krampus.jpg",
+        "alt": "Setkání s krampusy"
       },
       {
         "id": "champions-league-munich",
@@ -446,12 +454,6 @@
         "text": "这次前往 Salzach 河漫滩的实地考察，带我们走进了 Weitwörther Au 自然保护区和 Auenwerkstatt。我们一起探索周边环境，也在课堂之外多了一次互相认识的机会。",
         "image": "/assets/images/CDE_Field_trip.jpg",
         "alt": "Weitwörther Au 自然保护区"
-      },
-      {
-        "id": "munich-oktoberfest",
-        "label": "旅行 | 2026年10月4日",
-        "title": "慕尼黑与啤酒节之行",
-        "text": "我们参加了 ESN 组织的慕尼黑之旅，去体验啤酒节。除了逛啤酒节，我们还游览了城市，尝了当地的食物。"
       },
       {
         "id": "europa-league-salzburg",
@@ -497,13 +499,17 @@
         "id": "bluntautal",
         "label": "户外活动 | 2026年11月2日",
         "title": "徒步穿越 Bluntautal 山谷",
-        "text": "一个寒冷的阴天，我们从萨尔茨堡坐火车向南出发，前往 Bluntautal 山谷。沿途经过 Bluntau 湖群，一直走到了 Torrener 瀑布。"
+        "text": "一个寒冷的阴天，我们从萨尔茨堡坐火车向南出发，前往 Bluntautal 山谷。沿途经过 Bluntau 湖群，一直走到了 Torrener 瀑布。",
+        "image": "/assets/images/Bluntautal.jpg",
+        "alt": "布伦陶山谷徒步"
       },
       {
         "id": "zwoelferhorn",
         "label": "户外活动 | 2026年11月14日",
         "title": "徒步登上 Zwölferhorn 山",
-        "text": "趁着周末晴天，我们坐公交车到 St. Gilgen，再徒步登上 Zwölferhorn。接近山顶时需要穿过积雪，但眼前的风景让这一趟很值得。下山途中大家都饿了，便在 Schurl’s Most & Schmankerlhütte 停下来吃晚饭。"
+        "text": "趁着周末晴天，我们坐公交车到 St. Gilgen，再徒步登上 Zwölferhorn。接近山顶时需要穿过积雪，但眼前的风景让这一趟很值得。下山途中大家都饿了，便在 Schurl’s Most & Schmankerlhütte 停下来吃晚饭。",
+        "image": "/assets/images/Zwölferhorn.jpg",
+        "alt": "徒步登上茨沃尔弗霍恩山"
       },
       {
         "id": "christmas-market",
@@ -515,13 +521,17 @@
         "id": "thanksgiving",
         "label": "CDE 生活 | 2026年11月28日",
         "title": "CDE 感恩节自助餐",
-        "text": "Barsha 和 Charlotte 用心组织了 CDE 感恩节自助餐，每个人都带来一道自己家乡的传统菜。大家一起分享食物，气氛像家庭聚餐一样。餐桌上也少不了笑声。"
+        "text": "Barsha 和 Charlotte 用心组织了 CDE 感恩节自助餐，每个人都带来一道自己家乡的传统菜。大家一起分享食物，气氛像家庭聚餐一样。餐桌上也少不了笑声。",
+        "image": "/assets/images/Thanksgiving.JPG",
+        "alt": "CDE 感恩节自助餐"
       },
       {
         "id": "krampus",
         "label": "CDE 生活 | 2026年12月5日",
         "title": "Krampus 活动",
-        "text": "传统的 Krampus 活动当天，萨尔茨堡挤满了来自世界各地的游客。我们的 CDE 小组也加入人群，亲身体验了一次这个有些吓人的传统。"
+        "text": "传统的 Krampus 活动当天，萨尔茨堡挤满了来自世界各地的游客。我们的 CDE 小组也加入人群，亲身体验了一次这个有些吓人的传统。",
+        "image": "/assets/images/Krampus.jpg",
+        "alt": "克朗普斯活动"
       },
       {
         "id": "champions-league-munich",
