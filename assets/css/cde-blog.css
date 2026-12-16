@@ -32,7 +32,7 @@
 }
 .cde-card {
   display: grid;
-  grid-template-columns: minmax(0, 1.8fr) minmax(0, 1fr);
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
   align-items: stretch;
   overflow: hidden;
   border: 1px solid var(--cde-border);
@@ -64,6 +64,11 @@
   height: 100%;
   object-fit: cover;
   border-radius: .65rem;
+}
+@media (min-width: 768px) {
+  .cde-activity:nth-child(even) .cde-card {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
 }
 .cde-activity:nth-child(even) .cde-card-copy { order: 2; }
 .cde-activity:nth-child(even) .cde-card-image { order: 1; }
