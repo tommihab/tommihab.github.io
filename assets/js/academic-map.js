@@ -68,7 +68,7 @@
     }
 
     let center = overview, zoom = 1, active = 0, flight = 0;
-    let width, height, baseRadius, drag;
+    let width, height, baseRadius, horizontalOffset, drag;
     const clamp = (n, low, high) => Math.max(low, Math.min(high, n));
     const visible = point => d3.geoDistance(center, point) < Math.PI / 2 - .008;
 
@@ -135,7 +135,7 @@
     }
 
     function draw() {
-      const x = width / 2, y = height / 2, r = baseRadius * zoom;
+      const x = width / 2 + horizontalOffset, y = height / 2, r = baseRadius * zoom;
       projection.translate([x, y]).scale(r).rotate([-center[0], -center[1]])
         .clipExtent([[0, 0], [width, height]]);
       ctx.clearRect(0, 0, width, height);
@@ -182,7 +182,8 @@
       const ratio = Math.min(window.devicePixelRatio || 1, 2);
       canvas.width = Math.round(width * ratio); canvas.height = Math.round(height * ratio);
       ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
-      baseRadius = Math.min(width * .43, height * .44);
+      horizontalOffset = matchMedia('(min-width: 900px)').matches ? Math.min(width * .05, 30) : 0;
+      baseRadius = Math.min(width * .40, height * .42);
       draw();
     }
 

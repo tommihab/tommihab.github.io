@@ -232,9 +232,10 @@
   content: "";
   display: block;
   margin: auto;
-  width: .58rem;
+  box-sizing: border-box;
+  width: .46rem;
   height: .72rem;
-  border-inline: .16rem solid currentColor;
+  border-inline: .14rem solid currentColor;
 }
 .academic-spin[data-paused="true"]::before {
   width: 0;
@@ -262,4 +263,11 @@
     margin: .75rem 0;
   }
   .academic-story.is-interactive .academic-chapters { margin-top: .9rem; }
+}
+
+@media (min-width: 900px) and (max-height: 950px) {
+  .academic-map { height: clamp(18rem, 49svh, 24rem); }
+  .academic-places { gap: .28rem; margin-block: .4rem; }
+  .academic-places button { min-height: 2rem; padding-block: .22rem; }
+  .academic-story.is-interactive .academic-chapters { margin-top: .55rem; }
 }

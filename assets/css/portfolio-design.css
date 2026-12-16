@@ -342,10 +342,7 @@ body::before {
 .sidebar .author__urls a i { flex: 0 0 auto; font-size: 1rem; color: inherit; }
 .sidebar .author__urls a .fa-linkedin { color: #0a66c2; }
 .sidebar .author__urls a .fa-github { color: #181717; }
-html[data-theme="dark"] .sidebar .author__urls a .fa-linkedin {
-  background: #fff;
-  border-radius: .15rem;
-}
+html[data-theme="dark"] .sidebar .author__urls a .fa-linkedin { color: #e4efed; }
 html[data-theme="dark"] .sidebar .author__urls a .fa-github { color: #fff; }
 .sidebar .author__urls a[href^="mailto:"] {
   gap: .25rem;
