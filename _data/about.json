@@ -114,7 +114,9 @@
         "Out on the bike",
         "Skiing in the mountains"
       ],
-      "photoClose": "Close photo"
+      "photoClose": "Close photo",
+      "drivesTitle": "What drives me",
+      "drivesText": "I’m interested in how we can use satellite imagery, river measurements, and machine learning to understand floods. In my thesis, I compared models for forecasting discharge on the Ems. In Valencia, I used satellite images to map where flooding occurred. These projects made me curious about how forecasts and flood maps could work together."
     },
     "de": {
       "spinPause": "Globusrotation pausieren",
@@ -180,7 +182,9 @@
         "Mit dem Fahrrad unterwegs",
         "Skifahren in den Bergen"
       ],
-      "photoClose": "Foto schließen"
+      "photoClose": "Foto schließen",
+      "drivesTitle": "Was mich antreibt",
+      "drivesText": "Mich interessiert, wie wir Hochwasser mithilfe von Satellitenbildern, Pegeldaten und maschinellem Lernen besser verstehen können. In meiner Abschlussarbeit habe ich Modelle zur Abflussvorhersage an der Ems verglichen. Für Valencia habe ich anhand von Satellitenbildern kartiert, welche Flächen überschwemmt waren. Seitdem interessiert mich, wie sich Abflussvorhersagen mit Hochwasserkarten verbinden lassen."
     },
     "it": {
       "spinPause": "Metti in pausa la rotazione",
@@ -246,7 +250,9 @@
         "In bicicletta",
         "Sci in montagna"
       ],
-      "photoClose": "Chiudi foto"
+      "photoClose": "Chiudi foto",
+      "drivesTitle": "Cosa mi motiva",
+      "drivesText": "Mi interessa capire come le immagini satellitari, le misure idrometriche e l’apprendimento automatico possano aiutarci a studiare le inondazioni. Nella mia tesi ho confrontato diversi modelli per prevedere la portata del fiume Ems. Per il progetto su Valencia ho usato immagini satellitari per mappare le aree allagate. Queste esperienze mi hanno fatto venire voglia di capire come integrare le previsioni con le mappe delle inondazioni."
     },
     "cs": {
       "spinPause": "Pozastavit otáčení glóbu",
@@ -312,7 +318,9 @@
         "Na kole",
         "Lyžování v horách"
       ],
-      "photoClose": "Zavřít fotografii"
+      "photoClose": "Zavřít fotografii",
+      "drivesTitle": "Co mě motivuje",
+      "drivesText": "Zajímá mě, jak nám družicové snímky, měření na řekách a strojové učení pomáhají lépe porozumět povodním. V závěrečné práci jsem porovnával modely pro předpověď průtoku řeky Ems. Ve Valencii jsem pomocí družicových snímků zmapoval zaplavené oblasti. Díky těmto projektům mě začalo zajímat, jak propojit předpovědi průtoku s mapami záplav."
     },
     "zh-CN": {
       "spinPause": "暂停地球仪旋转",
@@ -378,7 +386,9 @@
         "骑行途中",
         "在山中滑雪"
       ],
-      "photoClose": "关闭照片"
+      "photoClose": "关闭照片",
+      "drivesTitle": "我的研究动力",
+      "drivesText": "我想了解如何利用卫星影像、河流水文观测和机器学习来研究洪水。在毕业论文中，我比较了用于预测埃姆斯河流量的模型。在瓦伦西亚洪水项目中，我用卫星影像绘制了淹没范围。这两个项目让我想进一步探索如何把流量预报与洪水淹没范围图结合起来。"
     }
   },
   "photos": [

@@ -3,6 +3,10 @@
   <p class="about-intro">{{ about.intro | escape }}</p>
   {% assign home_page = site.pages | where: 'locale', page.locale | where: 'portfolio_route', 'home' | first %}
   <p><a class="station-shortcut" href="{{ home_page.url | default: '/' | relative_url }}#academic-stations">{{ about.title | escape }} <span aria-hidden="true">→</span></a></p>
+  <section aria-labelledby="drives-heading">
+    <h2 id="drives-heading">{{ about.drivesTitle | escape }}</h2>
+    <p>{{ about.drivesText | escape }}</p>
+  </section>
   <section class="about-away" aria-labelledby="away-heading">
     <h2 id="away-heading">{{ about.away | escape }}</h2>
     <p>{{ about.outdoors | escape }}</p>
