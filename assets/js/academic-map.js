@@ -139,19 +139,38 @@
       projection.translate([x, y]).scale(r).rotate([-center[0], -center[1]])
         .clipExtent([[0, 0], [width, height]]);
       ctx.clearRect(0, 0, width, height);
+
+      // Fade the halo into the page outside the globe's rim.
+      const haloRadius = r + Math.min(r * .16, 28);
+      const halo = ctx.createRadialGradient(x, y, r, x, y, haloRadius);
+      halo.addColorStop(0, "rgba(110,193,186,.38)");
+      halo.addColorStop(.35, "rgba(110,193,186,.18)");
+      halo.addColorStop(1, "rgba(110,193,186,0)");
+      ctx.beginPath();
+      ctx.arc(x, y, haloRadius, 0, 2 * Math.PI);
+      ctx.fillStyle = halo;
+      ctx.fill();
+
       ctx.beginPath();
       ctx.arc(x, y, r, 0, 2 * Math.PI);
       ctx.fillStyle = "#5b9096"; ctx.fill();
       drawGeography(world, "#dceade", "#789b89", .65);
-      drawGeography(grid, null, "rgba(232,247,241,.35)", .65);
-      const light = ctx.createRadialGradient(x - r * .27, y - r * .32, r * .08, x, y, r);
-      light.addColorStop(0, "rgba(247,252,243,.22)");
-      light.addColorStop(.7, "rgba(34,93,96,.02)");
-      light.addColorStop(1, "rgba(29,56,59,.40)");
+      drawGeography(grid, null, "rgba(232,247,241,.25)", .65);
+      const light = ctx.createRadialGradient(x - r * .32, y - r * .38, r * .04, x, y, r);
+      light.addColorStop(0, "rgba(248,255,247,.35)");
+      light.addColorStop(.43, "rgba(239,254,246,.11)");
+      light.addColorStop(.7, "rgba(34,93,96,0)");
+      light.addColorStop(1, "rgba(23,51,57,.44)");
       ctx.beginPath();
       ctx.arc(x, y, r, 0, 2 * Math.PI);
       ctx.fillStyle = light; ctx.fill();
-      ctx.strokeStyle = "#739b98"; ctx.lineWidth = 1.2; ctx.stroke();
+      const rim = ctx.createLinearGradient(x - r, y - r, x + r, y + r);
+      rim.addColorStop(0, "#e1faf0");
+      rim.addColorStop(.48, "#9cd3cb");
+      rim.addColorStop(1, "#467578");
+      ctx.strokeStyle = rim;
+      ctx.lineWidth = 1.5;
+      ctx.stroke();
       drawLabels(drawPins());
       minus.disabled = zoom <= 1;
       plus.disabled = zoom >= maxZoom;
