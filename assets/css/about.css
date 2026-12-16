@@ -79,8 +79,8 @@
 .academic-zoom button:disabled { opacity: .6; cursor: default; }
 .page__content .academic-credit {
   position: absolute;
-  bottom: .4rem;
-  right: .6rem;
+  bottom: 1.05rem;
+  left: 3.55rem;
   padding: 0 .35em;
   border-radius: .2rem;
   color: white;
@@ -100,7 +100,7 @@
   font-size: .86rem;
   cursor: pointer;
 }
-.academic-overview { position: absolute; top: .65rem; right: .65rem; box-shadow: 0 1px 3px #173a3e26; }
+.academic-overview { position: absolute; top: 5.45rem; left: .65rem; box-shadow: 0 1px 3px #173a3e26; }
 .academic-places { display: flex; gap: .35rem; flex-wrap: wrap; margin: .75rem 0; }
 .academic-places [aria-pressed="true"] { background: var(--accent); color: white; border-color: var(--accent); }
 .academic-story button:hover:enabled { border-color: var(--accent); }
