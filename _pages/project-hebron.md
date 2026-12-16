@@ -24,7 +24,7 @@ Our group’s story map, *A changing landscape in Hebron*, brings together the p
   allowfullscreen>
 </iframe>
 
-[Open the story map in a full browser tab](https://tommihab.github.io/Hebron-StoryMap/#overview){:target="_blank" rel="noopener"}
+[Open the full story map](https://tommihab.github.io/Hebron-StoryMap/#overview)
 
 ## Interactive land-cover change map
 

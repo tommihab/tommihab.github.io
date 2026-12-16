@@ -108,3 +108,17 @@ html[data-theme="dark"] .portfolio-contact-form :is(input,textarea)::placeholder
   background: currentColor;
   mask: radial-gradient(circle at 70% 30%, transparent 0 42%, #000 44%);
 }
+
+html[data-theme="dark"] .hebron-project .page__content tbody td {
+  background-color: #223033;
+  color: #eef5f3;
+  border-color: #577175;
+}
+html[data-theme="dark"] .hebron-project .page__content tbody tr:nth-child(even) td {
+  background-color: #293d40;
+}
+html[data-theme="dark"] .hebron-project .page__content thead th {
+  background-color: #315459;
+  color: #f5faf8;
+  border-color: #68878a;
+}
