@@ -7,7 +7,7 @@
   let opener;
   strip.addEventListener("click", event => {
     const link = event.target.closest("a");
-    if (!link || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    if (!link || link.target === "_blank" || event.button !== 0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
     opener = link;
     image.src = link.href;
