@@ -62,7 +62,7 @@
       "zoomIn": "Zoom in",
       "zoomOut": "Zoom out",
       "away": "Away from the desk",
-      "outdoors": "Outside my studies, I enjoy running, hiking, via ferratas, skiing and travelling. I also taught children to ski in Gunzesried.",
+      "outdoors": "Outside my studies, I enjoy running, hiking, climbing via ferratas, skiing and travelling. I also taught children to ski in Gunzesried.",
       "stories": {
         "allgaeu": {
           "name": "Kempten University of Applied Sciences",
@@ -161,7 +161,7 @@
           "text": "Im Oktober 2026 habe ich an der Universität Salzburg meinen Erasmus-Mundus-Master begonnen."
         },
         "olomouc": {
-          "name": "Palacký-Universität Olomouc",
+          "name": "Palacký-Universität in Olomouc",
           "detail": "Geovisualisierung · Olomouc, Tschechien",
           "text": "An der Palacký-Universität in Olomouc liegt der Schwerpunkt meines Masters auf Geovisualisierung. Mich interessiert, wie die Gestaltung einer Karte beeinflusst, was Menschen in den Daten erkennen."
         },
@@ -283,7 +283,7 @@
           "text": "V roce 2025 jsem strávil jeden semestr na Monash University v Melbourne, kde jsem studoval geografii a vědy o Zemi."
         },
         "melbourne": {
-          "name": "University of Melbourne",
+          "name": "Melbournská univerzita",
           "detail": "Výzkumná stáž · Melbourne, Austrálie",
           "text": "V roce 2026 jsem se do Melbourne vrátil na stáž v Centre for Disaster Management and Public Safety při University of Melbourne. Mohl jsem tam propojit svůj zájem o hydrologii a strojové učení s problematikou zvládání katastrof."
         },
@@ -315,8 +315,8 @@
       "photoClose": "Zavřít fotografii"
     },
     "zh-CN": {
-      "spinPause": "暂停地球旋转",
-      "spinPlay": "继续地球旋转",
+      "spinPause": "暂停地球仪旋转",
+      "spinPlay": "继续旋转地球仪",
       "intro": "我来自德国阿尔高，本科学的是地理。目前，我获得伊拉斯谟世界奖学金资助，正在攻读 Copernicus Master in Digital Earth 硕士项目。我主要关注水文学、遥感和自然灾害管理。我也担任该项目的学生代表。",
       "title": "我的求学与研究经历",
       "hint": "选择一所大学，地球仪就会转向那里。也可以用鼠标或手指拖动，自由旋转地球仪。",

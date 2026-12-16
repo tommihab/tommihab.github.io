@@ -8,6 +8,7 @@
     <feComposite in="SourceGraphic" in2="nonWhite" operator="in" />
   </filter>
 </svg>
+{% assign footer_about = site.data.about.locales[page.locale] | default: site.data.about.locales.en %}
 {% assign footer_copy = site.data.portfolio[page.locale] | default: site.data.portfolio.en %}
 <div class="portfolio-footer-logos">
   <img src="{{ '/assets/images/cde_titelbild.jpg' | relative_url }}"
@@ -20,7 +21,7 @@
        alt="Paris Lodron Universität Salzburg">
 
   <img src="{{ '/assets/images/UPOL_Logo.png' | relative_url }}"
-       alt="Palacký University Olomouc">
+       alt="{{ footer_about.stories.olomouc.name | escape }}">
 </div>
 
 <style>

@@ -8,7 +8,7 @@
     "language": "Language",
     "welcome": "Welcome to my ePortfolio",
     "intro": "I’m Tommi Haberstock, an Erasmus Mundus student in the Copernicus Master in Digital Earth. Here you’ll find my work in geovisualisation, remote sensing and hydrological modelling.",
-    "bio": "Copernicus Master in Digital Earth student with interests in geovisualization, remote sensing, and hydrological modelling",
+    "bio": "Copernicus Master in Digital Earth student with interests in geovisualisation, remote sensing and hydrological modelling",
     "aboutText": "I have a B.Sc. in Geography from the University of Cologne and am pursuing the Copernicus Master in Digital Earth, specialising in geovisualisation at Palacký University Olomouc. I’m particularly interested in using satellite imagery and machine learning to study floods and forecast river discharge.",
     "valencia": "Flood Mapping in Valencia, Spain",
     "valenciaText": "I used Sentinel-1, Sentinel-2, and Landsat 8 imagery to map surface water after the October 2024 flood in Valencia. I compared how radar and optical imagery captured flooded areas around the Albufera lagoon.",
@@ -30,7 +30,16 @@
     "menuOpen": "Open menu",
     "menuClose": "Close menu",
     "occupationalProfile": "Occupational profile",
-    "cde-blog": "CDE Blog"
+    "cde-blog": "CDE Blog",
+    "projectTitles": {
+      "ems": "Machine-learning-based river discharge forecasting of the Ems River: A Model Comparison",
+      "hebron": "Land cover and land use change analysis in Hebron Governorate",
+      "valencia": "Mapping the October 2024 Valencia Flood with Optical and Radar Imagery",
+      "darling": "CNN-LSTM discharge forecasting of the Darling River, Australia, using gridded hydrometeorological data",
+      "reef": "The impact of sugarcane cultivation on nutrient input into the Great Barrier Reef and its consequences for the ecosystem",
+      "floodMl": "Mapping Flood Extent and Depth at Einen (Ems) with Machine Learning and GIS",
+      "alps": "How climate change is increasing the risk of gravitational mass movements in the Alps due to thawing permafrost"
+    }
   },
   "de": {
     "home": "Startseite",
@@ -42,7 +51,7 @@
     "welcome": "Willkommen in meinem ePortfolio",
     "intro": "Ich bin Tommi Haberstock und studiere im Erasmus-Mundus-Studiengang Copernicus Master in Digital Earth. In diesem Portfolio zeige ich meine Arbeiten in den Bereichen Geovisualisierung, Fernerkundung und hydrologische Modellierung.",
     "bio": "Student im Copernicus Master in Digital Earth mit Interesse an Geovisualisierung, Fernerkundung und hydrologischer Modellierung",
-    "aboutText": "Ich habe Geographie an der Universität zu Köln studiert und dort meinen Bachelor of Science abgeschlossen. Im Copernicus Master in Digital Earth spezialisiere ich mich an der Palacký-Universität Olomouc auf Geovisualisierung. Mich interessiert besonders, wie sich Satellitenbilder und maschinelles Lernen zur Untersuchung von Hochwasser und zur Abflussvorhersage einsetzen lassen.",
+    "aboutText": "Ich habe Geographie an der Universität zu Köln studiert und dort meinen Bachelor of Science abgeschlossen. Im Copernicus Master in Digital Earth spezialisiere ich mich an der Palacký-Universität in Olomouc auf Geovisualisierung. Mich interessiert besonders, wie sich Satellitenbilder und maschinelles Lernen zur Untersuchung von Hochwasser und zur Abflussvorhersage einsetzen lassen.",
     "valencia": "Hochwasserkartierung in Valencia, Spanien",
     "valenciaText": "Ich habe mit Aufnahmen von Sentinel-1, Sentinel-2 und Landsat 8 die Wasserflächen nach dem Hochwasser im Oktober 2024 in Valencia kartiert. Dabei habe ich verglichen, wie Radaraufnahmen und optische Bilder die Überschwemmungsflächen rund um die Albufera-Lagune erfassten.",
     "thesis": "Abschlussarbeit",
@@ -63,7 +72,16 @@
     "menuOpen": "Menü öffnen",
     "menuClose": "Menü schließen",
     "occupationalProfile": "Berufliches Profil",
-    "cde-blog": "CDE Blog"
+    "cde-blog": "CDE Blog",
+    "projectTitles": {
+      "ems": "Abflussvorhersage an der Ems mit maschinellem Lernen: ein Modellvergleich",
+      "hebron": "Analyse von Veränderungen der Landbedeckung und Landnutzung im Gouvernement Hebron",
+      "valencia": "Kartierung des Hochwassers in Valencia im Oktober 2024 mit optischen und Radardaten",
+      "darling": "Abflussvorhersage am Darling River in Australien mit CNN-LSTM und hydrometeorologischen Rasterdaten",
+      "reef": "Einfluss des Zuckerrohranbaus auf den Nährstoffeintrag ins Great Barrier Reef und Folgen für das Ökosystem",
+      "floodMl": "Kartierung von Überschwemmungsflächen und Wassertiefen bei Einen an der Ems mit maschinellem Lernen und GIS",
+      "alps": "Wie tauender Permafrost das Risiko gravitativer Massenbewegungen in den Alpen erhöht"
+    }
   },
   "zh-CN": {
     "home": "首页",
@@ -88,7 +106,7 @@
     "notice": "Formspree 会将你的留言和联系方式转发到我的邮箱。",
     "send": "发送留言",
     "funding": "由欧盟共同资助",
-    "homeInvitation": "欢迎浏览我的项目。如果有想了解的内容，或者想一起聊聊研究和合作，随时给我留言。",
+    "homeInvitation": "欢迎浏览我的项目。如果你有问题，或想交流研究思路，欢迎联系我。",
     "homeProjectsLink": "查看我的项目",
     "homeContactLink": "联系我",
     "themeDark": "切换到深色模式",
@@ -96,7 +114,16 @@
     "menuOpen": "打开菜单",
     "menuClose": "关闭菜单",
     "occupationalProfile": "专业能力概况",
-    "cde-blog": "CDE Blog"
+    "cde-blog": "CDE Blog",
+    "projectTitles": {
+      "ems": "基于机器学习的埃姆斯河流量预报：模型比较",
+      "hebron": "希伯伦省土地覆盖与土地利用变化分析",
+      "valencia": "利用光学和雷达影像绘制瓦伦西亚 2024 年 10 月洪水淹没范围",
+      "darling": "利用 CNN-LSTM 和网格化水文气象数据预测澳大利亚达令河流量",
+      "reef": "甘蔗种植对大堡礁营养盐输入及其生态系统的影响",
+      "floodMl": "利用机器学习和 GIS 绘制埃姆斯河艾嫩站附近的洪水淹没范围和水深",
+      "alps": "多年冻土融化如何增加阿尔卑斯山区的重力型块体运动风险"
+    }
   },
   "it": {
     "home": "Home",
@@ -115,7 +142,7 @@
     "thesisText": "Nella mia tesi confronto un modello LSTM e un modello random forest per prevedere la portata del fiume Ems presso la stazione idrometrica di Einen, in Germania.",
     "contactText": "Hai una domanda su uno dei miei progetti o un’idea per una collaborazione? Scrivimi qui sotto o inviami un’email a",
     "name": "Il tuo nome",
-    "email": "La tua email",
+    "email": "Il tuo indirizzo email",
     "subject": "Oggetto",
     "message": "Messaggio",
     "notice": "Formspree inoltra il messaggio e i tuoi recapiti alla mia casella di posta.",
@@ -129,7 +156,16 @@
     "menuOpen": "Apri menu",
     "menuClose": "Chiudi menu",
     "occupationalProfile": "Profilo professionale",
-    "cde-blog": "CDE Blog"
+    "cde-blog": "CDE Blog",
+    "projectTitles": {
+      "ems": "Previsione della portata del fiume Ems con l’apprendimento automatico: confronto tra modelli",
+      "hebron": "Analisi dei cambiamenti della copertura e dell’uso del suolo nel governatorato di Hebron",
+      "valencia": "Mappatura dell’alluvione di Valencia dell’ottobre 2024 con immagini ottiche e radar",
+      "darling": "Previsione della portata del fiume Darling in Australia con CNN-LSTM e dati idrometeorologici su griglia",
+      "reef": "Effetti della coltivazione della canna da zucchero sull’apporto di nutrienti alla Grande Barriera Corallina e sul suo ecosistema",
+      "floodMl": "Mappatura delle aree inondate e della profondità dell’acqua a Einen, sul fiume Ems, con apprendimento automatico e GIS",
+      "alps": "Come il disgelo del permafrost aumenta il rischio di movimenti di massa nelle Alpi"
+    }
   },
   "cs": {
     "home": "Úvod",
@@ -145,7 +181,7 @@
     "valencia": "Mapování povodní ve španělské Valencii",
     "valenciaText": "Pomocí snímků ze satelitů Sentinel-1, Sentinel-2 a Landsat 8 jsem zmapoval rozsah vodních ploch po povodních ve Valencii v říjnu 2024. Porovnal jsem, jak radarové a optické snímky zachycují zaplavená území kolem laguny Albufera.",
     "thesis": "Bakalářská práce",
-    "thesisText": "V bakalářské práci porovnávám model LSTM a náhodný les při předpovědi průtoku řeky Ems ve vodoměrné stanici Einen v Německu.",
+    "thesisText": "V bakalářské práci porovnávám model LSTM a model náhodného lesa při předpovědi průtoku řeky Ems ve stanici Einen v Německu.",
     "contactText": "Zajímá tě některý z mých projektů nebo máš nápad na spolupráci? Napiš mi přes formulář níže nebo na e-mail",
     "name": "Tvé jméno",
     "email": "Tvůj e-mail",
@@ -162,6 +198,15 @@
     "menuOpen": "Otevřít nabídku",
     "menuClose": "Zavřít nabídku",
     "occupationalProfile": "Profesní profil",
-    "cde-blog": "CDE Blog"
+    "cde-blog": "CDE Blog",
+    "projectTitles": {
+      "ems": "Předpověď průtoku řeky Ems pomocí strojového učení: srovnání modelů",
+      "hebron": "Analýza změn krajinného pokryvu a využití půdy v guvernorátu Hebron",
+      "valencia": "Mapování povodně ve Valencii v říjnu 2024 pomocí optických a radarových snímků",
+      "darling": "Předpověď průtoku australské řeky Darling pomocí CNN-LSTM a rastrových hydrometeorologických dat",
+      "reef": "Vliv pěstování cukrové třtiny na přísun živin do Velkého bariérového útesu a na jeho ekosystém",
+      "floodMl": "Mapování rozsahu a hloubky záplav u stanice Einen na řece Ems pomocí strojového učení a GIS",
+      "alps": "Jak tání permafrostu zvyšuje riziko svahových pohybů v Alpách"
+    }
   }
 }
