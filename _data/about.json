@@ -51,6 +51,8 @@
   ],
   "locales": {
     "en": {
+      "spinPause": "Pause globe rotation",
+      "spinPlay": "Resume globe rotation",
       "intro": "I’m a geographer and Erasmus Mundus scholar from the Allgäu, currently studying for the Copernicus Master in Digital Earth. My main interests are hydrology, remote sensing and natural disaster management. I also serve as a student representative for the programme.",
       "title": "My academic stations",
       "hint": "Choose a university to fly there, or drag to turn the globe.",
@@ -115,6 +117,8 @@
       "photoClose": "Close photo"
     },
     "de": {
+      "spinPause": "Globusrotation pausieren",
+      "spinPlay": "Globusrotation fortsetzen",
       "intro": "Ich komme aus dem Allgäu und bin Geograph. Mit einem Erasmus-Mundus-Stipendium studiere ich im Copernicus Master in Digital Earth. Besonders interessieren mich Hydrologie, Fernerkundung und der Umgang mit Naturkatastrophen. Im Studiengang vertrete ich auch die Studierenden.",
       "title": "Mein akademischer Weg",
       "hint": "Wähle eine Hochschule aus, um sie auf dem Globus zu erkunden. Du kannst den Globus auch mit der Maus oder dem Finger drehen.",
@@ -179,6 +183,8 @@
       "photoClose": "Foto schließen"
     },
     "it": {
+      "spinPause": "Metti in pausa la rotazione",
+      "spinPlay": "Riprendi la rotazione",
       "intro": "Vengo dall’Allgäu, in Germania, e ho una laurea in geografia. Ora frequento il Copernicus Master in Digital Earth con una borsa di studio Erasmus Mundus. Mi interessano soprattutto l’idrologia, il telerilevamento e la gestione dei disastri naturali. Nel programma ricopro anche il ruolo di rappresentante degli studenti.",
       "title": "Il mio percorso accademico",
       "hint": "Seleziona un’università per raggiungerla sul globo. Puoi anche trascinare il globo per ruotarlo.",
@@ -243,6 +249,8 @@
       "photoClose": "Chiudi foto"
     },
     "cs": {
+      "spinPause": "Pozastavit otáčení glóbu",
+      "spinPlay": "Obnovit otáčení glóbu",
       "intro": "Pocházím z bavorského Allgäu a vystudoval jsem geografii. Nyní díky stipendiu Erasmus Mundus studuji magisterský program Copernicus Master in Digital Earth. Nejvíc mě zajímá hydrologie, dálkový průzkum Země a zvládání přírodních katastrof. V programu také zastupuji studenty.",
       "title": "Moje studium a výzkum",
       "hint": "Vyber univerzitu a glóbus se k ní otočí. Glóbus můžeš otáčet i tažením myší nebo prstem.",
@@ -307,6 +315,8 @@
       "photoClose": "Zavřít fotografii"
     },
     "zh-CN": {
+      "spinPause": "暂停地球旋转",
+      "spinPlay": "继续地球旋转",
       "intro": "我来自德国阿尔高，本科学的是地理。目前，我获得伊拉斯谟世界奖学金资助，正在攻读 Copernicus Master in Digital Earth 硕士项目。我主要关注水文学、遥感和自然灾害管理。我也担任该项目的学生代表。",
       "title": "我的求学与研究经历",
       "hint": "选择一所大学，地球仪就会转向那里。也可以用鼠标或手指拖动，自由旋转地球仪。",

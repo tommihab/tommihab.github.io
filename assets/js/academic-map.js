@@ -40,6 +40,34 @@
       point: [p.label[1], p.label[0]], rank: p.rank
     })).sort((a, b) => a.rank - b.rank);
     const maxZoom = 24;
+    const spinToggle = atlas.querySelector(".academic-spin");
+    let spinPaused = false, inView = false, lastSpin = 0, spinFrame = 0;
+    const hoverPointer = matchMedia("(hover: hover) and (pointer: fine)");
+
+    function spin(now) {
+      spinFrame = 0;
+      if (!inView || document.hidden || reducedMotion.matches || spinPaused) return;
+      const elapsed = lastSpin ? Math.min(now - lastSpin, 50) : 0;
+      lastSpin = now;
+      if (elapsed && zoom <= 1 && !flight && !drag && baseRadius &&
+          !(hoverPointer.matches && globe.matches(":hover")) && !globe.matches(":focus-within")) {
+        center = [((center[0] - elapsed * .006 + 540) % 360) - 180, center[1]];
+        draw();
+      }
+      spinFrame = requestAnimationFrame(spin);
+    }
+
+    function syncSpin() {
+      cancelAnimationFrame(spinFrame);
+      lastSpin = 0;
+      spinToggle.hidden = reducedMotion.matches;
+      spinToggle.textContent = spinPaused ? "▶" : "Ⅱ";
+      spinToggle.setAttribute("aria-label", spinPaused ? spinToggle.dataset.play : spinToggle.dataset.pause);
+      spinToggle.title = spinToggle.getAttribute("aria-label");
+      spinFrame = inView && !document.hidden && !reducedMotion.matches && !spinPaused
+        ? requestAnimationFrame(spin) : 0;
+    }
+
     let center = overview, zoom = 1, active = 0, flight = 0;
     let width, height, baseRadius, drag;
     const clamp = (n, low, high) => Math.max(low, Math.min(high, n));
@@ -246,6 +274,13 @@
     selectStation(0, false);
     resize();
     new ResizeObserver(resize).observe(globe);
+    spinToggle.addEventListener("click", () => { spinPaused = !spinPaused; syncSpin(); });
+    reducedMotion.addEventListener("change", syncSpin);
+    document.addEventListener("visibilitychange", syncSpin);
+    new IntersectionObserver(([entry]) => {
+      inView = entry.isIntersecting;
+      syncSpin();
+    }).observe(globe);
   } catch (error) {
     atlas.hidden = places.hidden = controls.hidden = hint.hidden = true;
     section.classList.remove("is-interactive");

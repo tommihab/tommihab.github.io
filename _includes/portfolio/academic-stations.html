@@ -14,6 +14,8 @@
         <button type="button" class="academic-zoom-out" aria-label="{{ about.zoomOut | escape }}" title="{{ about.zoomOut | escape }}">−</button>
       </div>
       <button class="academic-overview" type="button">{{ about.overview | escape }}</button>
+      <button class="academic-spin" type="button" hidden
+              data-pause="{{ about.spinPause | escape }}" data-play="{{ about.spinPlay | escape }}"></button>
       <a class="academic-credit" href="https://www.naturalearthdata.com/">Natural Earth</a>
     </div>
     <nav class="academic-places" aria-labelledby="academic-heading" hidden></nav>

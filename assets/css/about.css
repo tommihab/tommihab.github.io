@@ -218,3 +218,17 @@
   white-space: normal;
   text-align: center;
 }
+
+.academic-spin {
+  position: absolute;
+  bottom: .55rem;
+  left: .65rem;
+  min-width: 2.45rem;
+  min-height: 2.45rem;
+  border: 1px solid #94b5b69c;
+  border-radius: .3rem;
+  color: #fff;
+  background: #13303cf5;
+  cursor: pointer;
+}
+.academic-spin:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
