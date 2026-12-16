@@ -142,7 +142,7 @@
       ctx.clearRect(0, 0, width, height);
       ctx.beginPath();
       ctx.arc(x, y, r, 0, 2 * Math.PI);
-      ctx.fillStyle = "#74a4a8"; ctx.fill();
+      ctx.fillStyle = "#5b9096"; ctx.fill();
       drawGeography(world, "#dceade", "#789b89", .65);
       drawGeography(grid, null, "rgba(232,247,241,.35)", .65);
       const light = ctx.createRadialGradient(x - r * .27, y - r * .32, r * .08, x, y, r);
