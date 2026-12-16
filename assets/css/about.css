@@ -228,6 +228,21 @@
   background: #13303cf5;
   cursor: pointer;
 }
+.academic-spin::before {
+  content: "";
+  display: block;
+  margin: auto;
+  width: .58rem;
+  height: .72rem;
+  border-inline: .16rem solid currentColor;
+}
+.academic-spin[data-paused="true"]::before {
+  width: 0;
+  height: 0;
+  border: .38rem solid transparent;
+  border-right: 0;
+  border-left: .58rem solid currentColor;
+}
 .academic-spin:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 
 /* Keep the station text below both columns. */

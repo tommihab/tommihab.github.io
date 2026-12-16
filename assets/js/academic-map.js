@@ -49,7 +49,7 @@
       const elapsed = lastSpin ? Math.min(now - lastSpin, 50) : 0;
       lastSpin = now;
       if (elapsed && zoom <= 1 && !flight && !drag && baseRadius &&
-          !globe.matches(":focus-within")) {
+          !globe.querySelector(".academic-marker:focus-visible")) {
         center = [((center[0] - elapsed * .006 + 540) % 360) - 180, center[1]];
         draw();
       }
@@ -60,7 +60,7 @@
       cancelAnimationFrame(spinFrame);
       lastSpin = 0;
       spinToggle.hidden = reducedMotion.matches;
-      spinToggle.textContent = spinPaused ? "▶" : "Ⅱ";
+      spinToggle.dataset.paused = String(spinPaused);
       spinToggle.setAttribute("aria-label", spinPaused ? spinToggle.dataset.play : spinToggle.dataset.pause);
       spinToggle.title = spinToggle.getAttribute("aria-label");
       spinFrame = inView && !document.hidden && !reducedMotion.matches && !spinPaused
@@ -273,9 +273,16 @@
       rotate(drag[0] - event.clientX, event.clientY - drag[1]);
       drag = [event.clientX, event.clientY];
     });
-    canvas.addEventListener("lostpointercapture", () => {
-      drag = null; globe.classList.remove("is-dragging");
-    });
+    function endDrag(event) {
+      if (!drag || !event.isPrimary) return;
+      drag = null;
+      lastSpin = 0;
+      globe.classList.remove("is-dragging");
+    }
+
+    canvas.addEventListener("pointerup", endDrag);
+    canvas.addEventListener("pointercancel", endDrag);
+    canvas.addEventListener("lostpointercapture", endDrag);
     globe.addEventListener("keydown", event => {
       if (event.target !== globe) return;
       const steps = { ArrowLeft: [-30, 0], ArrowRight: [30, 0], ArrowUp: [0, 30], ArrowDown: [0, -30] };
