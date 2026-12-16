@@ -114,7 +114,7 @@
 {% endif %}
 {% if page.portfolio_route == 'home' %}
   <script defer src="{{ '/assets/vendor/d3-7.9.0/d3.min.js' | relative_url }}"></script>
-  <script defer src="{{ '/assets/js/academic-map.js' | relative_url }}"></script>
+  <script defer src="{{ '/assets/js/academic-map.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 {% endif %}
 {% if page.portfolio_route == 'about' %}
   <script defer src="{{ '/assets/js/about-photos.js' | relative_url }}"></script>
