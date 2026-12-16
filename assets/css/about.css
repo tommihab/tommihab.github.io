@@ -12,15 +12,12 @@
   position: relative;
   isolation: isolate;
   overflow: hidden;
-  border: 1px solid var(--line);
-  border-radius: .45rem;
 }
 .academic-map {
   isolation: isolate;
   position: relative;
-  height: clamp(22rem, 51vw, 29rem);
+  height: clamp(16rem, 59vw, 27rem);
   overflow: hidden;
-  background: radial-gradient(ellipse at 42% 34%, #204655, #102b38 64%, #0c202a);
   cursor: grab;
 }
 .academic-map.is-dragging { cursor: grabbing; }
@@ -232,3 +229,22 @@
   cursor: pointer;
 }
 .academic-spin:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+/* Keep the station text below both columns. */
+@media (min-width: 900px) {
+  .academic-story.is-interactive {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    column-gap: clamp(.85rem, 2.5vw, 2rem);
+    align-items: center;
+  }
+  .academic-story > :is(h2, .academic-hint, .academic-chapters, .academic-controls) {
+    grid-column: 1 / -1;
+  }
+  .academic-map { height: clamp(20rem, 33vw, 27rem); }
+  .academic-places {
+    display: grid;
+    margin: .75rem 0;
+  }
+  .academic-story.is-interactive .academic-chapters { margin-top: .9rem; }
+}
