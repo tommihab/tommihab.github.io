@@ -100,7 +100,7 @@
   font-size: .86rem;
   cursor: pointer;
 }
-.academic-overview { position: absolute; top: 5.45rem; left: .65rem; box-shadow: 0 1px 3px #173a3e26; }
+.academic-overview { position: absolute; top: .65rem; left: 3.2rem; box-shadow: 0 1px 3px #173a3e26; }
 .academic-places { display: flex; gap: .35rem; flex-wrap: wrap; margin: .75rem 0; }
 .academic-places [aria-pressed="true"] { background: var(--accent); color: white; border-color: var(--accent); }
 .academic-story button:hover:enabled { border-color: var(--accent); }
