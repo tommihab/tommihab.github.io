@@ -42,7 +42,6 @@
     const maxZoom = 24;
     const spinToggle = atlas.querySelector(".academic-spin");
     let spinPaused = false, inView = false, lastSpin = 0, spinFrame = 0;
-    const hoverPointer = matchMedia("(hover: hover) and (pointer: fine)");
 
     function spin(now) {
       spinFrame = 0;
@@ -50,7 +49,7 @@
       const elapsed = lastSpin ? Math.min(now - lastSpin, 50) : 0;
       lastSpin = now;
       if (elapsed && zoom <= 1 && !flight && !drag && baseRadius &&
-          !(hoverPointer.matches && globe.matches(":hover")) && !globe.matches(":focus-within")) {
+          !globe.matches(":focus-within")) {
         center = [((center[0] - elapsed * .006 + 540) % 360) - 180, center[1]];
         draw();
       }
