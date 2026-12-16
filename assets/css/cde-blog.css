@@ -31,12 +31,24 @@
   transition: opacity .95s ease, transform .95s cubic-bezier(.16,.7,.25,1);
 }
 .cde-card {
+  position: relative;
   display: flex;
   align-items: center;
   overflow: hidden;
   border: 1px solid var(--cde-border);
   border-radius: 1rem;
   background: var(--cde-card);
+}
+@media (hover: hover) {
+  .cde-card:hover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border: 2px solid var(--portfolio-accent);
+    border-radius: inherit;
+    pointer-events: none;
+  }
 }
 .cde-card-copy { flex: 1; padding: 1.2rem 1rem; min-width: 0; }
 .page__content .cde-card h2 {
