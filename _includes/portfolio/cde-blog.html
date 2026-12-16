@@ -18,9 +18,13 @@
           {% endif %}
         </div>
         {% if activity.image %}
-        <figure class="cde-card-image">
-          <img src="{{ activity.image | relative_url }}" alt="{{ activity.alt | escape }}" loading="lazy" decoding="async" style="object-position: {{ activity.position | default: 'center' | escape }}">
-        </figure>
+        {% if activity.id == 'krampus' %}
+        <div class="cde-card-image cde-card-image--krampus">
+          <img src="{{ activity.image | relative_url }}" alt="{{ activity.alt | escape }}" loading="lazy" decoding="async">
+        </div>
+        {% else %}
+        <img class="cde-card-image" src="{{ activity.image | relative_url }}" alt="{{ activity.alt | escape }}" loading="lazy" decoding="async">
+        {% endif %}
         {% else %}
         <div class="cde-card-image cde-card-image--pending">
           <span>{{ blog.photoPending | escape }}</span>
