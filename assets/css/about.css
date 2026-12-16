@@ -66,7 +66,7 @@
 }
 .academic-marker[aria-pressed="true"] span,
 .academic-marker:hover span, .academic-marker:focus-visible span { opacity: 1; }
-.academic-zoom { position: absolute; top: .65rem; left: .65rem; display: grid; gap: .2rem; }
+.academic-zoom { position: absolute; top: 3.35rem; left: .65rem; display: grid; gap: .2rem; }
 .academic-atlas .academic-zoom button,
 .academic-atlas .academic-overview {
   border: 1px solid #94b5b69c;
@@ -79,8 +79,8 @@
 .academic-zoom button:disabled { opacity: .6; cursor: default; }
 .page__content .academic-credit {
   position: absolute;
-  bottom: 1.05rem;
-  left: 3.55rem;
+  bottom: .4rem;
+  left: .65rem;
   padding: 0 .35em;
   border-radius: .2rem;
   color: white;
@@ -100,7 +100,7 @@
   font-size: .86rem;
   cursor: pointer;
 }
-.academic-overview { position: absolute; top: .65rem; left: 3.2rem; box-shadow: 0 1px 3px #173a3e26; }
+.academic-overview { position: absolute; top: .65rem; left: .65rem; box-shadow: 0 1px 3px #173a3e26; }
 .academic-places { display: flex; gap: .35rem; flex-wrap: wrap; margin: .75rem 0; }
 .academic-places [aria-pressed="true"] { background: var(--accent); color: white; border-color: var(--accent); }
 .academic-story button:hover:enabled { border-color: var(--accent); }
@@ -218,7 +218,7 @@
 
 .academic-spin {
   position: absolute;
-  bottom: .55rem;
+  bottom: 1.75rem;
   left: .65rem;
   min-width: 2.45rem;
   min-height: 2.45rem;
