@@ -50,7 +50,7 @@
     pointer-events: none;
   }
 }
-.cde-card-copy { flex: 1; padding: 1.2rem 1rem; min-width: 0; }
+.cde-card-copy { flex: 1; padding: 1.35rem 1.4rem; min-width: 0; }
 .page__content .cde-card h2 {
   margin: .4rem 0 .65rem;
   padding: 0;
@@ -98,7 +98,7 @@ html[data-theme="dark"] .cde-journal {
 }
 @media (max-width: 767px) {
   .cde-card { flex-direction: column; align-items: stretch; }
-  .cde-card-copy { padding: 1rem 1.1rem; }
+  .cde-card-copy { padding: 1.2rem 1.3rem; }
   .cde-activity:nth-child(n) .cde-card-copy { order: 1; }
   .cde-activity:nth-child(n) .cde-card-image { order: 2; }
   .page__content .cde-card-image { align-self: flex-start; max-width: 100%; }
