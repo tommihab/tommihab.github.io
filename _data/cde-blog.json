@@ -79,7 +79,9 @@
         "id": "christmas-market",
         "label": "CDE life | 21 November 2026",
         "title": "Christmas market",
-        "text": "The Christmas market had barely opened before our CDE group turned up. We enjoyed the food and Glühwein, then kept the evening going together at a bar."
+        "text": "The Christmas market had barely opened before our CDE group turned up. We enjoyed the food and Glühwein, then kept the evening going together at a bar.",
+        "image": "/assets/images/Christmas market.jpg",
+        "alt": "Christmas market in Salzburg"
       },
       {
         "id": "thanksgiving",
@@ -196,7 +198,9 @@
         "id": "christmas-market",
         "label": "CDE-Leben | 21. November 2026",
         "title": "Weihnachtsmarkt",
-        "text": "Kaum hatte der Weihnachtsmarkt geöffnet, war auch unsere CDE-Gruppe dort. Nach gutem Essen und Glühwein beschlossen wir, den Abend gemeinsam in einer Bar fortzusetzen."
+        "text": "Kaum hatte der Weihnachtsmarkt geöffnet, war auch unsere CDE-Gruppe dort. Nach gutem Essen und Glühwein beschlossen wir, den Abend gemeinsam in einer Bar fortzusetzen.",
+        "image": "/assets/images/Christmas market.jpg",
+        "alt": "Weihnachtsmarkt in Salzburg"
       },
       {
         "id": "thanksgiving",
@@ -313,7 +317,9 @@
         "id": "christmas-market",
         "label": "Vita nel CDE | 21 novembre 2026",
         "title": "Mercatino di Natale",
-        "text": "Non abbiamo aspettato molto dopo l’apertura del mercatino di Natale per andarci con il gruppo CDE. Dopo aver mangiato e bevuto un po’ di Glühwein, abbiamo deciso di proseguire la serata insieme in un bar."
+        "text": "Non abbiamo aspettato molto dopo l’apertura del mercatino di Natale per andarci con il gruppo CDE. Dopo aver mangiato e bevuto un po’ di Glühwein, abbiamo deciso di proseguire la serata insieme in un bar.",
+        "image": "/assets/images/Christmas market.jpg",
+        "alt": "Mercatino di Natale a Salisburgo"
       },
       {
         "id": "thanksgiving",
@@ -430,7 +436,9 @@
         "id": "christmas-market",
         "label": "Život v CDE | 21. listopadu 2026",
         "title": "Vánoční trhy",
-        "text": "Krátce po otevření vánočních trhů tam vyrazila i naše skupina CDE. Po dobrém jídle a svařáku jsme se rozhodli pokračovat ve společném večeru v baru."
+        "text": "Krátce po otevření vánočních trhů tam vyrazila i naše skupina CDE. Po dobrém jídle a svařáku jsme se rozhodli pokračovat ve společném večeru v baru.",
+        "image": "/assets/images/Christmas market.jpg",
+        "alt": "Vánoční trhy v Salcburku"
       },
       {
         "id": "thanksgiving",
@@ -547,7 +555,9 @@
         "id": "christmas-market",
         "label": "CDE 生活 | 2026年11月21日",
         "title": "圣诞集市",
-        "text": "圣诞集市刚开不久，我们的 CDE 小组就去逛了。吃了些东西、喝过热红酒 Glühwein 后，大家决定再一起去酒吧坐坐。"
+        "text": "圣诞集市刚开不久，我们的 CDE 小组就去逛了。吃了些东西、喝过热红酒 Glühwein 后，大家决定再一起去酒吧坐坐。",
+        "image": "/assets/images/Christmas market.jpg",
+        "alt": "萨尔茨堡圣诞集市"
       },
       {
         "id": "thanksgiving",

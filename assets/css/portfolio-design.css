@@ -58,7 +58,16 @@ html[data-theme="dark"] {
   }
 }
 .project-card-title { padding: 1rem; font-size: .92em; line-height: 1.4; }
-.project-grid.project-thesis { grid-template-columns: 1fr; }
+.project-grid.project-thesis { grid-template-columns: minmax(0, 1fr); max-width: 86%; }
+.project-image--hebron { overflow: hidden; }
+.project-image--hebron img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+  transform: scale(1.025);
+}
 .project-thesis .project-card { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: center; }
 .project-thesis .project-card-title { padding: clamp(1rem, 3vw, 2rem); font-size: clamp(1.1rem, 2vw, 1.45rem); color: var(--portfolio-ink); }
 .project-grid .project-card:focus-visible, .portfolio-home-links a:focus-visible { outline: 3px solid var(--portfolio-accent); outline-offset: 3px; }
@@ -66,7 +75,10 @@ html[data-theme="dark"] {
   .portfolio-home-intro { grid-template-columns: 1fr; }
   .portfolio-home-landscape { height: clamp(8rem, 32vw, 13rem); object-position: center 54%; }
 }
-@media (max-width: 500px) { .project-thesis .project-card { display: block; } }
+@media (max-width: 500px) {
+  .project-grid.project-thesis { max-width: 100%; }
+  .project-thesis .project-card { display: block; }
+}
 
 /* Keep navigation available and make the current section easy to recognise. */
 .masthead {
