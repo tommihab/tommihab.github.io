@@ -46,7 +46,7 @@
       {
         "id": "dfb-pokal-munich",
         "label": "Events | 28 October 2026",
-        "title": "DFB-Pokal football in Munich",
+        "title": "DFB Cup football in Munich",
         "text": "Our next football outing took us to Munich, where Bayern faced second-division side Magdeburg in the DFB-Pokal. A 6–1 win for Bayern gave us plenty of goals to watch.",
         "image": "/assets/images/DFB_Pokal.jpg",
         "alt": "DFB-Pokal football in Munich"
@@ -100,7 +100,7 @@
       {
         "id": "champions-league-munich",
         "label": "Events | 8 December 2026",
-        "title": "Champions League in Munich: Bayern–Prague",
+        "title": "Champions League in Munich: Bayern vs Prague",
         "text": "An early start on the public holiday gave us time to explore Munich and its Christmas markets before the match. After traditional Bavarian food at an Augustiner beer hall, we headed to the stadium for Champions League football. Slavia Prague’s historic 5–3 win over Bayern made it quite an evening to witness.",
         "image": "/assets/images/Championsleague_Munich.jpg",
         "alt": "Champions League in Munich: Bayern–Prague"
@@ -108,7 +108,7 @@
       {
         "id": "pre-christmas-get-together",
         "label": "CDE life | 18 December 2026",
-        "title": "Pre-Christmas get-together",
+        "title": "Christmas games night",
         "text": "Before everyone headed off for the Christmas break to travel or visit family, we got together for one last games night at a student's dormitory. We played table tennis, pool, Just Dance, and sang karaoke. It was a fun way to wrap up our first stretch of the CDE programme.",
         "image": "/assets/images/Christmas-Get_together.jpeg",
         "alt": "Pre-Christmas get-together"
@@ -163,7 +163,7 @@
       {
         "id": "dfb-pokal-munich",
         "label": "Veranstaltungen | 28. Oktober 2026",
-        "title": "DFB-Pokal in München",
+        "title": "Pokalspiel des DFB in München",
         "text": "In München sahen wir das DFB-Pokal-Spiel der Bayern gegen den Zweitligisten Magdeburg. Bayern gewann 6:1, an Toren mangelte es an diesem Abend also nicht.",
         "image": "/assets/images/DFB_Pokal.jpg",
         "alt": "DFB-Pokal in München"
@@ -171,7 +171,7 @@
       {
         "id": "halloween",
         "label": "CDE-Leben | 31. Oktober 2026",
-        "title": "Halloween-Party",
+        "title": "Halloweenfeier",
         "text": "Für eine Halloween-Party in der Wohnung eines Kommilitonen schlüpfte unser Jahrgang in gruselige Kostüme. Mit guter Musik und guter Gesellschaft wurde es ein schöner gemeinsamer Abend.",
         "image": "/assets/images/Halloween.jpg",
         "alt": "Halloween-Party"
@@ -201,7 +201,7 @@
       {
         "id": "thanksgiving",
         "label": "CDE-Leben | 28. November 2026",
-        "title": "CDE-Thanksgiving-Buffet",
+        "title": "Thanksgiving beim CDE",
         "text": "Barsha und Charlotte organisierten ein CDE-Thanksgiving-Buffet, zu dem alle ein traditionelles Gericht aus ihrem Heimatland mitbrachten. Das gemeinsame Essen fühlte sich fast wie ein Familienabend an. Gelacht wurde dabei reichlich.",
         "image": "/assets/images/Thanksgiving.JPG",
         "alt": "CDE-Buffet zu Thanksgiving"
@@ -217,7 +217,7 @@
       {
         "id": "champions-league-munich",
         "label": "Veranstaltungen | 8. Dezember 2026",
-        "title": "Champions League in München: Bayern–Prag",
+        "title": "Champions League in München: Bayern gegen Prag",
         "text": "Am Feiertag fuhren wir früh nach München, um die Stadt und ihre Weihnachtsmärkte zu erkunden. Nach bayerischem Essen in einem Augustiner-Brauhaus ging es zum Champions-League-Spiel. Der Abend endete mit einem historischen 5:3-Sieg von Slavia Prag gegen Bayern.",
         "image": "/assets/images/Championsleague_Munich.jpg",
         "alt": "Champions League in München: Bayern–Prag"
@@ -280,7 +280,7 @@
       {
         "id": "dfb-pokal-munich",
         "label": "Eventi | 28 ottobre 2026",
-        "title": "DFB-Pokal a Monaco",
+        "title": "Coppa di Germania a Monaco",
         "text": "Siamo andati a Monaco per vedere il Bayern contro il Magdeburgo, squadra di seconda divisione, in DFB-Pokal. Il Bayern ha vinto 6–1: di gol, quella sera, ne abbiamo visti parecchi.",
         "image": "/assets/images/DFB_Pokal.jpg",
         "alt": "DFB-Pokal a Monaco"
@@ -334,7 +334,7 @@
       {
         "id": "champions-league-munich",
         "label": "Eventi | 8 dicembre 2026",
-        "title": "Champions League a Monaco: Bayern–Praga",
+        "title": "Champions League a Monaco: Bayern contro Praga",
         "text": "Nel giorno festivo siamo partiti presto per Monaco, dove abbiamo visitato la città e i mercatini di Natale. Dopo un pasto bavarese in una birreria Augustiner, siamo andati alla partita di Champions League. La serata si è conclusa con una storica vittoria dello Slavia Praga sul Bayern per 5–3.",
         "image": "/assets/images/Championsleague_Munich.jpg",
         "alt": "Champions League a Monaco: Bayern–Praga"
@@ -397,7 +397,7 @@
       {
         "id": "dfb-pokal-munich",
         "label": "Akce | 28. října 2026",
-        "title": "DFB-Pokal v Mnichově",
+        "title": "Německý pohár v Mnichově",
         "text": "V Mnichově jsme sledovali zápas DFB-Pokalu mezi Bayernem a druholigovým Magdeburgem. Bayern vyhrál 6:1, takže o góly ten večer nouze nebyla.",
         "image": "/assets/images/DFB_Pokal.jpg",
         "alt": "DFB-Pokal v Mnichově"
@@ -451,7 +451,7 @@
       {
         "id": "champions-league-munich",
         "label": "Akce | 8. prosince 2026",
-        "title": "Liga mistrů v Mnichově: Bayern–Praha",
+        "title": "Liga mistrů v Mnichově: Bayern proti Slavii Praha",
         "text": "O svátku jsme brzy vyrazili do Mnichova, kde jsme si prošli město a vánoční trhy. Po bavorském jídle v pivnici Augustiner jsme zamířili na zápas Ligy mistrů. Večer skončil historickou výhrou Slavie Praha nad Bayernem 5:3.",
         "image": "/assets/images/Championsleague_Munich.jpg",
         "alt": "Liga mistrů v Mnichově: Bayern–Praha"
