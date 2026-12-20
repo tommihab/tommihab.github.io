@@ -4,6 +4,7 @@
 </div>
 <h2>{{ copy.projects }}</h2>
 <div class="project-grid">
+  <a class="project-card" href="{{ '/projects/blatten/' | relative_url }}"><span class="project-card-title">{{ copy.projectTitles.blatten | escape }}</span><span class="project-card-title">Google Earth Engine · Sentinel-2</span></a>
   <a class="project-card" href="{{ '/projects/hebron/' | relative_url }}"><img class="project-image" src="{{ '/assets/images/Full_tile_Building_change_detection_21_23.png' | relative_url }}" alt="" loading="lazy" decoding="async" style="width: 100%; object-fit: cover;"><span class="project-card-title">{{ copy.projectTitles.hebron | escape }}</span></a>
   <a class="project-card" href="{{ '/projects/valencia/' | relative_url }}"><span class="project-image valencia-preview"><img src="{{ '/assets/images/False_Colour_Sentinel2.png' | relative_url }}" alt="" loading="lazy" decoding="async"></span><span class="project-card-title">{{ copy.projectTitles.valencia | escape }}</span></a>
   <a class="project-card" href="{{ '/projects/darling/' | relative_url }}"><img class="project-image" src="{{ '/assets/images/Figure_2.png' | relative_url }}" alt="" loading="lazy" decoding="async" style="width: 100%; object-fit: contain; background: white;"><span class="project-card-title">{{ copy.projectTitles.darling | escape }}</span></a>

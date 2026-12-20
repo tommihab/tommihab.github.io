@@ -38,7 +38,8 @@
       "darling": "CNN-LSTM discharge forecasting of the Darling River, Australia, using gridded hydrometeorological data",
       "reef": "The impact of sugarcane cultivation on nutrient input into the Great Barrier Reef and its consequences for the ecosystem",
       "floodMl": "Mapping Flood Extent and Depth at Einen (Ems) with Machine Learning and GIS",
-      "alps": "How climate change is increasing the risk of gravitational mass movements in the Alps due to thawing permafrost"
+      "alps": "How climate change is increasing the risk of gravitational mass movements in the Alps due to thawing permafrost",
+      "blatten": "Mapping landscape change after the Blatten glacier collapse"
     }
   },
   "de": {
@@ -80,7 +81,8 @@
       "darling": "Abflussvorhersage am Darling River in Australien mit CNN-LSTM und hydrometeorologischen Rasterdaten",
       "reef": "Einfluss des Zuckerrohranbaus auf den Nährstoffeintrag ins Great Barrier Reef und Folgen für das Ökosystem",
       "floodMl": "Kartierung von Überschwemmungsflächen und Wassertiefen bei Einen an der Ems mit maschinellem Lernen und GIS",
-      "alps": "Wie tauender Permafrost das Risiko gravitativer Massenbewegungen in den Alpen erhöht"
+      "alps": "Wie tauender Permafrost das Risiko gravitativer Massenbewegungen in den Alpen erhöht",
+      "blatten": "Kartierung der Landschaftsveränderungen nach dem Gletscherabbruch bei Blatten"
     }
   },
   "zh-CN": {
@@ -122,7 +124,8 @@
       "darling": "利用 CNN-LSTM 和网格化水文气象数据预测澳大利亚达令河流量",
       "reef": "甘蔗种植对大堡礁营养盐输入及其生态系统的影响",
       "floodMl": "利用机器学习和 GIS 绘制埃姆斯河艾嫩站附近的洪水淹没范围和水深",
-      "alps": "多年冻土融化如何增加阿尔卑斯山区的重力型块体运动风险"
+      "alps": "多年冻土融化如何增加阿尔卑斯山区的重力型块体运动风险",
+      "blatten": "布拉滕冰川崩塌后的景观变化制图"
     }
   },
   "it": {
@@ -164,7 +167,8 @@
       "darling": "Previsione della portata del fiume Darling in Australia con CNN-LSTM e dati idrometeorologici su griglia",
       "reef": "Effetti della coltivazione della canna da zucchero sull’apporto di nutrienti alla Grande Barriera Corallina e sul suo ecosistema",
       "floodMl": "Mappatura delle aree inondate e della profondità dell’acqua a Einen, sul fiume Ems, con apprendimento automatico e GIS",
-      "alps": "Come il disgelo del permafrost aumenta il rischio di movimenti di massa nelle Alpi"
+      "alps": "Come il disgelo del permafrost aumenta il rischio di movimenti di massa nelle Alpi",
+      "blatten": "Mappatura dei cambiamenti del paesaggio dopo il crollo del ghiacciaio a Blatten"
     }
   },
   "cs": {
@@ -206,7 +210,8 @@
       "darling": "Předpověď průtoku australské řeky Darling pomocí CNN-LSTM a rastrových hydrometeorologických dat",
       "reef": "Vliv pěstování cukrové třtiny na přísun živin do Velkého bariérového útesu a na jeho ekosystém",
       "floodMl": "Mapování rozsahu a hloubky záplav u stanice Einen na řece Ems pomocí strojového učení a GIS",
-      "alps": "Jak tání permafrostu zvyšuje riziko svahových pohybů v Alpách"
+      "alps": "Jak tání permafrostu zvyšuje riziko svahových pohybů v Alpách",
+      "blatten": "Mapování změn krajiny po zřícení ledovce u Blattenu"
     }
   }
 }
