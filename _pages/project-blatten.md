@@ -10,6 +10,8 @@ classes: project-detail
 
 On 28 May 2025, the Birch Glacier collapsed above Blatten, Switzerland. Rock, ice and debris blocked the Lonza River, forming a lake behind the debris dam. I used Google Earth Engine and Sentinel-2 imagery to compare the landscape before and after the collapse and track changes in surface water over time.
 
+[Open the analysis in Google Earth Engine Code Editor](https://code.earthengine.google.com/70189abe50cbc179ea910289f541e48b)
+
 ## Comparing the landscape before and after
 
 I built a swipe map with true-colour Sentinel-2 images from 18 and 30 May 2025. It shows where debris covered the valley floor, where vegetation was lost and where water accumulated behind the blockage. A second view uses a date slider to explore imagery from May 2025 to December 2026 and switch between natural colour, colour infrared, shortwave infrared, NDVI, NDWI and the Bare Soil Index.
