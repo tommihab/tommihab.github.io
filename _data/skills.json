@@ -1,27 +1,38 @@
 {
   "tools": [
     [
-      "Sentinel · Landsat",
-      "SNAP · Google Earth Engine",
-      "eCognition · EnMAP"
+      "Sentinel",
+      "Landsat",
+      "SNAP",
+      "Google Earth Engine",
+      "eCognition",
+      "EnMAP"
     ],
     [
-      "ArcGIS Pro · QGIS",
-      "R · SPSS",
+      "ArcGIS Pro",
+      "QGIS",
+      "R",
+      "SPSS",
       "Metashape"
     ],
     [
       "Python",
-      "Random Forest · LSTM · CNN-LSTM",
-      "SAM3 · DINOv3"
+      "Random Forest",
+      "LSTM",
+      "CNN-LSTM",
+      "SAM3",
+      "DINOv3"
     ],
     [
       "ArcGIS Pro",
       "Canva"
     ],
     [
-      "Web of Science · Scopus · IEEE",
-      "Citavi · Zotero"
+      "Web of Science",
+      "Scopus",
+      "IEEE",
+      "Citavi",
+      "Zotero"
     ],
     []
   ],
