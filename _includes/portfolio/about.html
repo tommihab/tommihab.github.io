@@ -16,7 +16,7 @@
     {% for photo in site.data.about.photos %}
       {% assign description = about.photoDescriptions[forloop.index0] %}
       <a href="{{ photo.path | relative_url }}" style="--photo-position: {{ photo.position | escape }}">
-        <img src="{{ photo.path | relative_url }}" alt="{{ description | escape }}" loading="lazy" decoding="async">
+        <img src="{{ photo.thumbnail | default: photo.path | relative_url }}" alt="{{ description | escape }}" loading="lazy" decoding="async">
       </a>
     {% endfor %}
   </div>

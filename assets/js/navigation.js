@@ -76,6 +76,42 @@
     document.head.append(style);
   }
   let pending = null, queued = null, switching = false;
+  const prefetched = new Map();
+  const hinted = new Set();
+  let hoverTimer;
+
+  function warmLink(a) {
+    if (!a || navigator.connection?.saveData || /(^|-)2g$/.test(navigator.connection?.effectiveType || "")) return;
+    const url = new URL(a.href);
+    if (url.origin !== location.origin || url.search || url.hash) return;
+    if (a.closest(".portfolio-languages")) {
+      // Keep Jekyll's translated pages and warm the selected language document.
+      if (path(url) === current || hinted.has(url.href)) return;
+      hinted.add(url.href);
+      const hint = document.createElement("link");
+      hint.rel = "prefetch";
+      hint.as = "document";
+      hint.href = url.href;
+      document.head.append(hint);
+      return;
+    }
+    const key = pageKey(url);
+    if (!routes.has(key) || pages.has(key) || prefetched.has(key)) return;
+    const request = fetch(url.href, { priority: "low" }).then(response => {
+      if (!response.ok) throw new Error("Page unavailable");
+      return response.text();
+    }).catch(() => { prefetched.delete(key); return null; });
+    prefetched.set(key, request);
+  }
+
+  nav.addEventListener("pointerover", event => {
+    if (event.pointerType === "touch") return;
+    clearTimeout(hoverTimer);
+    const a = event.target.closest("a[href]");
+    if (a) hoverTimer = setTimeout(() => warmLink(a), 100);
+  });
+  nav.addEventListener("pointerout", () => clearTimeout(hoverTimer));
+  nav.addEventListener("focusin", event => warmLink(event.target.closest("a[href]")));
 
   async function loadAssets(doc, url, kind) {
     const selector = kind === "style" ? "link[rel=stylesheet]" : "script[src]";
@@ -123,9 +159,15 @@
     try {
       let page = pages.get(key), nextDoc;
       if (!page) {
-        const response = await fetch(url.href, { signal: controller.signal });
-        if (!response.ok) throw new Error("Page unavailable");
-        nextDoc = new DOMParser().parseFromString(await response.text(), "text/html");
+        let html = prefetched.has(key) ? await prefetched.get(key) : null;
+        if (!html) {
+          const response = await fetch(url.href, { signal: controller.signal });
+          if (!response.ok) throw new Error("Page unavailable");
+          html = await response.text();
+        }
+        if (controller.signal.aborted) return;
+        prefetched.delete(key);
+        nextDoc = new DOMParser().parseFromString(html, "text/html");
         const article = nextDoc.querySelector("#main > .page");
         if (!article || !nextDoc.querySelector("#main > .sidebar") ||
             nextDoc.documentElement.lang !== document.documentElement.lang) throw new Error("Different layout");

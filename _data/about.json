@@ -394,14 +394,17 @@
   "photos": [
     {
       "path": "/assets/images/20260614_093422.jpg",
+      "thumbnail": "/assets/images/optimized/about-20260614_093422.jpg",
       "position": "18% 50%"
     },
     {
       "path": "/assets/images/20260430_173203.jpg",
+      "thumbnail": "/assets/images/optimized/about-20260430_173203.jpg",
       "position": "65% 58%"
     },
     {
       "path": "/assets/images/20260920_150828.jpg",
+      "thumbnail": "/assets/images/optimized/about-20260920_150828.jpg",
       "position": "28% 72%"
     },
     {
@@ -410,10 +413,12 @@
     },
     {
       "path": "/assets/images/Bild1.jpg",
+      "thumbnail": "/assets/images/optimized/about-Bild1.jpg",
       "position": "35% 50%"
     },
     {
       "path": "/assets/images/Bild2.jpg",
+      "thumbnail": "/assets/images/optimized/about-Bild2.jpg",
       "position": "48% 20%"
     }
   ]

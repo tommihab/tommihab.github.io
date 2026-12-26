@@ -1,6 +1,6 @@
 (async function () {
   const section = document.querySelector(".academic-story");
-  if (!section || !window.d3) return;
+  if (!section) return;
   const atlas = section.querySelector(".academic-atlas");
   const globe = atlas.querySelector(".academic-map");
   const canvas = globe.querySelector("canvas");
@@ -23,7 +23,26 @@
   }));
 
   try {
-    const response = await fetch(globe.dataset.geography);
+    // Load the world map and its renderer only when the academic section is near the viewport.
+    if ("IntersectionObserver" in window) {
+      await new Promise(resolve => {
+        const observer = new IntersectionObserver(entries => {
+          if (entries.some(entry => entry.isIntersecting)) {
+            observer.disconnect();
+            resolve();
+          }
+        }, { rootMargin: "500px" });
+        observer.observe(section);
+      });
+    }
+    const loadD3 = () => window.d3 ? Promise.resolve() : new Promise((resolve, reject) => {
+      const script = document.createElement("script");
+      script.src = globe.dataset.d3;
+      script.onload = resolve;
+      script.onerror = reject;
+      document.head.append(script);
+    });
+    const [response] = await Promise.all([fetch(globe.dataset.geography), loadD3()]);
     if (!response.ok) return;
     const world = await response.json();
     // The midpoint of the two most distant stops shows both Europe and Australia.
@@ -45,7 +64,12 @@
 
     function spin(now) {
       spinFrame = 0;
-      if (!inView || document.hidden || reducedMotion.matches || spinPaused) return;
+      if (!inView || !section.isConnected || document.hidden || reducedMotion.matches || spinPaused) return;
+      // Cap passive rotation at roughly 30 frames per second.
+      if (lastSpin && now - lastSpin < 32) {
+        spinFrame = requestAnimationFrame(spin);
+        return;
+      }
       const elapsed = lastSpin ? Math.min(now - lastSpin, 50) : 0;
       lastSpin = now;
       if (elapsed && zoom <= 1 && !flight && !drag && baseRadius &&
@@ -297,7 +321,8 @@
 
     atlas.hidden = places.hidden = controls.hidden = hint.hidden = false;
     section.classList.add("is-interactive");
-    selectStation(0, false);
+    const defaultStation = stations.findIndex(s => s.chapter.id === "station-salzburg");
+    selectStation(defaultStation >= 0 ? defaultStation : 0, false);
     resize();
     new ResizeObserver(resize).observe(globe);
     spinToggle.addEventListener("click", () => { spinPaused = !spinPaused; syncSpin(); });
