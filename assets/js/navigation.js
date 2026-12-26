@@ -31,3 +31,173 @@
   });
   mobile.addEventListener("change", function () { setOpen(false); });
 })();
+
+
+/* Keep the portfolio shell in place when navigating between its main sections. */
+(function () {
+  const nav = document.querySelector(".portfolio-nav");
+  const main = document.querySelector("#main");
+  const initial = main?.querySelector(":scope > .page");
+  if (!nav || !initial || !main.querySelector(":scope > .sidebar") || !window.fetch) return;
+
+  const links = [...nav.querySelectorAll(".portfolio-nav-links a")];
+  const languages = [...nav.querySelectorAll(".portfolio-language-options a")];
+  const path = url => url.pathname.replace(/\/?$/, "/");
+  const routes = new Set(links.filter(a => a.origin === location.origin && !/\.pdf$/i.test(a.pathname))
+    .map(a => path(new URL(a.href))));
+  // Other layouts, language changes and standalone applications keep ordinary navigation.
+  const initialPath = path(new URL(location.href));
+  if (!routes.has(initialPath)) {
+    if (![...routes].some(route => route.endsWith("/projects/") && initialPath.startsWith(route))) return;
+    routes.add(initialPath);
+  }
+
+  const pageKey = url => path(url);
+  const pages = new Map();
+  const assets = new Set([...document.querySelectorAll("script[src], link[rel=stylesheet]")]
+    .map(el => new URL(el.getAttribute("src") || el.getAttribute("href"), location.href).pathname));
+  const routeStyle = doc => [...doc.head.querySelectorAll("style")]
+    .find(el => /\.page__content\s+\.header-link\s*\{\s*display:\s*none/.test(el.textContent));
+  const snapshot = (doc, article) => ({
+    article,
+    title: doc.title,
+    active: [...doc.querySelectorAll(".portfolio-nav-links a")].map(a => a.getAttribute("aria-current")),
+    languages: [...doc.querySelectorAll(".portfolio-language-options a")].map(a => a.getAttribute("href")),
+    hidePermalinks: !!routeStyle(doc),
+    scroll: 0
+  });
+  const firstUrl = new URL(location.href);
+  let current = pageKey(firstUrl);
+  let currentPage = snapshot(document, initial);
+  pages.set(current, currentPage);
+  let style = routeStyle(document);
+  if (!style) {
+    style = document.createElement("style");
+    document.head.append(style);
+  }
+  let pending = null, queued = null, switching = false;
+
+  async function loadAssets(doc, url, kind) {
+    const selector = kind === "style" ? "link[rel=stylesheet]" : "script[src]";
+    for (const source of doc.head.querySelectorAll(selector)) {
+      const address = new URL(source.getAttribute(kind === "style" ? "href" : "src"), url);
+      if (address.origin !== location.origin || assets.has(address.pathname)) continue;
+      if (!/\/assets\/(?:css\/(?:about|cde-blog)\.css|js\/(?:academic-map|about-photos|cde-blog)\.js|vendor\/d3-7\.9\.0\/d3\.min\.js)$/.test(address.pathname)) continue;
+      const element = document.createElement(kind === "style" ? "link" : "script");
+      const loaded = new Promise((resolve, reject) => {
+        element.onload = resolve;
+        element.onerror = reject;
+      });
+      if (kind === "style") {
+        element.rel = "stylesheet";
+        element.href = address.href;
+        const design = [...document.querySelectorAll("link[rel=stylesheet]")].find(el => el.href.includes("/portfolio-design.css"));
+        document.head.insertBefore(element, design || null);
+      } else {
+        element.src = address.href;
+        document.head.append(element);
+      }
+      try { await loaded; } catch (error) { element.remove(); throw error; }
+      assets.add(address.pathname);
+    }
+  }
+
+  function scrollToPage(url, back, page) {
+    if (back) { window.scrollTo(0, page.scroll); return; }
+    let anchor;
+    try { anchor = url.hash && document.getElementById(decodeURIComponent(url.hash.slice(1))); } catch (_) {}
+    if (anchor) anchor.scrollIntoView();
+    else window.scrollTo(0, 0);
+  }
+
+  async function navigate(url, back = false) {
+    if (switching) { queued = [url, back]; return; }
+    pending?.abort();
+    const controller = new AbortController();
+    pending = controller;
+    const key = pageKey(url);
+    if (key === current) {
+      scrollToPage(url, back, currentPage);
+      return;
+    }
+    try {
+      let page = pages.get(key), nextDoc;
+      if (!page) {
+        const response = await fetch(url.href, { signal: controller.signal });
+        if (!response.ok) throw new Error("Page unavailable");
+        nextDoc = new DOMParser().parseFromString(await response.text(), "text/html");
+        const article = nextDoc.querySelector("#main > .page");
+        if (!article || !nextDoc.querySelector("#main > .sidebar") ||
+            nextDoc.documentElement.lang !== document.documentElement.lang) throw new Error("Different layout");
+        page = snapshot(nextDoc, document.importNode(article, true));
+        await loadAssets(nextDoc, url, "style");
+      }
+      if (controller.signal.aborted) return;
+      switching = true;
+      currentPage.scroll = window.scrollY;
+      if (!back) history.pushState({ portfolio: true }, "", url.href);
+      currentPage.article.replaceWith(page.article);
+      currentPage = page;
+      current = key;
+      pages.set(key, page);
+      document.title = page.title;
+      links.forEach((a, i) => page.active[i] ? a.setAttribute("aria-current", page.active[i]) : a.removeAttribute("aria-current"));
+      languages.forEach((a, i) => { if (page.languages[i]) a.setAttribute("href", page.languages[i]); });
+      style.textContent = page.hidePermalinks ? ".page__content .header-link { display: none; }" : "";
+      if (nextDoc) {
+        // The original, route-specific scripts run once per visited section.
+        await loadAssets(nextDoc, url, "script");
+        if (!page.hidePermalinks) {
+          page.article.querySelectorAll(".page__content :is(h1,h2,h3,h4,h5,h6)[id]").forEach(heading => {
+            if (heading.querySelector(".header-link")) return;
+            const a = document.createElement("a");
+            a.className = "header-link";
+            a.href = "#" + heading.id;
+            a.title = "Permalink";
+            a.innerHTML = '<span class="sr-only">Permalink</span><i class="fas fa-link"></i>';
+            heading.append(a);
+          });
+        }
+      }
+      const heading = page.article.querySelector("h1") || page.article;
+      heading.setAttribute("tabindex", "-1");
+      heading.focus({ preventScroll: true });
+      scrollToPage(url, back, page);
+    } catch (error) {
+      if (!controller.signal.aborted) {
+        if (back || location.href === url.href) location.reload();
+        else location.assign(url.href);
+      }
+    } finally {
+      if (switching && pending === controller) {
+        switching = false;
+        if (queued) {
+          const next = queued;
+          queued = null;
+          navigate(...next);
+        }
+      }
+    }
+  }
+
+  // Wait for the initial theme and page scripts, then preserve their live DOM.
+  document.addEventListener("DOMContentLoaded", () => {
+    history.scrollRestoration = "manual";
+    document.addEventListener("click", event => {
+      const a = event.target.closest("a[href]");
+      if (!a || event.defaultPrevented || event.button !== 0 || event.metaKey ||
+          event.ctrlKey || event.shiftKey || event.altKey || a.hasAttribute("download") ||
+          (a.target && a.target !== "_self")) return;
+      const url = new URL(a.href);
+      if (url.origin !== location.origin || !routes.has(path(url)) ||
+          (url.search && url.search !== location.search) || pageKey(url) === current || a.closest(".portfolio-languages")) return;
+      event.preventDefault();
+      navigate(url);
+    });
+    window.addEventListener("popstate", () => {
+      const url = new URL(location.href);
+      if (routes.has(path(url)) && pageKey(url) !== current) navigate(url, true);
+      else if (!routes.has(path(url))) location.reload();
+    });
+  });
+})();
