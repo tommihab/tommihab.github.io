@@ -594,7 +594,7 @@ html[data-theme="dark"] .project-detail .page__content tbody tr:nth-child(even) 
 .portfolio-privacy-banner {
   position: fixed;
   z-index: 110;
-  inset-inline: max(1rem, calc((100% - 60rem) / 2));
+  inset-inline: max(1rem, calc((100% - 50rem) / 2));
   bottom: 1rem;
   padding: .6rem .9rem;
   border: 1px solid var(--portfolio-rule);
@@ -605,7 +605,7 @@ html[data-theme="dark"] .project-detail .page__content tbody tr:nth-child(even) 
   max-height: calc(100vh - 2rem);
   overflow-y: auto;
   font-size: .8rem;
-  line-height: 1.48;
+  line-height: 1.55;
 }
 .portfolio-privacy-banner h2 { font-size: .95rem; margin: 0 0 .18rem; color: inherit; }
 .portfolio-privacy-banner p { margin: 0 0 .25rem; }
