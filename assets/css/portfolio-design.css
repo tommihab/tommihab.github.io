@@ -505,3 +505,45 @@ html[data-theme="dark"] .portfolio-nav .portfolio-nav-links.has-sliding-halo::be
 html[data-theme="dark"] .portfolio-nav .portfolio-nav-links.has-sliding-halo a[aria-current="page"],
 html[data-theme="dark"] .portfolio-nav .portfolio-nav-links.has-sliding-halo a[aria-current="page"]:hover { background: transparent; }
 @media (prefers-reduced-motion: reduce) { .portfolio-nav .portfolio-nav-links.halo-animated::before { transition: none; } }
+
+
+/* Water quality project: readable, centred tables and responsive timelapse. */
+.water-quality-project .page__content table {
+  display: table;
+  width: 100%;
+  max-width: 760px;
+  margin: 1.5rem auto;
+  table-layout: auto;
+  border-collapse: collapse;
+  font-size: .9rem;
+}
+.water-quality-project .page__content :is(th,td) {
+  padding: .65rem .85rem;
+  vertical-align: middle;
+  border: 1px solid var(--portfolio-rule);
+}
+.water-quality-project .page__content thead th {
+  background: #dce8e5;
+  color: #1d383b;
+}
+.water-quality-project .page__content table:nth-of-type(2) :is(th,td):nth-child(n+3) {
+  min-width: 4.5rem;
+  white-space: nowrap;
+  text-align: center;
+}
+html[data-theme="dark"] .water-quality-project .page__content thead th {
+  background: #315459;
+  color: #f5faf8;
+}
+html[data-theme="dark"] .water-quality-project .page__content tbody td {
+  background: #223033;
+  color: #eef5f3;
+}
+html[data-theme="dark"] .water-quality-project .page__content tbody tr:nth-child(even) td {
+  background: #293d40;
+}
+.water-quality-project #reservoir-timelapse[hidden] { display: none !important; }
+@media (max-width: 600px) {
+  .water-quality-project .page__content table { display: block; overflow-x: auto; }
+  .water-quality-project .page__content :is(th,td) { padding: .5rem .65rem; }
+}
