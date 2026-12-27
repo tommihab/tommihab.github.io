@@ -288,7 +288,7 @@ body::before {
 
 @media (min-width: 1024px) {
   body {
-    --portfolio-sidebar-width: 230px;
+    --portfolio-sidebar-width: clamp(230px, 18vw, 280px);
     --portfolio-content-gap: clamp(1.5rem, 2.5vw, 2.5rem);
     --portfolio-canvas-width: min(1440px, calc(100% - clamp(3rem, 6vw, 7rem)));
   }
@@ -404,12 +404,29 @@ body::before {
 .sidebar .author__urls a .fa-github { color: #181717; }
 html[data-theme="dark"] .sidebar .author__urls a .fa-linkedin { color: #e4efed; }
 html[data-theme="dark"] .sidebar .author__urls a .fa-github { color: #fff; }
-.sidebar .author__urls a[href^="mailto:"] {
-  gap: .25rem;
-  padding-inline: .4rem;
-  font-size: .75rem;
-}
 .sidebar .author__urls a .label { min-width: 0; padding-inline-start: 0; overflow-wrap: anywhere; }
+
+/* The obfuscated email points to Contact (not mailto). Keep it on one line. */
+.sidebar .author__urls a:is([href^="mailto:"], :has(.fa-envelope)) {
+  gap: .22rem;
+  padding-inline: .35rem;
+  font-size: clamp(10px, 3.2vw, .75rem);
+  white-space: nowrap;
+}
+.sidebar .author__urls a:is([href^="mailto:"], :has(.fa-envelope)) .label {
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+@media (min-width: 1024px) {
+  .sidebar .author__urls > li:has(a[href^="mailto:"], .fa-envelope) {
+    container-type: inline-size;
+  }
+  .sidebar .author__urls a:is([href^="mailto:"], :has(.fa-envelope)) {
+    font-size: .62rem;
+    font-size: clamp(10px, calc((100cqi - 2.3rem) / 14.6), .79rem);
+  }
+}
 @media (min-width: 1024px) {
   #main .sidebar.sticky:has(.author__avatar) {
     max-height: none;
