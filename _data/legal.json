@@ -34,10 +34,10 @@
     "map_consent": {
       "settings": "Privacy settings",
       "title": "External map preferences",
-      "body": "Interactive maps from Google Earth Engine, Esri ArcGIS and the Hebron StoryMap may transmit your IP address and technical information to their providers, use cookies or similar storage and process data outside the EEA. Allow all maps, or decline and enable individual maps when you need them.",
+      "body": "External maps (Google Earth Engine, Esri ArcGIS, Hebron StoryMap) may share your IP address and technical data, use cookies or similar storage and process data outside the EEA. Allow all or enable maps individually.",
       "accept": "Accept all",
       "reject": "Reject optional",
-      "notice": "Your choice is saved in this browser for up to six months. You can change it at any time using Privacy settings in the footer.",
+      "notice": "Your choice is saved for up to six months; change it anytime in Privacy settings.",
       "privacy": "Privacy notice"
     }
   },
@@ -76,10 +76,10 @@
     "map_consent": {
       "settings": "Datenschutzeinstellungen",
       "title": "Einstellungen für externe Karten",
-      "body": "Interaktive Karten von Google Earth Engine, Esri ArcGIS und der Hebron StoryMap können deine IP-Adresse und technische Informationen an ihre Anbieter übermitteln, Cookies oder ähnliche Speichertechniken nutzen und Daten außerhalb des EWR verarbeiten. Erlaube alle Karten oder lehne ab und aktiviere einzelne Karten bei Bedarf.",
+      "body": "Externe Karten (Google Earth Engine, Esri ArcGIS, Hebron StoryMap) können IP-Adresse und technische Daten übermitteln, Cookies oder ähnliche Speichertechniken verwenden und Daten außerhalb des EWR verarbeiten. Erlaube alle oder aktiviere Karten einzeln.",
       "accept": "Alle akzeptieren",
       "reject": "Optionale ablehnen",
-      "notice": "Deine Auswahl wird bis zu sechs Monate in diesem Browser gespeichert. Du kannst sie jederzeit über die Datenschutzeinstellungen im Footer ändern.",
+      "notice": "Deine Wahl wird bis zu sechs Monate gespeichert und ist in den Datenschutzeinstellungen änderbar.",
       "privacy": "Datenschutzerklärung"
     }
   },
@@ -118,10 +118,10 @@
     "map_consent": {
       "settings": "Impostazioni privacy",
       "title": "Preferenze per le mappe esterne",
-      "body": "Le mappe interattive di Google Earth Engine, Esri ArcGIS e Hebron StoryMap possono trasmettere il tuo indirizzo IP e dati tecnici ai fornitori, utilizzare cookie o tecnologie simili e trattare dati fuori dallo SEE. Consenti tutte le mappe oppure rifiuta e attiva le singole mappe quando necessario.",
+      "body": "Le mappe esterne (Google Earth Engine, Esri ArcGIS, Hebron StoryMap) possono trasmettere IP e dati tecnici, usare cookie o tecnologie simili e trattare dati fuori dallo SEE. Consenti tutte le mappe o attivale singolarmente.",
       "accept": "Accetta tutto",
       "reject": "Rifiuta opzioni facoltative",
-      "notice": "La scelta viene salvata in questo browser per un massimo di sei mesi. Puoi modificarla in qualsiasi momento dalle impostazioni privacy nel piè di pagina.",
+      "notice": "La scelta è salvata fino a sei mesi e modificabile nelle impostazioni privacy.",
       "privacy": "Informativa sulla privacy"
     }
   },
@@ -160,10 +160,10 @@
     "map_consent": {
       "settings": "Nastavení soukromí",
       "title": "Nastavení externích map",
-      "body": "Interaktivní mapy Google Earth Engine, Esri ArcGIS a Hebron StoryMap mohou poskytovatelům předávat vaši IP adresu a technické údaje, používat cookies či podobné technologie a zpracovávat údaje mimo EHP. Povolte všechny mapy nebo je odmítněte a jednotlivé mapy aktivujte podle potřeby.",
+      "body": "Externí mapy (Google Earth Engine, Esri ArcGIS, Hebron StoryMap) mohou předávat IP adresu a technické údaje, používat cookies či podobné technologie a zpracovávat údaje mimo EHP. Povolte všechny mapy nebo je aktivujte jednotlivě.",
       "accept": "Přijmout vše",
       "reject": "Odmítnout volitelné",
-      "notice": "Volba se v tomto prohlížeči uloží až na šest měsíců. Kdykoli ji můžete změnit v nastavení soukromí v zápatí.",
+      "notice": "Volba se ukládá až na šest měsíců a lze ji změnit v nastavení soukromí.",
       "privacy": "Ochrana osobních údajů"
     }
   },
@@ -202,10 +202,10 @@
     "map_consent": {
       "settings": "隐私设置",
       "title": "外部地图偏好设置",
-      "body": "Google Earth Engine、Esri ArcGIS 和 Hebron StoryMap 的交互式地图可能向提供商传输您的 IP 地址及技术信息、使用 Cookie 或类似存储技术，并在欧洲经济区之外处理数据。您可以允许全部地图，或拒绝后按需单独启用地图。",
+      "body": "外部地图（Google Earth Engine、Esri ArcGIS、Hebron StoryMap）可能传输 IP 地址和技术数据、使用 Cookie 或类似存储技术，并在欧洲经济区之外处理数据。您可允许全部地图或逐一启用。",
       "accept": "全部接受",
       "reject": "拒绝可选内容",
-      "notice": "您的选择在此浏览器中保存最多六个月。您可以随时通过页脚的隐私设置进行更改。",
+      "notice": "您的选择保存最多六个月，可随时在隐私设置中更改。",
       "privacy": "隐私声明"
     }
   }
