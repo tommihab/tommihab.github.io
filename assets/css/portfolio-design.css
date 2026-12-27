@@ -636,3 +636,9 @@ html[data-theme="dark"] .portfolio-privacy-actions button[data-map-preference="a
 .portfolio-privacy-banner[hidden], .portfolio-privacy-settings[hidden], .portfolio-map-notice[hidden] { display: none !important; }
 .portfolio-map-gate.is-auto-loaded { border: 0; padding: 0; }
 .portfolio-map-gate.is-auto-loaded .portfolio-map-frame { margin: 0; }
+
+/* Keep project cards free of link underlines on hover. */
+html .page__content .project-grid a:hover,
+html .page__content .project-grid a:hover * {
+  text-decoration: none;
+}
