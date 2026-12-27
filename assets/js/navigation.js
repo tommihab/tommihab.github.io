@@ -5,6 +5,7 @@
   const languages = nav.querySelector(".portfolio-languages");
   const mobile = window.matchMedia("(max-width: 767px)");
   function setOpen(open) {
+    if (nav.classList.contains("is-open") === open) return;
     nav.classList.toggle("is-open", open);
     button.setAttribute("aria-expanded", String(open));
     button.setAttribute("aria-label", open ? button.dataset.closeLabel : button.dataset.openLabel);

@@ -10,7 +10,7 @@
   <link href="{% if site.atom_feed.path %}{{ site.atom_feed.path }}{% else %}{{ '/feed.xml' | relative_url }}{% endif %}" type="application/atom+xml" rel="alternate" title="{{ site.title | escape }} Feed">
 {% endunless %}
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="{{ '/assets/js/head-init.js' | relative_url }}"{% if site.enable_copy_code_button %} data-enable-copy-code="true"{% endif %}></script>
+<script src="{{ '/assets/js/head-init.js' | relative_url }}?v={{ site.time | date: '%s' }}"{% if site.enable_copy_code_button %} data-enable-copy-code="true"{% endif %}></script>
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/vendor/fontawesome-6.7.2/css/all.min.css' | relative_url }}">
 {% for script in site.head_scripts %}

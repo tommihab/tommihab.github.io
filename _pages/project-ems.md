@@ -14,7 +14,7 @@ classes: project-detail
 My bachelor's thesis compares Long Short-Term Memory (LSTM) and Random Forest (RF) models for discharge forecasting at the Einen gauging station on the Ems River in North Rhine-Westphalia, Germany.
 
 <figure>
-  <a href="{{ '/assets/images/Haberstock_Graphical Abstract.png' | relative_url | replace: ' ', '%20' }}"><img src="{{ '/assets/images/Haberstock_Graphical Abstract.png' | relative_url | replace: ' ', '%20' }}" alt="Workflow from data collection in the Ems catchment to model training, evaluation and comparison"  decoding="async" loading="lazy"></a>
+  <a href="{{ '/assets/images/Haberstock_Graphical Abstract.png' | relative_url | replace: ' ', '%20' }}"><img src="{{ '/assets/images/optimized/ems-preview.jpg' | relative_url }}" width="1500" height="844" alt="Workflow from data collection in the Ems catchment to model training, evaluation and comparison"  decoding="async" loading="lazy"></a>
   <figcaption>Graphical abstract showing the study area, data inputs and modelling workflow.</figcaption>
 </figure>
 
