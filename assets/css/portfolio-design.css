@@ -214,6 +214,12 @@ html[data-theme="dark"] .portfolio-nav-links a[aria-current="page"] {
 @media (max-width: 1000px) { .portfolio-skills-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 500px) { .portfolio-skills-grid { grid-template-columns: 1fr; } }
 
+/* Animatable ring centres keep the arcs continuous while they sweep in. */
+@property --portfolio-ring-left-x { syntax: "<percentage>"; inherits: false; initial-value: -38%; }
+@property --portfolio-ring-left-y { syntax: "<percentage>"; inherits: false; initial-value: 30%; }
+@property --portfolio-ring-right-x { syntax: "<percentage>"; inherits: false; initial-value: 135%; }
+@property --portfolio-ring-right-y { syntax: "<percentage>"; inherits: false; initial-value: 94%; }
+
 /* A single, viewport-sized wash stays continuous on long journal pages. */
 body {
   isolation: isolate;
@@ -233,11 +239,33 @@ body::before {
   z-index: -1;
   pointer-events: none;
   background:
-    radial-gradient(ellipse 75% 115% at -38% 30%, transparent 76%, var(--wash-line) 76.15%, transparent 76.4% 81%, var(--wash-line) 81.15%, transparent 81.4%),
-    radial-gradient(ellipse 80% 130% at 135% 94%, transparent 73%, var(--wash-line) 73.15%, transparent 73.4% 79%, var(--wash-line) 79.15%, transparent 79.4%),
+    radial-gradient(ellipse 75% 115% at var(--portfolio-ring-left-x, -38%) var(--portfolio-ring-left-y, 30%), transparent 76%, var(--wash-line) 76.15%, transparent 76.4% 81%, var(--wash-line) 81.15%, transparent 81.4%),
+    radial-gradient(ellipse 80% 130% at var(--portfolio-ring-right-x, 135%) var(--portfolio-ring-right-y, 94%), transparent 73%, var(--wash-line) 73.15%, transparent 73.4% 79%, var(--wash-line) 79.15%, transparent 79.4%),
     radial-gradient(ellipse at 0% 15%, var(--wash-sage), transparent 61%),
     radial-gradient(ellipse at 100% 88%, var(--wash-water), transparent 60%);
   background-repeat: no-repeat;
+}
+
+/* On entering the home page, sweep the left arcs down and the right arcs up.
+   The original ring positions and the two colour washes remain unchanged. */
+@media (prefers-reduced-motion: no-preference) {
+  body:has(.portfolio-home-intro)::before {
+    animation: portfolio-ring-entrance 1450ms cubic-bezier(.16,.76,.28,1) both;
+  }
+}
+@keyframes portfolio-ring-entrance {
+  0% {
+    --portfolio-ring-left-x: -68%;
+    --portfolio-ring-left-y: -120%;
+    --portfolio-ring-right-x: 165%;
+    --portfolio-ring-right-y: 220%;
+  }
+  100% {
+    --portfolio-ring-left-x: -38%;
+    --portfolio-ring-left-y: 30%;
+    --portfolio-ring-right-x: 135%;
+    --portfolio-ring-right-y: 94%;
+  }
 }
 
 .page__content :is(.portfolio-home-intro, .portfolio-skill, .project-card, .cde-card,
