@@ -66,6 +66,7 @@ html[data-theme="dark"] {
   }
 }
 .project-card-title { padding: 1rem; font-size: .92em; line-height: 1.4; }
+.project-grid .project-card--text { display: grid; align-content: center; min-height: 8rem; }
 .project-grid.project-thesis { grid-template-columns: minmax(0, 1fr); max-width: 86%; }
 .project-image--hebron { overflow: hidden; }
 .project-image--hebron img {
