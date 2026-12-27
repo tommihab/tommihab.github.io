@@ -1,4 +1,4 @@
-<p>{{ copy.contactText }} <a href="mailto:{{ site.email }}">{{ site.email }}</a>{% unless page.locale == 'zh-CN' %}.{% endunless %}</p>
+<p>{{ copy.contactText }} <span>{{ site.contact_email_display | escape }}</span>{% unless page.locale == 'zh-CN' %}.{% endunless %}</p>
 
 <form class="portfolio-contact-form" action="https://formspree.io/f/xaeoroln" method="post">
   <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">

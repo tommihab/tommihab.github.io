@@ -17,7 +17,7 @@ title: Tommi Haberstock
 name: Tommi Haberstock
 url: "https://tommihab.github.io"
 baseurl: ""
-email: haberstocktommi@gmail.com
+contact_email_display: "haberstocktommi(at)gmail.com"
 description: >- # this means to ignore newlines until "baseurl:"
   Tommi Haberstock, Erasmus Mundus scholar in the Copernicus Master in Digital Earth at the University of Salzburg. Projects in GIS, Earth observation and hydrological modelling.
 og_image: /assets/images/optimized/profile.jpg
@@ -76,9 +76,9 @@ author:
   avatar : "/assets/images/optimized/profile.jpg"
   bio    : "Copernicus Master in Digital Earth student with interests in geovisualisation, remote sensing, and hydrological modelling"
   links:
-    - label: "haberstocktommi@gmail.com"
+    - label: "haberstocktommi(at)gmail.com"
       icon: "fas fa-fw fa-envelope"
-      url: "mailto:haberstocktommi@gmail.com"
+      url: "/contact/"
     - label: "LinkedIn"
       icon: "fab fa-fw fa-linkedin"
       url: "https://www.linkedin.com/in/tommi-haberstock"
