@@ -22,21 +22,20 @@ html[data-theme="dark"] {
 .portfolio-home-intro {
   display: grid;
   grid-template-columns: minmax(0, 1.48fr) minmax(0, 1fr);
-  border: 1px solid var(--portfolio-rule);
-  border-radius: 1rem;
-  overflow: hidden;
-  background: var(--portfolio-surface);
-  margin: 1.25rem 0 2.25rem;
+  align-items: center;
+  gap: clamp(1.25rem, 3.8vw, 2.8rem);
+  margin: 1.6rem 0 2.6rem;
 }
-.portfolio-home-copy { padding: clamp(1.05rem, 2.7vw, 1.8rem); align-self: center; }
+.portfolio-home-copy { min-width: 0; align-self: center; }
 .portfolio-home-copy p { font-size: .96em; margin-bottom: .85rem; }
 .portfolio-home-copy p:first-child { font-size: 1.09em; line-height: 1.5; color: var(--portfolio-ink); }
 .portfolio-home-landscape {
   display: block;
-  width: calc(100% - 1.4rem);
-  height: calc(100% - 1.4rem);
-  margin: .7rem;
-  border-radius: 1rem;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1280 / 1005;
+  margin: 0;
+  border-radius: 2.4rem .65rem 2.4rem .65rem;
   object-fit: cover;
   object-position: 28% center;
   min-height: 0;
@@ -81,8 +80,8 @@ html[data-theme="dark"] {
 .project-thesis .project-card-title { padding: clamp(1rem, 3vw, 2rem); font-size: clamp(1.1rem, 2vw, 1.45rem); color: var(--portfolio-ink); }
 .project-grid .project-card:focus-visible, .portfolio-home-links a:focus-visible { outline: 3px solid var(--portfolio-accent); outline-offset: 3px; }
 @media (max-width: 700px) {
-  .portfolio-home-intro { grid-template-columns: 1fr; }
-  .portfolio-home-landscape { height: clamp(8rem, 30vw, 12.5rem); object-position: center 54%; }
+  .portfolio-home-intro { grid-template-columns: 1fr; gap: 1.2rem; margin-top: 1.2rem; }
+  .portfolio-home-landscape { height: clamp(10rem, 45vw, 18rem); aspect-ratio: auto; object-position: center 54%; }
 }
 @media (max-width: 500px) {
   .project-grid.project-thesis { max-width: 100%; }
@@ -262,20 +261,20 @@ body::before {
   }
 }
 
-.page__content :is(.portfolio-home-intro, .portfolio-skill, .project-card, .cde-card,
+.page__content :is(.portfolio-skill, .project-card, .cde-card,
     .academic-chapters, .portfolio-contact-form, .notice, blockquote) {
   border-radius: 1.35rem;
 }
 .portfolio-contact-form :is(input, textarea) { border-radius: .75rem; }
 
 @media (hover: hover) {
-  .page__content :is(.portfolio-home-intro, .portfolio-skill, .cde-card,
+  .page__content :is(.portfolio-skill, .cde-card,
       .academic-chapters, .portfolio-contact-form, .notice, blockquote):hover,
   .portfolio-contact-form :is(input, textarea):hover {
     box-shadow: inset 0 0 0 1px var(--portfolio-accent), 0 .22rem .8rem rgb(28 69 57 / 12%);
   }
 }
-.page__content :is(.portfolio-home-intro, .portfolio-skill, .project-card, .cde-card,
+.page__content :is(.portfolio-skill, .project-card, .cde-card,
     .academic-chapters, .portfolio-contact-form):focus-within {
   box-shadow: inset 0 0 0 1px var(--portfolio-accent);
 }
