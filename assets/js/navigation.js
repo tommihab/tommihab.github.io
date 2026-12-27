@@ -15,7 +15,22 @@
     if (open) languages.open = false;
   });
   nav.querySelector(".portfolio-nav-links").addEventListener("click", function (event) {
-    if (event.target.closest("a")) setOpen(false);
+    const link = event.target.closest("a[href]");
+    if (!link) return;
+    // A normal click on the current menu destination is a true no-op:
+    // keep the document, scroll position and current page state in place.
+    const normalize = pathname => pathname.replace(/\/?$/, "/");
+    const samePage = link.origin === location.origin &&
+      normalize(link.pathname) === normalize(location.pathname) &&
+      (!link.search || link.search === location.search) &&
+      (!link.hash || link.hash === location.hash);
+    if (samePage && event.button === 0 && !event.metaKey && !event.ctrlKey &&
+        !event.shiftKey && !event.altKey && !link.hasAttribute("download") &&
+        (!link.target || link.target === "_self")) {
+      event.preventDefault();
+      return;
+    }
+    setOpen(false);
   });
   languages.addEventListener("toggle", function () {
     if (languages.open && mobile.matches) setOpen(false);
@@ -65,7 +80,7 @@
   }
   list.addEventListener("click", event => {
     const link = event.target.closest("a[href]");
-    if (!link || link.origin !== location.origin || /\.pdf$/i.test(link.pathname) ||
+    if (event.defaultPrevented || !link || link.origin !== location.origin || /\.pdf$/i.test(link.pathname) ||
         link.target || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     if (new URL(link.href).pathname === location.pathname) return;
     pendingLink = link;
@@ -131,7 +146,7 @@
     style = document.createElement("style");
     document.head.append(style);
   }
-  let pending = null, queued = null, switching = false;
+  let pending = null, pendingDestination = null, queued = null, switching = false;
   const prefetched = new Map();
   const hinted = new Set();
   let hoverTimer;
@@ -203,12 +218,15 @@
   }
 
   async function navigate(url, back = false) {
+    if (!back && pendingDestination === url.href) return;
     if (switching) { queued = [url, back]; return; }
     pending?.abort();
     const controller = new AbortController();
     pending = controller;
+    pendingDestination = url.href;
     const key = pageKey(url);
     if (key === current) {
+      pendingDestination = null;
       scrollToPage(url, back, currentPage);
       return;
     }
@@ -269,6 +287,7 @@
         else location.assign(url.href);
       }
     } finally {
+      if (pending === controller) pendingDestination = null;
       if (switching && pending === controller) {
         switching = false;
         if (queued) {
