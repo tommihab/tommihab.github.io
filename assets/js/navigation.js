@@ -33,6 +33,60 @@
 })();
 
 
+/* Move one active-tab background instead of switching individual backgrounds. */
+(function () {
+  const list = document.querySelector(".portfolio-nav-links");
+  if (!list) return;
+  const links = Array.from(list.querySelectorAll("a[href]"));
+  let pendingLink = null;
+  let frame = 0;
+  let ready = false;
+  function refresh() {
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(() => {
+      const active = pendingLink || list.querySelector('a[aria-current="page"]');
+      if (!active || !active.getClientRects().length || !list.getClientRects().length) {
+        list.classList.remove("halo-visible");
+        return;
+      }
+      const box = active.getBoundingClientRect();
+      const bounds = list.getBoundingClientRect();
+      if (!box.width || !box.height) return;
+      list.style.setProperty("--halo-x", (box.left - bounds.left - list.clientLeft + list.scrollLeft) + "px");
+      list.style.setProperty("--halo-y", (box.top - bounds.top - list.clientTop + list.scrollTop) + "px");
+      list.style.setProperty("--halo-width", box.width + "px");
+      list.style.setProperty("--halo-height", box.height + "px");
+      list.classList.add("has-sliding-halo", "halo-visible");
+      if (!ready) {
+        ready = true;
+        requestAnimationFrame(() => requestAnimationFrame(() => list.classList.add("halo-animated")));
+      }
+    });
+  }
+  list.addEventListener("click", event => {
+    const link = event.target.closest("a[href]");
+    if (!link || link.origin !== location.origin || /\.pdf$/i.test(link.pathname) ||
+        link.target || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    if (new URL(link.href).pathname === location.pathname) return;
+    pendingLink = link;
+    refresh();
+  });
+  const observer = new MutationObserver(() => {
+    pendingLink = null;
+    refresh();
+  });
+  observer.observe(list, { subtree: true, attributes: true, attributeFilter: ["aria-current"] });
+  if ("ResizeObserver" in window) {
+    const resize = new ResizeObserver(refresh);
+    resize.observe(list);
+    links.forEach(link => resize.observe(link));
+  }
+  window.addEventListener("resize", refresh, { passive: true });
+  list.addEventListener("scroll", refresh, { passive: true });
+  document.fonts?.ready.then(refresh);
+  refresh();
+})();
+
 /* Keep the portfolio shell in place when navigating between its main sections. */
 (function () {
   const nav = document.querySelector(".portfolio-nav");

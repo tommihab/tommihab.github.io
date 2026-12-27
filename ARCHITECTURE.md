@@ -39,7 +39,7 @@ Jekyll source + YAML/JSON + Liquid
 | `_includes/portfolio/*.html` | Shared home, projects, about, skills, academic stations, contact and CDE blog markup |
 | `_includes/footer/custom.html` | University/programme/funding logos and footer layout |
 | `assets/css/{portfolio-design,theme,navigation,about,cde-blog}.css` | Design overrides, colours, nav and component-specific layout |
-| `assets/js/navigation.js` | Responsive menu and progressive same-language page navigation; prefetch and DOM cache |
+| `assets/js/navigation.js` | Responsive menu, sliding active-tab halo and progressive same-language page navigation; prefetch and DOM cache |
 | `assets/js/academic-map.js` | Lazy, D3 Canvas globe; default selection Salzburg |
 | `assets/js/{head-init,theme,portfolio-links,about-photos,cde-blog}.js` | Initial JS state, theme persistence, safe link behaviour, gallery and blog animation |
 | `assets/maps/countries-110m.json`, `assets/vendor/d3-7.9.0/` | Self-hosted globe geometry and D3 |
