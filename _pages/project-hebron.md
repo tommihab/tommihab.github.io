@@ -15,15 +15,15 @@ This GeoHumanitarian Action project uses satellite imagery and aerial orthophoto
 
 Our group’s story map, *A changing landscape in Hebron*, brings together the project’s analyses and reference context. Explore the study areas on a 3D map and scroll through chapters on settlement growth, vegetation and building change, radar observations, night lights and population.
 
-<iframe
-  class="hebron-interactive-map hebron-story-map"
-  src="https://tommihab.github.io/Hebron-StoryMap/#overview"
-  title="A changing landscape in Hebron — interactive group story map"
-  width="1200"
-  height="800"
-  loading="lazy"
-  allowfullscreen>
-</iframe>
+<div class="portfolio-map-gate" data-map-src="https://tommihab.github.io/Hebron-StoryMap/#overview" data-map-title="A changing landscape in Hebron — interactive group story map" data-map-kind="story">
+  <div class="portfolio-map-notice">
+    <strong>Hebron StoryMap (separate project) interactive map</strong>
+    <p>This optional map is not loaded until you activate it. By loading it, you consent to connections to the map provider and its services, including transmission of your IP address and possible use of cookies or similar storage. Data may be processed outside the EU. You can deactivate the map at any time. <a href="https://tommihab.github.io/Hebron-StoryMap/#overview" target="_blank" rel="noopener noreferrer">Separate project</a> · <a href="/privacy/">Privacy notice</a>.</p>
+    <button class="btn btn--primary portfolio-map-load" type="button" aria-expanded="false">Agree and load map</button>
+    <button class="btn portfolio-map-unload" type="button" hidden>Deactivate map</button>
+  </div>
+  <div class="portfolio-map-frame"></div>
+</div>
 
 [Open the full story map](https://tommihab.github.io/Hebron-StoryMap/#overview)
 
@@ -31,15 +31,15 @@ Our group’s story map, *A changing landscape in Hebron*, brings together the p
 
 Explore the regional analysis in ArcGIS Experience Builder.
 
-<iframe
-  class="hebron-interactive-map"
-  src="https://experience.arcgis.com/experience/b3d5ab018e5e46ba85facca4bc0b9f58"
-  title="Interactive ArcGIS map of land-cover change in Hebron"
-  width="960"
-  height="640"
-  loading="lazy"
-  allowfullscreen>
-</iframe>
+<div class="portfolio-map-gate" data-map-src="https://experience.arcgis.com/experience/b3d5ab018e5e46ba85facca4bc0b9f58" data-map-title="Interactive ArcGIS map of land-cover change in Hebron" data-map-kind="hebron">
+  <div class="portfolio-map-notice">
+    <strong>Esri ArcGIS interactive map</strong>
+    <p>This optional map is not loaded until you activate it. By loading it, you consent to connections to the map provider and its services, including transmission of your IP address and possible use of cookies or similar storage. Data may be processed outside the EU. You can deactivate the map at any time. <a href="https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement" target="_blank" rel="noopener noreferrer">Provider information</a> · <a href="/privacy/">Privacy notice</a>.</p>
+    <button class="btn btn--primary portfolio-map-load" type="button" aria-expanded="false">Agree and load map</button>
+    <button class="btn portfolio-map-unload" type="button" hidden>Deactivate map</button>
+  </div>
+  <div class="portfolio-map-frame"></div>
+</div>
 
 [Open the map in ArcGIS](https://experience.arcgis.com/experience/b3d5ab018e5e46ba85facca4bc0b9f58) · [View the static regional map](https://github.com/tommihab/Hebron-Analysis-Earth-Observation/blob/cddb439bc68c6d3392ce99f4d3e9834a57976661/results/hebron_landcover_change/maps/Hebron_LandCover_Change_2026.png)
 

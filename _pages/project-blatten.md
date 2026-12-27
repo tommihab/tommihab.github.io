@@ -17,15 +17,15 @@ On 28 May 2025, the Birch Glacier collapsed above Blatten, Switzerland. Rock, ic
 
 Use the date slider to explore satellite images and compare how the landscape and surface water changed after the collapse.
 
-<iframe
-  src="https://bigearthdata-518316.projects.earthengine.app/view/blatten"
-  title="Interactive satellite map of landscape change at Blatten"
-  width="960"
-  height="720"
-  style="display: block; width: 100%; height: clamp(540px, 85vh, 840px); border: 0; border-radius: 0.75rem;"
-  loading="lazy"
-  allowfullscreen>
-</iframe>
+<div class="portfolio-map-gate" data-map-src="https://bigearthdata-518316.projects.earthengine.app/view/blatten" data-map-title="Interactive satellite map of landscape change at Blatten" data-map-kind="blatten">
+  <div class="portfolio-map-notice">
+    <strong>Google Earth Engine interactive map</strong>
+    <p>This optional map is not loaded until you activate it. By loading it, you consent to connections to the map provider and its services, including transmission of your IP address and possible use of cookies or similar storage. Data may be processed outside the EU. You can deactivate the map at any time. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Provider information</a> · <a href="/privacy/">Privacy notice</a>.</p>
+    <button class="btn btn--primary portfolio-map-load" type="button" aria-expanded="false">Agree and load map</button>
+    <button class="btn portfolio-map-unload" type="button" hidden>Deactivate map</button>
+  </div>
+  <div class="portfolio-map-frame"></div>
+</div>
 
 <a href="https://bigearthdata-518316.projects.earthengine.app/view/blatten" target="_blank" rel="noopener noreferrer">Open the interactive map in Earth Engine Apps</a>
 

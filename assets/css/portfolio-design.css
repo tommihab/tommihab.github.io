@@ -440,3 +440,11 @@ html[data-theme="dark"] .portfolio-footer-logos img {
   padding: .35rem;
   object-position: center;
 }
+
+/* External maps: opt-in, no remote iframe until the visitor activates it. */
+.portfolio-map-gate { margin: 1.25rem 0; border: 1px solid currentColor; border-radius: .5rem; padding: 1rem; }
+.portfolio-map-notice p { font-size: .85em; margin: .5rem 0 1rem; }
+.portfolio-map-gate button[hidden] { display: none !important; }
+.portfolio-map-frame:not(:empty) { margin-top: 1rem; }
+.portfolio-map-blatten { display: block; width: 100%; height: clamp(540px, 85vh, 840px); border: 0; border-radius: .75rem; }
+.portfolio-legal-links { display: flex; flex-wrap: wrap; gap: .75rem; margin: 0 0 1rem; font-size: .9em; }

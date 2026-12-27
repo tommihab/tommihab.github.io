@@ -1,7 +1,7 @@
-{% comment %}Based on Minimal Mistakes head.html (MIT); local override for the CSP and pinned icon stylesheet.{% endcomment %}
+{% comment %}Based on Minimal Mistakes head.html (MIT); local override for the CSP and locally hosted pinned icon stylesheet.{% endcomment %}
 {% assign locale = include.locale | default: site.locale %}
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net; font-src 'self' data: https://cdn.jsdelivr.net; img-src 'self' data: https:; connect-src 'self'; frame-src 'self' https://experience.arcgis.com https://bigearthdata-518316.projects.earthengine.app; object-src 'none'; base-uri 'none'; form-action 'self' https://formspree.io; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self' data:; img-src 'self' data:; connect-src 'self'; frame-src 'self' https://experience.arcgis.com https://bigearthdata-518316.projects.earthengine.app; object-src 'none'; base-uri 'none'; form-action 'self' https://formspree.io; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="google-site-verification" content="WB_asxHqQhDi1sZtZvrBh-HJTK3uoiro1EJmasdXL1g">
 {% include seo.html locale=locale %}
@@ -12,7 +12,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script src="{{ '/assets/js/head-init.js' | relative_url }}"{% if site.enable_copy_code_button %} data-enable-copy-code="true"{% endif %}></script>
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.7.2/css/all.min.css">
+<link rel="stylesheet" href="{{ '/assets/vendor/fontawesome-6.7.2/css/all.min.css' | relative_url }}">
 {% for script in site.head_scripts %}
   <script src="{{ script | relative_url }}"></script>
 {% endfor %}

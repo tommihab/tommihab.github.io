@@ -1,0 +1,13 @@
+{% assign legal_locale = page.locale | default: site.locale %}
+{% assign legal_copy = site.data.legal[legal_locale] | default: site.data.legal.en %}
+{% assign legal_prefix = '/' %}
+{% case legal_locale %}
+  {% when 'de' %}{% assign legal_prefix = '/de/' %}
+  {% when 'zh-CN' %}{% assign legal_prefix = '/zh/' %}
+  {% when 'it' %}{% assign legal_prefix = '/it/' %}
+  {% when 'cs' %}{% assign legal_prefix = '/cs/' %}
+{% endcase %}
+<nav class="portfolio-legal-links" aria-label="{{ legal_copy.imprint | escape }}">
+  <a href="{{ legal_prefix | append: 'impressum/' | relative_url }}">{{ legal_copy.imprint | escape }}</a>
+  <a href="{{ legal_prefix | append: 'privacy/' | relative_url }}">{{ legal_copy.privacy | escape }}</a>
+</nav>

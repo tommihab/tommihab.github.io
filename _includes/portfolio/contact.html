@@ -10,6 +10,6 @@
   <input id="contact-subject" type="text" name="subject">
   <label for="contact-message">{{ copy.message }}</label>
   <textarea id="contact-message" name="message" rows="6" required></textarea>
-  <p><small>{{ copy.notice }}</small></p>
+  <p><small>{{ copy.notice }} <a href="{{ page.url | replace: 'contact/', 'privacy/' | relative_url }}">{{ site.data.legal[page.locale].privacy | default: site.data.legal.en.privacy }}</a>.</small></p>
   <button type="submit" class="btn btn--primary">{{ copy.send }}</button>
 </form>

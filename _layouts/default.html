@@ -29,10 +29,12 @@
       <footer>
         {% include footer/custom.html %}
         {% include_cached footer.html locale=locale %}
+        {% include footer/legal.html %}
       </footer>
     </div>
 
     {% include scripts.html locale=locale %}
+    <script defer src="{{ '/assets/js/map-consent.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
     <script defer src="{{ '/assets/js/portfolio-links.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   </body>
 </html>
