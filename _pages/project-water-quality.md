@@ -32,7 +32,7 @@ We compared the Trophic State Index (TSI), legacy-compatible turbidity and the N
 
 ## Results: reservoir water quality
 
-{% include portfolio/optional-project-figure.html image="/assets/images/yearly_August_comparison.png" alt="August time series of trophic state index, turbidity and NDCI in Lake Assad and Atatürk Reservoir from 2010 to 2026, with a shaded archive gap." caption="Comparison of August reservoir-wide indicators for 2010–2026. The shaded period marks the gap in the satellite archive." %}
+{% include portfolio/optional-project-figure.html image="/assets/images/yearly_August_comparison.jpg" alt="August time series of trophic state index, turbidity and NDCI in Lake Assad and Atatürk Reservoir from 2010 to 2026, with a shaded archive gap." caption="Comparison of August reservoir-wide indicators for 2010–2026. The shaded period marks the gap in the satellite archive." %}
 
 - Lake Assad had the higher TSI in all 13 years with August data, whereas Atatürk had higher reservoir-wide turbidity in 11 of those years.
 - NDCI did not agree with the TSI comparison. Negative NDCI values reflect the spectral contrast between two wavelengths and do not imply negative chlorophyll concentrations.
@@ -49,23 +49,25 @@ We compared the Trophic State Index (TSI), legacy-compatible turbidity and the N
 
 At Atatürk, estimated turbidity increased by about 62% between August 2025 and August 2026, while chlorophyll-a increased from 0.824 to 2.786 µg/L. The large relative change in chlorophyll-a partly reflects the low starting value. These are exploratory satellite-product estimates, not field-validated concentrations.
 
-{% include portfolio/optional-project-figure.html image="/assets/images/August_chlorophyll_a.png" alt="August chlorophyll-a values for Lake Assad and Atatürk Reservoir in 2025 and 2026." caption="Native chlorophyll-a estimates from the v2 Lake Water Quality product for August 2025 and 2026." %}
-
 ## Results: the Syrian Euphrates and reservoir inflows
 
-{% include portfolio/optional-project-figure.html image="/assets/images/water-quality-river-profile.png" alt="Longitudinal river profiles of relative turbidity and chlorophyll indicators across the Syrian Euphrates during summer." caption="Team analysis of satellite-derived turbidity and chlorophyll proxies along the Euphrates." %}
+{% include portfolio/optional-project-figure.html image="/assets/images/water-quality-river-map.jpg" alt="Map of relative turbidity along the Syrian Euphrates based on Sentinel-2 observations from summer 2025." caption="Team mapping of relative river turbidity using Sentinel-2 imagery from summer 2025." %}
+
+{% include portfolio/optional-project-figure.html image="/assets/images/water-quality-river-profile.jpg" alt="Longitudinal river profiles of relative turbidity and chlorophyll indicators across the Syrian Euphrates during summer." caption="Team analysis of satellite-derived turbidity and chlorophyll proxies along the Euphrates." %}
 
 The river analysis identified a recurring increase in relative turbidity downstream of Raqqa. During 2024–2025, high turbidity persisted along approximately 160 km of river. The lowest values were observed just downstream of the Tabqa dam. Turbidity declined below Raqqa after the May 2026 flood, though the available data cannot establish the causes on their own.
 
-The Landsat analysis of 10 km inflow windows showed higher summer NDTI (a relative turbidity proxy) at Lake Assad than at Atatürk in every paired summer, without a significant long-term trend in either inflow zone. Lake Assad also had higher red reflectance in the reservoir spectral analysis, while the blue/green ratio indicated greener water in most years.
+{% include portfolio/optional-project-figure.html image="/assets/images/water-quality-raqqa.jpg" alt="Satellite images of the Euphrates near Raqqa in 2019, 2025 and 2026 showing changes in the turbidity plume." caption="Team comparison of the river near Raqqa in 2019, 2025 and 2026." %}
 
-{% include portfolio/optional-project-figure.html image="/assets/images/water-quality-inflows.png" alt="Summer relative turbidity time series for the inflow zones of Lake Assad and Atatürk Reservoir." caption="Team comparison of Landsat NDTI in the reservoir inflow zones. The two panels use different y-axis scales." %}
+{% include portfolio/optional-project-figure.html image="/assets/images/water-quality-river-timeseries.jpg" alt="Landsat 8 and 9 time series of water quality proxies at river sites from 2013 to 2026." caption="Team analysis of temporal changes in river water quality using Landsat 8/9 observations, 2013–2026." %}
+
+The Landsat analysis of 10 km inflow windows showed higher summer NDTI (a relative turbidity proxy) at Lake Assad than at Atatürk in every paired summer, without a significant long-term trend in either inflow zone. Lake Assad also had higher red reflectance in the reservoir spectral analysis, while the blue/green ratio indicated greener water in most years.
 
 The apparent difference between the inflow and whole-reservoir turbidity rankings is important: Landsat NDTI represents relative reflectance in smaller inflow zones at 30 m resolution, whereas the Copernicus product provides modelled turbidity for buffered reservoir areas at 300 m in August. These results therefore measure different aspects of water conditions.
 
 ## Population proximity and humanitarian relevance
 
-{% include portfolio/optional-project-figure.html image="/assets/images/water-quality-exposure.png" alt="River points coloured by relative turbidity and sized by estimated nearby population, including priority stretches for water sampling." caption="Team analysis combining relative turbidity with population within 5 km of the Euphrates to identify potential water-testing priorities." %}
+{% include portfolio/optional-project-figure.html image="/assets/images/water-quality-exposure.jpg" alt="River points coloured by relative turbidity and sized by estimated nearby population, including priority stretches for water sampling." caption="Team analysis combining relative turbidity with population within 5 km of the Euphrates to identify potential water-testing priorities." %}
 
 The team estimated that approximately 1.0 million of the 2.2 million people living within 5 km of the river were located near its most turbid third. Seven of the ten identified priority stretches for further water testing lay between Raqqa and Deir ez-Zor. Proximity does not establish exposure through drinking water; the analysis is intended to help identify where field measurements could be useful.
 
@@ -77,6 +79,6 @@ There were no field measurements to validate the satellite-derived estimates. Sa
 
 Copernicus Lake Water Quality (containing modified Copernicus Service information, 2010–2026), Sentinel-2, Landsat Collection 2 Level-2, JRC Global Surface Water, HydroSHEDS, GHSL and the [PML lake boundaries](https://github.com/pmlrsg/lake-polygons-PML). The recent v2 product is documented by the [Copernicus Land Monitoring Service](https://doi.org/10.2909/801137b8-9575-43ef-a073-140b663cc61c).
 
-This work was completed as a group project during the Copernicus Master in Digital Earth programme.
+This work was completed as a group project during the Copernicus Master in Digital Earth programme. Figures are from the group's reservoir and river water quality reports.
 
 [← Back to projects]({{ '/projects/' | relative_url }})
