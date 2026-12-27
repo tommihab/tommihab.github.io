@@ -604,12 +604,12 @@ html[data-theme="dark"] .project-detail .page__content tbody tr:nth-child(even) 
   box-shadow: 0 .4rem 2rem rgb(0 0 0 / 24%);
   max-height: calc(100vh - 2rem);
   overflow-y: auto;
-  font-size: .9rem;
+  font-size: .8rem;
   line-height: 1.5;
 }
-.portfolio-privacy-banner h2 { font-size: 1.15rem; margin: 0 0 .5rem; color: inherit; }
+.portfolio-privacy-banner h2 { font-size: 1rem; margin: 0 0 .5rem; color: inherit; }
 .portfolio-privacy-banner p { margin: 0 0 .7rem; }
-.portfolio-privacy-banner .portfolio-privacy-note { font-size: .82rem; }
+.portfolio-privacy-banner .portfolio-privacy-note { font-size: .75rem; }
 .portfolio-privacy-banner a { color: var(--portfolio-accent); text-decoration: underline; }
 .portfolio-privacy-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
 .portfolio-privacy-actions button {
