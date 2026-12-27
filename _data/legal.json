@@ -24,13 +24,22 @@
       ],
       [
         "Optional maps and external links",
-        "Interactive map frames are inactive by default. When you expressly activate a map, the map and its providers may receive your IP address and technical information and use cookies or similar storage, including outside the EEA. The legal basis for the optional activation is consent (Art. 6(1)(a) GDPR and § 25 TDDDG where applicable). You may deactivate the map at any time, without affecting previous lawful processing. The separate Hebron StoryMap can use additional external map services. For Esri see its [privacy notice](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement); for Google Earth Engine see [Google privacy](https://policies.google.com/privacy). Other external links only connect to their destinations when followed; the destination’s privacy rules then apply."
+        "Interactive map frames are inactive by default. When you expressly activate a map, the map and its providers may receive your IP address and technical information and use cookies or similar storage, including outside the EEA. The legal basis for the optional activation is consent (Art. 6(1)(a) GDPR and § 25 TDDDG where applicable). You may deactivate the map at any time, without affecting previous lawful processing. The separate Hebron StoryMap can use additional external map services. For Esri see its [privacy notice](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement); for Google Earth Engine see [Google privacy](https://policies.google.com/privacy). Other external links only connect to their destinations when followed; the destination’s privacy rules then apply. You can allow all optional maps using the privacy banner, or reject them and activate a single map on its project page. The global preference is stored in your browser’s local storage for up to six months; a single-map activation lasts only while that page is open. The Privacy settings link in the footer lets you change or withdraw your choice and stops loaded maps when you reject optional content."
       ],
       [
         "Your rights",
         "Subject to the applicable requirements, you can request access, rectification, erasure, restriction and portability of personal data; object to processing based on legitimate interests and withdraw consent at any time. You may lodge a complaint with a competent data protection supervisory authority. Contact the controller using the details below."
       ]
-    ]
+    ],
+    "map_consent": {
+      "settings": "Privacy settings",
+      "title": "External map preferences",
+      "body": "Interactive maps from Google Earth Engine, Esri ArcGIS and the Hebron StoryMap may transmit your IP address and technical information to their providers, use cookies or similar storage and process data outside the EEA. Allow all maps, or decline and enable individual maps when you need them.",
+      "accept": "Accept all",
+      "reject": "Reject optional",
+      "notice": "Your choice is saved in this browser for up to six months. You can change it at any time using Privacy settings in the footer.",
+      "privacy": "Privacy notice"
+    }
   },
   "de": {
     "imprint": "Impressum",
@@ -57,13 +66,22 @@
       ],
       [
         "Optionale Karten und externe Links",
-        "Interaktive Karten sind zunächst deaktiviert. Wenn du eine Karte ausdrücklich aktivierst, können ihre Anbieter deine IP-Adresse und technische Informationen erhalten sowie Cookies oder ähnliche Speichertechniken einsetzen, auch außerhalb des EWR. Rechtsgrundlage der optionalen Aktivierung ist die Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und gegebenenfalls § 25 TDDDG). Du kannst die Karte jederzeit deaktivieren; die Rechtmäßigkeit der vorherigen Verarbeitung bleibt unberührt. Die separate Hebron StoryMap kann weitere Kartendienste verwenden. Siehe [Esri-Datenschutz](https://www.esri.com/de-de/privacy/privacy-statements/privacy-statement) und für Google Earth Engine die [Google-Datenschutzerklärung](https://policies.google.com/privacy). Andere externe Links verbinden erst beim Aufrufen mit der Zielseite; dann gelten deren Datenschutzregeln."
+        "Interaktive Karten sind zunächst deaktiviert. Wenn du eine Karte ausdrücklich aktivierst, können ihre Anbieter deine IP-Adresse und technische Informationen erhalten sowie Cookies oder ähnliche Speichertechniken einsetzen, auch außerhalb des EWR. Rechtsgrundlage der optionalen Aktivierung ist die Einwilligung (Art. 6 Abs. 1 lit. a DSGVO und gegebenenfalls § 25 TDDDG). Du kannst die Karte jederzeit deaktivieren; die Rechtmäßigkeit der vorherigen Verarbeitung bleibt unberührt. Die separate Hebron StoryMap kann weitere Kartendienste verwenden. Siehe [Esri-Datenschutz](https://www.esri.com/de-de/privacy/privacy-statements/privacy-statement) und für Google Earth Engine die [Google-Datenschutzerklärung](https://policies.google.com/privacy). Andere externe Links verbinden erst beim Aufrufen mit der Zielseite; dann gelten deren Datenschutzregeln. Über den Datenschutzhinweis kannst du alle optionalen Karten erlauben oder sie ablehnen und einzelne Karten auf der Projektseite aktivieren. Die allgemeine Einstellung wird bis zu sechs Monate im lokalen Speicher deines Browsers gespeichert; die Aktivierung einer einzelnen Karte gilt nur, solange die Seite geöffnet ist. Über die Datenschutzeinstellungen im Footer kannst du deine Auswahl ändern oder widerrufen. Beim Ablehnen werden geladene Karten deaktiviert."
       ],
       [
         "Deine Rechte",
         "Unter den gesetzlichen Voraussetzungen bestehen Rechte auf Auskunft, Berichtigung, Löschung, Einschränkung und Datenübertragbarkeit sowie Widerspruch gegen Verarbeitung aufgrund berechtigter Interessen. Eine Einwilligung kann jederzeit widerrufen werden. Außerdem besteht das Recht auf Beschwerde bei einer zuständigen Datenschutzaufsichtsbehörde. Für Anfragen verwende die unten stehenden Kontaktdaten."
       ]
-    ]
+    ],
+    "map_consent": {
+      "settings": "Datenschutzeinstellungen",
+      "title": "Einstellungen für externe Karten",
+      "body": "Interaktive Karten von Google Earth Engine, Esri ArcGIS und der Hebron StoryMap können deine IP-Adresse und technische Informationen an ihre Anbieter übermitteln, Cookies oder ähnliche Speichertechniken nutzen und Daten außerhalb des EWR verarbeiten. Erlaube alle Karten oder lehne ab und aktiviere einzelne Karten bei Bedarf.",
+      "accept": "Alle akzeptieren",
+      "reject": "Optionale ablehnen",
+      "notice": "Deine Auswahl wird bis zu sechs Monate in diesem Browser gespeichert. Du kannst sie jederzeit über die Datenschutzeinstellungen im Footer ändern.",
+      "privacy": "Datenschutzerklärung"
+    }
   },
   "it": {
     "imprint": "Note legali (Impressum)",
@@ -90,13 +108,22 @@
       ],
       [
         "Mappe e link esterni",
-        "Le mappe interattive sono inizialmente disattivate. Se le attivi, i fornitori possono ricevere l'indirizzo IP e dati tecnici e utilizzare cookie o tecnologie simili, anche fuori dallo SEE. La base giuridica è il consenso (art. 6, par. 1, lett. a GDPR e, ove applicabile, § 25 TDDDG). Puoi disattivarle in qualsiasi momento; il trattamento precedente resta lecito. La Hebron StoryMap è un progetto separato con possibili ulteriori servizi cartografici. Si vedano le informative [Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement) e [Google](https://policies.google.com/privacy). Gli altri link esterni si collegano al sito di destinazione quando vengono aperti."
+        "Le mappe interattive sono inizialmente disattivate. Se le attivi, i fornitori possono ricevere l'indirizzo IP e dati tecnici e utilizzare cookie o tecnologie simili, anche fuori dallo SEE. La base giuridica è il consenso (art. 6, par. 1, lett. a GDPR e, ove applicabile, § 25 TDDDG). Puoi disattivarle in qualsiasi momento; il trattamento precedente resta lecito. La Hebron StoryMap è un progetto separato con possibili ulteriori servizi cartografici. Si vedano le informative [Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement) e [Google](https://policies.google.com/privacy). Gli altri link esterni si collegano al sito di destinazione quando vengono aperti. Dal banner puoi consentire tutte le mappe facoltative oppure rifiutarle e attivare una singola mappa nella pagina del progetto. La preferenza generale viene salvata nella memoria locale del browser per un massimo di sei mesi; l’attivazione di una singola mappa dura solo finché la pagina rimane aperta. Le impostazioni privacy nel piè di pagina consentono di modificare o revocare la scelta e disattivare le mappe caricate rifiutando i contenuti facoltativi."
       ],
       [
         "Diritti",
         "Alle condizioni di legge, puoi chiedere accesso, rettifica, cancellazione, limitazione e portabilità, opporti al trattamento basato sul legittimo interesse, revocare il consenso e presentare un reclamo all'autorità di protezione dei dati competente."
       ]
-    ]
+    ],
+    "map_consent": {
+      "settings": "Impostazioni privacy",
+      "title": "Preferenze per le mappe esterne",
+      "body": "Le mappe interattive di Google Earth Engine, Esri ArcGIS e Hebron StoryMap possono trasmettere il tuo indirizzo IP e dati tecnici ai fornitori, utilizzare cookie o tecnologie simili e trattare dati fuori dallo SEE. Consenti tutte le mappe oppure rifiuta e attiva le singole mappe quando necessario.",
+      "accept": "Accetta tutto",
+      "reject": "Rifiuta opzioni facoltative",
+      "notice": "La scelta viene salvata in questo browser per un massimo di sei mesi. Puoi modificarla in qualsiasi momento dalle impostazioni privacy nel piè di pagina.",
+      "privacy": "Informativa sulla privacy"
+    }
   },
   "cs": {
     "imprint": "Právní údaje (Impressum)",
@@ -123,13 +150,22 @@
       ],
       [
         "Mapy a externí odkazy",
-        "Interaktivní mapy jsou zpočátku deaktivovány. Po aktivaci mohou poskytovatelé získat IP adresu a technické údaje a využívat cookies nebo obdobné technologie i mimo EHP. Právním základem je souhlas (čl. 6 odst. 1 písm. a GDPR a případně § 25 TDDDG). Mapu lze kdykoli deaktivovat, aniž je dotčena zákonnost předchozího zpracování. Hebron StoryMap je samostatný projekt, který může využívat další služby. Viz [Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement) a [Google](https://policies.google.com/privacy). Jiné externí odkazy se připojí k cíli po jejich otevření."
+        "Interaktivní mapy jsou zpočátku deaktivovány. Po aktivaci mohou poskytovatelé získat IP adresu a technické údaje a využívat cookies nebo obdobné technologie i mimo EHP. Právním základem je souhlas (čl. 6 odst. 1 písm. a GDPR a případně § 25 TDDDG). Mapu lze kdykoli deaktivovat, aniž je dotčena zákonnost předchozího zpracování. Hebron StoryMap je samostatný projekt, který může využívat další služby. Viz [Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement) a [Google](https://policies.google.com/privacy). Jiné externí odkazy se připojí k cíli po jejich otevření. V banneru můžete povolit všechny volitelné mapy nebo je odmítnout a aktivovat jednotlivou mapu na stránce projektu. Obecná volba se uloží do místního úložiště prohlížeče až na šest měsíců; aktivace jednotlivé mapy platí pouze po dobu otevření stránky. V nastavení soukromí v zápatí můžete volbu změnit nebo souhlas odvolat; odmítnutí volitelného obsahu deaktivuje načtené mapy."
       ],
       [
         "Vaše práva",
         "Za zákonných podmínek můžete požádat o přístup, opravu, výmaz, omezení a přenositelnost údajů, vznést námitku proti zpracování na základě oprávněného zájmu, odvolat souhlas nebo podat stížnost u příslušného dozorového úřadu."
       ]
-    ]
+    ],
+    "map_consent": {
+      "settings": "Nastavení soukromí",
+      "title": "Nastavení externích map",
+      "body": "Interaktivní mapy Google Earth Engine, Esri ArcGIS a Hebron StoryMap mohou poskytovatelům předávat vaši IP adresu a technické údaje, používat cookies či podobné technologie a zpracovávat údaje mimo EHP. Povolte všechny mapy nebo je odmítněte a jednotlivé mapy aktivujte podle potřeby.",
+      "accept": "Přijmout vše",
+      "reject": "Odmítnout volitelné",
+      "notice": "Volba se v tomto prohlížeči uloží až na šest měsíců. Kdykoli ji můžete změnit v nastavení soukromí v zápatí.",
+      "privacy": "Ochrana osobních údajů"
+    }
   },
   "zh-CN": {
     "imprint": "法律声明（Impressum）",
@@ -156,12 +192,21 @@
       ],
       [
         "可选地图与外部链接",
-        "交互式地图默认不加载。主动启用地图后，提供商可能接收 IP 地址和技术数据，并使用 Cookie 或类似存储技术，包括在欧洲经济区以外处理。法律依据为同意（GDPR 第 6 条第 1 款 a 项，适用时包括德国 TDDDG 第 25 条）。可随时停用地图，不影响此前合法处理。Hebron StoryMap 为独立项目，可能使用其他地图服务。参阅 [Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement)及 [Google](https://policies.google.com/privacy)隐私声明。其他外部链接仅在打开时连接目标网站。"
+        "交互式地图默认不加载。主动启用地图后，提供商可能接收 IP 地址和技术数据，并使用 Cookie 或类似存储技术，包括在欧洲经济区以外处理。法律依据为同意（GDPR 第 6 条第 1 款 a 项，适用时包括德国 TDDDG 第 25 条）。可随时停用地图，不影响此前合法处理。Hebron StoryMap 为独立项目，可能使用其他地图服务。参阅 [Esri](https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement)及 [Google](https://policies.google.com/privacy)隐私声明。其他外部链接仅在打开时连接目标网站。 您可以通过隐私横幅允许全部可选地图，也可以拒绝后在项目页面单独启用地图。全局偏好保存在浏览器本地存储中，最长六个月；单独启用仅在当前页面打开期间有效。您可以通过页脚的隐私设置更改选择或撤回同意；拒绝可选内容时，已加载的地图将停用。"
       ],
       [
         "你的权利",
         "在适用法律规定条件下，你有权访问、更正、删除、限制处理及获取可携带数据，可反对基于合法利益的处理，随时撤回同意，并向有管辖权的数据保护监管机构投诉。"
       ]
-    ]
+    ],
+    "map_consent": {
+      "settings": "隐私设置",
+      "title": "外部地图偏好设置",
+      "body": "Google Earth Engine、Esri ArcGIS 和 Hebron StoryMap 的交互式地图可能向提供商传输您的 IP 地址及技术信息、使用 Cookie 或类似存储技术，并在欧洲经济区之外处理数据。您可以允许全部地图，或拒绝后按需单独启用地图。",
+      "accept": "全部接受",
+      "reject": "拒绝可选内容",
+      "notice": "您的选择在此浏览器中保存最多六个月。您可以随时通过页脚的隐私设置进行更改。",
+      "privacy": "隐私声明"
+    }
   }
 }

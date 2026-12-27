@@ -10,4 +10,14 @@
 <nav class="portfolio-legal-links" aria-label="{{ legal_copy.imprint | escape }}">
   <a href="{{ legal_prefix | append: 'impressum/' | relative_url }}">{{ legal_copy.imprint | escape }}</a>
   <a href="{{ legal_prefix | append: 'privacy/' | relative_url }}">{{ legal_copy.privacy | escape }}</a>
+  <button type="button" class="portfolio-privacy-settings" hidden>{{ legal_copy.map_consent.settings | escape }}</button>
 </nav>
+<section id="portfolio-privacy-banner" class="portfolio-privacy-banner" aria-labelledby="portfolio-privacy-title" hidden>
+  <h2 id="portfolio-privacy-title" tabindex="-1">{{ legal_copy.map_consent.title | escape }}</h2>
+  <p>{{ legal_copy.map_consent.body | escape }}</p>
+  <p class="portfolio-privacy-note">{{ legal_copy.map_consent.notice | escape }} <a href="{{ legal_prefix | append: 'privacy/' | relative_url }}">{{ legal_copy.privacy | escape }}</a></p>
+  <div class="portfolio-privacy-actions">
+    <button type="button" data-map-preference="reject">{{ legal_copy.map_consent.reject | escape }}</button>
+    <button type="button" data-map-preference="accept">{{ legal_copy.map_consent.accept | escape }}</button>
+  </div>
+</section>

@@ -18,7 +18,7 @@ Our group’s story map, *A changing landscape in Hebron*, brings together the p
 <div class="portfolio-map-gate" data-map-src="https://tommihab.github.io/Hebron-StoryMap/#overview" data-map-title="A changing landscape in Hebron — interactive group story map" data-map-kind="story">
   <div class="portfolio-map-notice">
     <strong>Hebron StoryMap (separate project) interactive map</strong>
-    <p>This optional map is not loaded until you activate it. By loading it, you consent to connections to the map provider and its services, including transmission of your IP address and possible use of cookies or similar storage. Data may be processed outside the EU. You can deactivate the map at any time. <a href="https://tommihab.github.io/Hebron-StoryMap/#overview" target="_blank" rel="noopener noreferrer">Separate project</a> · <a href="/privacy/">Privacy notice</a>.</p>
+    <p>If you have not allowed external maps in Privacy settings, this map remains inactive until you activate it. By loading it, you consent to connections to the map provider and its services, including transmission of your IP address and possible use of cookies or similar storage. Data may be processed outside the EU. You can deactivate the map at any time. <a href="https://tommihab.github.io/Hebron-StoryMap/#overview" target="_blank" rel="noopener noreferrer">Separate project</a> · <a href="/privacy/">Privacy notice</a>.</p>
     <button class="btn btn--primary portfolio-map-load" type="button" aria-expanded="false">Agree and load map</button>
     <button class="btn portfolio-map-unload" type="button" hidden>Deactivate map</button>
   </div>
@@ -34,7 +34,7 @@ Explore the regional analysis in ArcGIS Experience Builder.
 <div class="portfolio-map-gate" data-map-src="https://experience.arcgis.com/experience/b3d5ab018e5e46ba85facca4bc0b9f58" data-map-title="Interactive ArcGIS map of land-cover change in Hebron" data-map-kind="hebron">
   <div class="portfolio-map-notice">
     <strong>Esri ArcGIS interactive map</strong>
-    <p>This optional map is not loaded until you activate it. By loading it, you consent to connections to the map provider and its services, including transmission of your IP address and possible use of cookies or similar storage. Data may be processed outside the EU. You can deactivate the map at any time. <a href="https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement" target="_blank" rel="noopener noreferrer">Provider information</a> · <a href="/privacy/">Privacy notice</a>.</p>
+    <p>If you have not allowed external maps in Privacy settings, this map remains inactive until you activate it. By loading it, you consent to connections to the map provider and its services, including transmission of your IP address and possible use of cookies or similar storage. Data may be processed outside the EU. You can deactivate the map at any time. <a href="https://www.esri.com/en-us/privacy/privacy-statements/privacy-statement" target="_blank" rel="noopener noreferrer">Provider information</a> · <a href="/privacy/">Privacy notice</a>.</p>
     <button class="btn btn--primary portfolio-map-load" type="button" aria-expanded="false">Agree and load map</button>
     <button class="btn portfolio-map-unload" type="button" hidden>Deactivate map</button>
   </div>

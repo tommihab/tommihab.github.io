@@ -547,3 +547,53 @@ html[data-theme="dark"] .project-detail .page__content tbody tr:nth-child(even) 
   .project-detail .page__content table { display: block; overflow-x: auto; }
   .project-detail .page__content :is(th,td) { padding: .5rem .65rem; }
 }
+
+/* Site-wide map preferences, with the same palette in both themes. */
+.portfolio-privacy-settings {
+  display: inline;
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+.portfolio-privacy-banner {
+  position: fixed;
+  z-index: 110;
+  inset-inline: max(1rem, calc((100% - 46rem) / 2));
+  bottom: 1rem;
+  padding: 1.15rem 1.4rem;
+  border: 1px solid var(--portfolio-rule);
+  border-radius: 1rem;
+  color: var(--portfolio-ink);
+  background: var(--portfolio-surface);
+  box-shadow: 0 .4rem 2rem rgb(0 0 0 / 24%);
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+  font-size: .9rem;
+  line-height: 1.5;
+}
+.portfolio-privacy-banner h2 { font-size: 1.15rem; margin: 0 0 .5rem; color: inherit; }
+.portfolio-privacy-banner p { margin: 0 0 .7rem; }
+.portfolio-privacy-banner .portfolio-privacy-note { font-size: .82rem; }
+.portfolio-privacy-banner a { color: var(--portfolio-accent); text-decoration: underline; }
+.portfolio-privacy-actions { display: flex; flex-wrap: wrap; gap: .6rem; }
+.portfolio-privacy-actions button {
+  flex: 1 1 12rem;
+  font: inherit;
+  font-weight: 600;
+  color: var(--portfolio-ink);
+  background: transparent;
+  border: 1px solid var(--portfolio-accent);
+  border-radius: .55rem;
+  padding: .65rem .8rem;
+  cursor: pointer;
+}
+.portfolio-privacy-actions button:hover { background: var(--portfolio-rule); }
+.portfolio-privacy-actions button:focus-visible,
+.portfolio-privacy-settings:focus-visible { outline: 2px solid var(--portfolio-accent); outline-offset: 3px; }
+.portfolio-privacy-banner[hidden], .portfolio-privacy-settings[hidden], .portfolio-map-notice[hidden] { display: none !important; }
+.portfolio-map-gate.is-auto-loaded { border: 0; padding: 0; }
+.portfolio-map-gate.is-auto-loaded .portfolio-map-frame { margin: 0; }
