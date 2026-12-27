@@ -14,10 +14,20 @@
 # You can create any custom variable you would like, and they will be accessible
 # in the templates via {{ site.myvariable }}.
 title: Tommi Haberstock
+name: Tommi Haberstock
+url: "https://tommihab.github.io"
+baseurl: ""
 email: haberstocktommi@gmail.com
 description: >- # this means to ignore newlines until "baseurl:"
-  Portfolio of projects in GIS, remote sensing, and hydrological modelling
-twitter_username: username
+  Tommi Haberstock, Erasmus Mundus scholar in the Copernicus Master in Digital Earth at the University of Salzburg. Projects in GIS, Earth observation and hydrological modelling.
+og_image: /assets/images/optimized/profile.jpg
+og_image_alt: "Portrait of Tommi Haberstock"
+social:
+  type: Person
+  name: Tommi Haberstock
+  links:
+    - https://www.linkedin.com/in/tommi-haberstock
+    - https://github.com/tommihab
 github_username: tommihab
 minimal_mistakes_skin: default
 search: false
@@ -27,7 +37,7 @@ atom_feed:
 
 # Build settings
 markdown: kramdown
-remote_theme: mmistakes/minimal-mistakes
+remote_theme: mmistakes/minimal-mistakes@fc49a0a119f2d447665f4f2f5a6c3d0ca8e13b14
 # Outputting
 permalink: /:categories/:title/
 paginate: 5 # amount of posts to show
@@ -40,14 +50,17 @@ include:
 # Exclude from processing.
 # The following items will not be processed, by default. Create a custom list
 # to override the default setting.
-# exclude:
-#   - Gemfile
-#   - Gemfile.lock
-#   - node_modules
-#   - vendor/bundle/
-#   - vendor/cache/
-#   - vendor/gems/
-#   - vendor/ruby/
+exclude:
+  - AGENTS.md
+  - ARCHITECTURE.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor/bundle/
+  - vendor/cache/
+  - vendor/gems/
+  - vendor/ruby/
 
 # Plugins (previously gems:)
 plugins:

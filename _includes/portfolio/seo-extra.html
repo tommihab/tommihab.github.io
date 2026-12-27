@@ -1,0 +1,42 @@
+{% if page.noindex or page.sitemap == false %}
+<meta name="robots" content="noindex,follow">
+{% endif %}
+{% assign locales = 'en,de,zh-CN,it,cs' | split: ',' %}
+{% assign roots = '/,/de/,/zh/,/it/,/cs/' | split: ',' %}
+{% assign translated_routes = 'home,about,projects,cde-blog,contact' | split: ',' %}
+{% if translated_routes contains page.portfolio_route and page.noindex != true %}
+  {% assign suffix = '' %}
+  {% unless page.portfolio_route == 'home' %}{% assign suffix = page.portfolio_route | append: '/' %}{% endunless %}
+  {% assign has_translation_group = false %}
+  {% for root in roots %}
+    {% assign candidate = root | append: suffix %}
+    {% if page.url == candidate %}{% assign has_translation_group = true %}{% endif %}
+  {% endfor %}
+  {% if has_translation_group %}
+    {% for code in locales %}
+      {% assign alternate_url = roots[forloop.index0] | append: suffix %}
+      <link rel="alternate" hreflang="{{ code }}" href="{{ alternate_url | absolute_url }}">
+    {% endfor %}
+    {% assign en_url = '/' | append: suffix %}
+    <link rel="alternate" hreflang="x-default" href="{{ en_url | absolute_url }}">
+  {% endif %}
+{% endif %}
+{% if page.portfolio_route == 'about' and page.noindex != true %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "@id": {{ page.url | absolute_url | append: '#profile' | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "inLanguage": {{ page.locale | default: site.locale | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "@id": {{ '/' | absolute_url | append: '#person' | jsonify }},
+    "name": {{ site.name | jsonify }},
+    "url": {{ '/' | absolute_url | jsonify }},
+    "image": {{ site.og_image | absolute_url | jsonify }},
+    "sameAs": {{ site.social.links | jsonify }}
+  }
+}
+</script>
+{% endif %}

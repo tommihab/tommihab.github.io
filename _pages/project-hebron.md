@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Land cover and land use change analysis in Hebron Governorate"
+description: "Tommi Haberstock's collaborative remote sensing analysis of vegetation and built-up change in Hebron Governorate using satellite imagery and aerial orthophotos."
 permalink: /projects/hebron/
 locale: en
 portfolio_route: projects

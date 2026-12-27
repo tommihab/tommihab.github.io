@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "How climate change is increasing the risk of gravitational mass movements in the Alps due to thawing permafrost"
+description: "Tommi Haberstock explores permafrost thaw, climate change and gravitational mass movements in the Alps."
 permalink: /projects/alps/
 locale: en
 portfolio_route: projects

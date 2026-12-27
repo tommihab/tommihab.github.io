@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Mapping the October 2024 Valencia Flood with Optical and Radar Imagery"
+description: "Tommi Haberstock maps the October 2024 Valencia flood using Sentinel-1, Sentinel-2 and Landsat 8 imagery."
 permalink: /projects/valencia/
 locale: en
 portfolio_route: projects

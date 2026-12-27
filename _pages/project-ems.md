@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Machine-Learning-Based Discharge Forecasting of the Ems River: A Model Comparison"
+description: "Tommi Haberstock compares machine learning models for river discharge forecasting at Einen on the Ems in North Rhine-Westphalia."
 permalink: /projects/ems/
 locale: en
 portfolio_route: projects

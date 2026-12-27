@@ -1,5 +1,6 @@
 (function () {
   function markNewTabLink(link) {
+    if (link.target === "_blank") link.relList.add("noopener");
     if (link.protocol !== "https:" && link.protocol !== "http:") return;
 
     const isPdf = /\.pdf$/i.test(link.pathname);

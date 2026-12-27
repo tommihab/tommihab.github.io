@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "CNN-LSTM discharge forecasting of the Darling River, Australia, using gridded hydrometeorological data"
+description: "Tommi Haberstock compares CNN-LSTM discharge forecasts on the Darling River in Australia using gridded hydrometeorological data."
 permalink: /projects/darling/
 locale: en
 portfolio_route: projects

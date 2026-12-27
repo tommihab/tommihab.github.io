@@ -1,0 +1,28 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": {{ '/' | absolute_url | append: '#website' | jsonify }},
+      "url": {{ '/' | absolute_url | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "alternateName": "Tommi Haberstock ePortfolio",
+      "publisher": {"@id": {{ '/' | absolute_url | append: '#person' | jsonify }}}
+    },
+    {
+      "@type": "Person",
+      "@id": {{ '/' | absolute_url | append: '#person' | jsonify }},
+      "name": {{ site.name | jsonify }},
+      "url": {{ '/' | absolute_url | jsonify }},
+      "image": {{ site.og_image | absolute_url | jsonify }},
+      "description": {{ site.description | strip | jsonify }},
+      "jobTitle": "Copernicus Master in Digital Earth student",
+      "affiliation": {"@type": "CollegeOrUniversity", "name": "University of Salzburg", "url": "https://www.plus.ac.at/"},
+      "alumniOf": {"@type": "CollegeOrUniversity", "name": "University of Cologne", "url": "https://www.uni-koeln.de/"},
+      "knowsAbout": ["GIS", "Geovisualisation", "Remote sensing", "Earth observation", "Hydrology", "Hydrological modelling", "Machine learning", "Flood mapping"],
+      "sameAs": {{ site.social.links | jsonify }}
+    }
+  ]
+}
+</script>

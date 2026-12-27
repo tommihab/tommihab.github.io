@@ -1,4 +1,6 @@
 ---
+noindex: true
+sitemap: false
 title: "Posts by Year"
 permalink: /posts/
 layout: posts

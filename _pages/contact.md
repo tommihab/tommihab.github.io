@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Contact"
+description: "Contact Tommi Haberstock about research, GIS, Earth observation, hydrology and collaborations."
 permalink: /contact/
 locale: en
 portfolio_route: contact

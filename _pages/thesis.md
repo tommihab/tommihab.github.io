@@ -1,4 +1,6 @@
 ---
+noindex: true
+sitemap: false
 layout: single
 title: "Thesis"
 permalink: /thesis/

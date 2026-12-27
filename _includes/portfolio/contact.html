@@ -1,6 +1,7 @@
 <p>{{ copy.contactText }} <a href="mailto:{{ site.email }}">{{ site.email }}</a>{% unless page.locale == 'zh-CN' %}.{% endunless %}</p>
 
 <form class="portfolio-contact-form" action="https://formspree.io/f/xaeoroln" method="post">
+  <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none">
   <label for="contact-name">{{ copy.name }}</label>
   <input id="contact-name" type="text" name="name" autocomplete="name">
   <label for="contact-email">{{ copy.email }}</label>

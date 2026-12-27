@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "The impact of sugarcane cultivation on nutrient input into the Great Barrier Reef and its consequences for the ecosystem"
+description: "Tommi Haberstock investigates sugarcane cultivation, nutrient inputs and land use in Great Barrier Reef catchments."
 permalink: /projects/reef/
 locale: en
 portfolio_route: projects

@@ -58,7 +58,9 @@
     .map(el => new URL(el.getAttribute("src") || el.getAttribute("href"), location.href).pathname));
   const routeStyle = doc => [...doc.head.querySelectorAll("style")]
     .find(el => /\.page__content\s+\.header-link\s*\{\s*display:\s*none/.test(el.textContent));
+  const seoSelector = 'meta[name="description"],meta[name="robots"],meta[name="author"],meta[property^="og:"],link[rel="canonical"],link[rel="alternate"][hreflang],script[type="application/ld+json"]';
   const snapshot = (doc, article) => ({
+    seo: [...doc.head.querySelectorAll(seoSelector)].map(el => el.cloneNode(true)),
     article,
     title: doc.title,
     active: [...doc.querySelectorAll(".portfolio-nav-links a")].map(a => a.getAttribute("aria-current")),
@@ -183,6 +185,8 @@
       current = key;
       pages.set(key, page);
       document.title = page.title;
+      document.head.querySelectorAll(seoSelector).forEach(el => el.remove());
+      page.seo.forEach(el => document.head.append(document.importNode(el, true)));
       links.forEach((a, i) => page.active[i] ? a.setAttribute("aria-current", page.active[i]) : a.removeAttribute("aria-current"));
       languages.forEach((a, i) => { if (page.languages[i]) a.setAttribute("href", page.languages[i]); });
       style.textContent = page.hidePermalinks ? ".page__content .header-link { display: none; }" : "";

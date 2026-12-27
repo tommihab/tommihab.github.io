@@ -1,6 +1,6 @@
 de:
   name   : "Tommi Haberstock"
-  avatar : "/assets/images/Foto_Tommi_Haberstock.jpg"
+  avatar : "/assets/images/optimized/profile.jpg"
   bio: "Student im Copernicus Master in Digital Earth mit Interesse an Geovisualisierung, Fernerkundung und hydrologischer Modellierung"
   home: "/de/"
   links:
@@ -16,7 +16,7 @@ de:
 
 zh-CN:
   name   : "Tommi Haberstock"
-  avatar : "/assets/images/Foto_Tommi_Haberstock.jpg"
+  avatar : "/assets/images/optimized/profile.jpg"
   bio: "Copernicus Master in Digital Earth 硕士生，关注地理可视化、遥感和水文建模"
   home: "/zh/"
   links:
@@ -32,7 +32,7 @@ zh-CN:
 
 it:
   name   : "Tommi Haberstock"
-  avatar : "/assets/images/Foto_Tommi_Haberstock.jpg"
+  avatar : "/assets/images/optimized/profile.jpg"
   bio: "Studente del Copernicus Master in Digital Earth, interessato alla geovisualizzazione, al telerilevamento e alla modellazione idrologica"
   home: "/it/"
   links:
@@ -48,7 +48,7 @@ it:
 
 cs:
   name   : "Tommi Haberstock"
-  avatar : "/assets/images/Foto_Tommi_Haberstock.jpg"
+  avatar : "/assets/images/optimized/profile.jpg"
   bio: "Student programu Copernicus Master in Digital Earth se zájmem o geovizualizaci, dálkový průzkum Země a hydrologické modelování"
   home: "/cs/"
   links:

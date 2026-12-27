@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Mapping landscape change after the Blatten glacier collapse"
+description: "Mapping the 2025 Blatten glacier collapse in Switzerland with Sentinel-2 and Google Earth Engine, by Tommi Haberstock."
 permalink: /projects/blatten/
 locale: en
 portfolio_route: projects

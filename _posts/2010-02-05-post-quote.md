@@ -1,4 +1,6 @@
 ---
+published: false
+sitemap: false
 title: "Post: Quote"
 categories:
   - Blog

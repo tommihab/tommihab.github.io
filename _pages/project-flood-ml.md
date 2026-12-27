@@ -1,6 +1,7 @@
 ---
 layout: single
 title: "Mapping Flood Extent and Depth at Einen (Ems) with Machine Learning and GIS"
+description: "Mapping potential flood extent and depth at Einen on the Ems using GIS and machine learning, by Tommi Haberstock."
 permalink: /projects/flood-ml/
 locale: en
 portfolio_route: projects
