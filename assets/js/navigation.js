@@ -70,8 +70,8 @@
       if (!box.width || !box.height) return;
       list.style.setProperty("--halo-x", (box.left - bounds.left - list.clientLeft + list.scrollLeft) + "px");
       list.style.setProperty("--halo-y", (box.top - bounds.top - list.clientTop + list.scrollTop) + "px");
-      list.style.setProperty("--halo-width", box.width + "px");
-      list.style.setProperty("--halo-height", box.height + "px");
+      list.style.setProperty("--halo-scale-x", String(box.width / 100));
+      list.style.setProperty("--halo-scale-y", String(box.height / 40));
       list.classList.add("has-sliding-halo", "halo-visible");
       if (!ready) {
         ready = true;
@@ -185,6 +185,18 @@
   nav.addEventListener("pointerout", () => clearTimeout(hoverTimer));
   nav.addEventListener("focusin", event => warmLink(event.target.closest("a[href]")));
 
+  // Warm the projects document only after the initial page and its assets have loaded.
+  const warmProjects = () => {
+    if (document.visibilityState !== "visible" || navigator.connection?.saveData || /(^|-)3g$/.test(navigator.connection?.effectiveType || "")) return;
+    warmLink(links.find(a => a.pathname.endsWith("/projects/")));
+  };
+  const scheduleWarmProjects = () => {
+    if ("requestIdleCallback" in window) requestIdleCallback(warmProjects, { timeout: 2500 });
+    else setTimeout(warmProjects, 1200);
+  };
+  if (document.readyState === "complete") scheduleWarmProjects();
+  else window.addEventListener("load", scheduleWarmProjects, { once: true });
+
   async function loadAssets(doc, url, kind) {
     const selector = kind === "style" ? "link[rel=stylesheet]" : "script[src]";
     for (const source of doc.head.querySelectorAll(selector)) {
@@ -232,6 +244,9 @@
       return;
     }
     try {
+      // Give the navigation highlight a painted frame before importing a new page.
+      if (!back && !document.hidden) await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      if (controller.signal.aborted) return;
       let page = pages.get(key), nextDoc;
       if (!page) {
         let html = prefetched.has(key) ? await prefetched.get(key) : null;
