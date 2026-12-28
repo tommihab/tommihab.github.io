@@ -57,9 +57,11 @@
   let pendingLink = null;
   let frame = 0;
   let ready = false;
+  let lastGeometry = "";
   function refresh() {
-    cancelAnimationFrame(frame);
+    if (frame) return;
     frame = requestAnimationFrame(() => {
+      frame = 0;
       const active = pendingLink || list.querySelector('a[aria-current="page"]');
       if (!active || !active.getClientRects().length || !list.getClientRects().length) {
         list.classList.remove("halo-visible");
@@ -68,10 +70,15 @@
       const box = active.getBoundingClientRect();
       const bounds = list.getBoundingClientRect();
       if (!box.width || !box.height) return;
-      list.style.setProperty("--halo-x", (box.left - bounds.left - list.clientLeft + list.scrollLeft) + "px");
-      list.style.setProperty("--halo-y", (box.top - bounds.top - list.clientTop + list.scrollTop) + "px");
-      list.style.setProperty("--halo-scale-x", String(box.width / 100));
-      list.style.setProperty("--halo-scale-y", String(box.height / 40));
+      const geometry = [box.left - bounds.left - list.clientLeft + list.scrollLeft,
+        box.top - bounds.top - list.clientTop + list.scrollTop, box.width, box.height];
+      const signature = geometry.join(",");
+      if (signature !== lastGeometry) {
+        lastGeometry = signature;
+        ["--halo-x", "--halo-y", "--halo-width", "--halo-height"].forEach((name, i) => {
+          list.style.setProperty(name, geometry[i] + "px");
+        });
+      }
       list.classList.add("has-sliding-halo", "halo-visible");
       if (!ready) {
         ready = true;
@@ -245,7 +252,7 @@
     }
     try {
       // Give the navigation highlight a painted frame before importing a new page.
-      if (!back && !document.hidden) await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
+      if (!back && !pages.has(key) && !document.hidden) await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)));
       if (controller.signal.aborted) return;
       let page = pages.get(key), nextDoc;
       if (!page) {
