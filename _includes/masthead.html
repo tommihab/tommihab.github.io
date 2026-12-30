@@ -45,15 +45,19 @@
 
         <div class="portfolio-header-tools">
         <details class="portfolio-languages">
-          <summary>{{ copy.language }}</summary>
+          {% assign language_codes = 'en,de,zh-CN,it,cs' | split: ',' %}
+          {% assign language_labels = 'English,Deutsch,简体中文,Italiano,Čeština' | split: ',' %}
+          {% assign language_roots = '/,/de/,/zh/,/it/,/cs/' | split: ',' %}
+          {% assign active_language = language_labels[0] %}
+          {% for code in language_codes %}
+            {% if code == locale %}{% assign active_language = language_labels[forloop.index0] %}{% endif %}
+          {% endfor %}
+          <summary aria-label="{{ copy.language | escape }}: {{ active_language | escape }}">{{ active_language | escape }}</summary>
           <div class="portfolio-language-options">
           {% assign suffix = '' %}
           {% unless current_route == 'home' %}
             {% assign suffix = current_route | append: '/' %}
           {% endunless %}
-          {% assign language_codes = 'en,de,zh-CN,it,cs' | split: ',' %}
-          {% assign language_labels = 'English,Deutsch,简体中文,Italiano,Čeština' | split: ',' %}
-          {% assign language_roots = '/,/de/,/zh/,/it/,/cs/' | split: ',' %}
           {% for code in language_codes %}
             {% assign language_url = language_roots[forloop.index0] | append: suffix %}
             <a href="{{ language_url | relative_url }}" lang="{{ code }}" hreflang="{{ code }}"{% if locale == code %} aria-current="true"{% endif %}>{{ language_labels[forloop.index0] }}</a>
