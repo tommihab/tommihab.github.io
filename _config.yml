@@ -61,6 +61,8 @@ exclude:
   - vendor/cache/
   - vendor/gems/
   - vendor/ruby/
+  # Keep the original reservoir animation in Git; publish the compressed MP4 instead.
+  - "assets/images/Timelapse 1 - Reservoir in Turkey.gif"
   # Temporarily keep the CDE Blog and its photos out of the public Pages build.
   - "_pages/cde-blog.html"
   - "_pages/cs/cde-blog.html"
