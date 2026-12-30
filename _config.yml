@@ -61,6 +61,26 @@ exclude:
   - vendor/cache/
   - vendor/gems/
   - vendor/ruby/
+  # Temporarily keep the CDE Blog and its photos out of the public Pages build.
+  - "_pages/cde-blog.html"
+  - "_pages/cs/cde-blog.html"
+  - "_pages/de/cde-blog.html"
+  - "_pages/it/cde-blog.html"
+  - "_pages/zh-CN/cde-blog.html"
+  - "assets/images/CDE_Gruppenfoto.jpg"
+  - "assets/images/CDE_Field_trip.jpg"
+  - "assets/images/Europaleague.jpg"
+  - "assets/images/Hike_Eibensee.jpg"
+  - "assets/images/Sunset_gaisberg.jpg"
+  - "assets/images/DFB_Pokal.jpg"
+  - "assets/images/Halloween.jpg"
+  - "assets/images/Bluntautal.jpg"
+  - "assets/images/Zwölferhorn.jpg"
+  - "assets/images/Christmas market.jpg"
+  - "assets/images/Thanksgiving.JPG"
+  - "assets/images/Krampus.jpg"
+  - "assets/images/Championsleague_Munich.jpg"
+  - "assets/images/Christmas-Get_together.jpeg"
 
 # Plugins (previously gems:)
 plugins:
