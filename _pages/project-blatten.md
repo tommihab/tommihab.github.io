@@ -40,3 +40,5 @@ I mapped the initial lake extent from the 30 May image and added a 100 m buffer 
 ## Interpreting the results
 
 The imagery shows the formation of the lake, and the time series tracks changes in detected surface water after the collapse. Mountain shadows and turbid water can affect detection. The analysis area also includes part of the Lonza River, so the chart represents detected water across the study area.
+
+[← Back to projects]({{ '/projects/' | relative_url }})
