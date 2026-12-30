@@ -21,6 +21,10 @@ html[data-theme="dark"] {
   font-size: clamp(1.85rem, 3.4vw, 2.85rem);
   line-height: 1.12;
 }
+/* Keep detail titles slightly smaller without changing the project overview. */
+.project-detail .page:not(:has(:is(.project-grid, .portfolio-home-intro, .about-story, .portfolio-contact-form))) .page__title {
+  font-size: calc(clamp(1.85rem, 3.4vw, 2.85rem) - 2pt);
+}
 /* Copper accents in dark mode only; keep original light colours. */
 html[data-theme="dark"] .page:has(:is(.portfolio-home-intro, .about-story, .portfolio-contact-form)) .page__title,
 html[data-theme="dark"] .page:has(:is(.portfolio-home-intro, .about-story, .portfolio-contact-form)) .page__title a,
@@ -100,7 +104,7 @@ html[data-theme="dark"] .portfolio-nav .portfolio-theme-toggle {
   gap: .75rem;
   padding: 1rem;
 }
-.project-card-title { padding: 0; font-size: calc(.92em - 2pt); line-height: 1.4; }
+.project-card-title { padding: 0; font-size: .92em; line-height: 1.4; }
 .project-card-cta {
   display: inline-flex;
   align-items: center;
@@ -125,7 +129,7 @@ html[data-theme="dark"] .portfolio-nav .portfolio-theme-toggle {
 }
 .project-thesis .project-card { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); align-items: center; }
 .project-thesis .project-card-body { padding: clamp(1rem, 3vw, 2rem); }
-.project-thesis .project-card-title { font-size: calc(clamp(1.1rem, 2vw, 1.45rem) - 2pt); color: var(--portfolio-ink); }
+.project-thesis .project-card-title { font-size: clamp(1.1rem, 2vw, 1.45rem); color: var(--portfolio-ink); }
 .project-grid .project-card:focus-visible, .portfolio-home-links a:focus-visible { outline: 3px solid var(--portfolio-accent); outline-offset: 3px; }
 @media (max-width: 700px) {
   .portfolio-home-intro { grid-template-columns: 1fr; gap: 1.2rem; margin-top: 1.2rem; }
