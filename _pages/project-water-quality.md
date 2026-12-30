@@ -16,7 +16,7 @@ The Euphrates is an important source of drinking and irrigation water in Syria, 
 {% include portfolio/optional-project-figure.html image="/assets/images/water-quality-study-area.png" alt="Lake Assad and Atatürk Reservoir, with reservoir boundaries in blue and 600 metre inner buffers in orange." caption="Study area: Lake Assad (Syria) and Atatürk Reservoir (Türkiye). Reservoir boundaries and 600 m inward buffers used for the reservoir analysis." %}
 
 <figure style="max-width: 440px; margin: 1.5rem auto; text-align: center;">
-  <button type="button" class="btn" aria-controls="reservoir-timelapse" onclick="var img=document.getElementById('reservoir-timelapse'); if(img.hidden){img.src=img.dataset.src; img.hidden=false; this.textContent='Stop timelapse';}else{img.hidden=true; img.removeAttribute('src'); this.textContent='Play timelapse';}">Play timelapse</button>
+  <button type="button" class="btn" aria-controls="reservoir-timelapse" aria-expanded="false">Play timelapse</button>
   <img id="reservoir-timelapse" hidden data-src="{{ '/assets/images/Timelapse%201%20-%20Reservoir%20in%20Turkey.gif' | relative_url }}" alt="Satellite timelapse showing the development of Atatürk Reservoir from 1984 onwards" style="width:100%; height:auto; margin: .75rem auto;" />
   <figcaption>Development of Atatürk Reservoir, Türkiye, from 1984 onwards. Source: Google Earth Engine Timelapse, group project. Click to play (approximately 15 MB).</figcaption>
 </figure>
