@@ -9,7 +9,7 @@ html[data-theme="dark"] {
   --portfolio-surface: #223033;
   --portfolio-rule: #43565a;
   --portfolio-accent: #a4d8d1;
-  --portfolio-copper: #d28f6d;
+  --portfolio-copper: #bd805e;
 }
 .page__title, .page__content h2 {
   color: var(--portfolio-ink);
@@ -23,7 +23,6 @@ html[data-theme="dark"] {
 /* Copper accents in dark mode only; keep original light colours. */
 html[data-theme="dark"] .page:has(:is(.portfolio-home-intro, .about-story, .portfolio-contact-form)) .page__title,
 html[data-theme="dark"] .page:has(:is(.portfolio-home-intro, .about-story, .portfolio-contact-form)) .page__title a,
-html[data-theme="dark"] .about-story h2,
 html[data-theme="dark"] .about-story .station-shortcut,
 html[data-theme="dark"] .project-detail .page:not(:has(:is(.project-grid, .portfolio-home-intro, .about-story, .portfolio-contact-form))) :is(.page__title, .page__title a, .page__content h2, .page__content h3, .page__content h4),
 html[data-theme="dark"] .portfolio-nav .portfolio-theme-toggle {
