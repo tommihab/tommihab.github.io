@@ -10,7 +10,8 @@ html[data-theme="dark"] {
   --portfolio-surface: #223033;
   --portfolio-rule: #43565a;
   --portfolio-accent: #a4d8d1;
-  --portfolio-copper: #bd805e;
+  --portfolio-copper: #b47a56;
+  --portfolio-copper-finish: linear-gradient(166deg, #ad7250 4%, #d2a078 43%, #a86e4c 69%, #ba8159 100%);
 }
 .page__title, .page__content h2 {
   color: var(--portfolio-ink);
@@ -33,6 +34,26 @@ html[data-theme="dark"] .project-detail .page:not(:has(:is(.project-grid, .portf
 html[data-theme="dark"] .project-detail .page__content a[href="/projects/"],
 html[data-theme="dark"] .portfolio-nav .portfolio-theme-toggle {
   color: var(--portfolio-copper);
+}
+/* A static, restrained metallic highlight; no additional animation or layout work. */
+@supports ((background-clip: text) or (-webkit-background-clip: text)) {
+  @media (forced-colors: none) {
+    html[data-theme="dark"] .page:has(:is(.portfolio-home-intro, .about-story, .portfolio-contact-form)) :is(.page__title, .page__title a),
+    html[data-theme="dark"] .project-detail .page:not(:has(:is(.project-grid, .portfolio-home-intro, .about-story, .portfolio-contact-form))) :is(.page__title, .page__title a) {
+      background-image: var(--portfolio-copper-finish);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+  }
+}
+html[data-theme="dark"] .about-story .station-shortcut,
+html[data-theme="dark"] .project-detail .page__content a[href="/projects/"] {
+  text-decoration-color: var(--portfolio-copper);
+  text-shadow: 0 0 .4em rgb(210 160 120 / 18%);
+}
+html[data-theme="dark"] .portfolio-nav .theme-moon {
+  background: var(--portfolio-copper-finish);
 }
 .portfolio-home-intro {
   display: grid;
