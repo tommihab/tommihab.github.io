@@ -20,9 +20,11 @@ html[data-theme="dark"] {
   font-size: clamp(1.85rem, 3.4vw, 2.85rem);
   line-height: 1.12;
 }
-/* Copper title and moon in dark mode only; keep the original light title. */
-html[data-theme="dark"] .page:has(.portfolio-home-intro) .page__title,
-html[data-theme="dark"] .page:has(.portfolio-home-intro) .page__title a,
+/* Copper accents in dark mode only; keep original light colours. */
+html[data-theme="dark"] .page:has(:is(.portfolio-home-intro, .about-story, .portfolio-contact-form)) .page__title,
+html[data-theme="dark"] .page:has(:is(.portfolio-home-intro, .about-story, .portfolio-contact-form)) .page__title a,
+html[data-theme="dark"] .about-story h2,
+html[data-theme="dark"] .about-story .station-shortcut,
 html[data-theme="dark"] .portfolio-nav .portfolio-theme-toggle {
   color: var(--portfolio-copper);
 }
