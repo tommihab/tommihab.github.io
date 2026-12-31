@@ -225,9 +225,22 @@ html { font-size: 14.5px; }
   opacity: 1;
 }
 
+.sidebar .author__avatar,
+.sidebar .author__avatar a,
+.sidebar .author__avatar img {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+}
 .sidebar .author__avatar img {
   width: 100%;
   max-width: 132px;
+  pointer-events: none;
+}
+.sidebar .author__avatar::selection,
+.sidebar .author__avatar img::selection {
+  background: transparent;
 }
 
 .portfolio-home-links {
