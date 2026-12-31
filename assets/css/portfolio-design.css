@@ -155,9 +155,13 @@ html[data-theme="dark"] .project-detail .page__content a[href="/projects/"] {
   .portfolio-home-intro { grid-template-columns: 1fr; gap: 1.2rem; margin-top: 1.2rem; }
   .portfolio-home-landscape { height: clamp(10rem, 45vw, 18rem); aspect-ratio: auto; object-position: center 54%; }
 }
-@media (max-width: 500px) {
+@media (max-width: 700px) {
   .project-grid.project-thesis { max-width: 100%; }
-  .project-thesis .project-card { display: flex; }
+  .project-thesis .project-card { display: flex; align-items: stretch; }
+  .project-thesis .project-card > .project-image--ems {
+    width: 100%;
+    align-self: stretch;
+  }
 }
 
 /* Keep navigation available and make the current section easy to recognise. */
@@ -645,7 +649,6 @@ html[data-theme="dark"] .project-detail .page__content tbody td {
 html[data-theme="dark"] .project-detail .page__content tbody tr:nth-child(even) td {
   background: #293d40;
 }
-.water-quality-project #reservoir-timelapse[hidden] { display: none !important; }
 @media (max-width: 600px) {
   .project-detail .page__content table { display: block; overflow-x: auto; }
   .project-detail .page__content :is(th,td) { padding: .5rem .65rem; }
